@@ -10,14 +10,26 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from typing import Iterator
+
 from sensor_comparisons.hydrate import (
     HydrationVerificationError,
+    _rmtree_force,
     compute_canonical_diff_and_trees,
     hydrate_pr,
     main as hydrate_main,
 )
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+
+
+@contextlib.contextmanager
+def _temp_dir() -> Iterator[Path]:
+    path = Path(tempfile.mkdtemp())
+    try:
+        yield path
+    finally:
+        _rmtree_force(path)
 
 
 def _git(repo: Path, *args: str) -> str:
@@ -92,8 +104,7 @@ class TestOfflineHydrate(unittest.TestCase):
         }
 
     def test_offline_hydrate_verifies_trees_and_canonical_diff(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
+        with _temp_dir() as root:
             fixture = self._build_synthetic_upstream(root)
             out_dir = root / "hydrated"
 
@@ -116,8 +127,7 @@ class TestOfflineHydrate(unittest.TestCase):
             self.assertEqual(_git(bare_dir, "config", "--get", "protocol.allow"), "never")
 
     def test_offline_hydrate_pr_ref_fallback_recovers_pre_followup_commit(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
+        with _temp_dir() as root:
             fixture = self._build_synthetic_upstream(root, with_pr_ref_only=True)
             out_dir = root / "hydrated"
 
@@ -126,8 +136,7 @@ class TestOfflineHydrate(unittest.TestCase):
             self.assertEqual(info["diff_sha256"], fixture["pr"]["diff_sha256"])
 
     def test_offline_hydrate_fails_closed_on_hash_or_tree_mismatch(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
+        with _temp_dir() as root:
             fixture = self._build_synthetic_upstream(root)
             out_dir = root / "hydrated"
 
@@ -144,8 +153,7 @@ class TestOfflineHydrate(unittest.TestCase):
 
     def test_hydrate_blocks_path_traversal_and_unsafe_remotes(self) -> None:
         # M9: pr_id path traversal & absolute path must NEVER delete outside directories!
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
+        with _temp_dir() as root:
             fixture = self._build_synthetic_upstream(root)
             canary = root / "canary_victim"
             canary.mkdir()

@@ -15,6 +15,7 @@ import json
 import os
 import shlex
 import shutil
+import stat
 import subprocess
 import sys
 from pathlib import Path
@@ -44,6 +45,27 @@ DEFAULT_LOCAL_TIMEOUT_S = 30
 
 class HydrationVerificationError(RuntimeError):
     """Raised when hydrated Git tree SHAs, canonical diff SHA-256, or inputs fail verification."""
+
+
+def _rmtree_force(path: Path, *, ignore_errors: bool = False) -> None:
+    """Remove a directory tree, clearing read-only bits (e.g. Git objects on Windows)."""
+    if not path.exists():
+        return
+
+    def _on_error(func: Any, p: str, _exc_info: Any) -> None:
+        try:
+            if not os.path.exists(p):
+                return
+            os.chmod(p, stat.S_IRWXU)
+            func(p)
+        except OSError:
+            if not ignore_errors:
+                raise
+
+    if sys.version_info >= (3, 12):
+        shutil.rmtree(path, onexc=_on_error)
+    else:
+        shutil.rmtree(path, onerror=_on_error)
 
 
 def _isolated_git_env() -> Dict[str, str]:
@@ -216,7 +238,7 @@ def hydrate_pr(
     bare_dir = target_dir / "repo.git"
     hooks_dir = bare_dir / "empty-hooks"
     if target_dir.exists():
-        shutil.rmtree(target_dir)
+        _rmtree_force(target_dir)
     bare_dir.mkdir(parents=True, exist_ok=True)
 
     env = _isolated_git_env()
@@ -245,13 +267,13 @@ def hydrate_pr(
         diff_path = target_dir / "canonical.diff"
         diff_path.write_bytes(diff_bytes)
         if not keep_bare_repo:
-            shutil.rmtree(bare_dir)
+            _rmtree_force(bare_dir)
         return {
             "pr_id": pr_id, "repo": repo, "base_tree_sha": base_tree, "head_tree_sha": head_tree,
             "diff_sha256": diff_sha256, "diff_bytes": len(diff_bytes), "diff_path": str(diff_path), "verified": True,
         }
     except Exception:
-        shutil.rmtree(target_dir, ignore_errors=True)
+        _rmtree_force(target_dir, ignore_errors=True)
         raise
 
 
