@@ -96,7 +96,7 @@ RESULTS_TOP_KEYS: Set[str] = {
 }
 ROLLUP_TOP_KEYS: Set[str] = {
     "schema_version", "datasets", "dataset_hashes", "total_manifest_prs",
-    "sensor_engine_version", "scoring_config", "modes",
+    "sensor_engine_version", "sensor_engine_versions", "scoring_config", "modes",
 }
 RESULT_COMPARISON_KEYS: Set[str] = {
     "arm_a", "arm_b", "denominator_scope", "cohort", "views", "by_stratum", "by_size_band",
@@ -536,7 +536,17 @@ def validate_rollup(doc: Mapping[str, Any]) -> None:
             _assert_regex(dhashes[ds_id][hk], HEX64_RE, "64-hex SHA-256", f"{hctx}.{hk}")
 
     _assert_int_range(doc["total_manifest_prs"], "rollup.total_manifest_prs", minimum=1)
-    _assert_nonempty_str(doc["sensor_engine_version"], "rollup.sensor_engine_version")
+    engine_version = _assert_nonempty_str(doc["sensor_engine_version"], "rollup.sensor_engine_version")
+    engine_versions = doc["sensor_engine_versions"]
+    _assert_exact_keys(engine_versions, set(datasets), context="rollup.sensor_engine_versions")
+    for ds_id in datasets:
+        _assert_nonempty_str(engine_versions[ds_id], f"rollup.sensor_engine_versions.{ds_id}")
+    unique_versions = sorted(set(engine_versions.values()))
+    expected_version = unique_versions[0] if len(unique_versions) == 1 else "mixed"
+    if engine_version != expected_version:
+        raise SchemaValidationError(
+            f"rollup.sensor_engine_version: expected {expected_version!r} for sensor_engine_versions, got {engine_version!r}"
+        )
     validate_scoring_config(doc["scoring_config"], "rollup.scoring_config")
 
     modes = doc["modes"]

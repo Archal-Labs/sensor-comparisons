@@ -1,0 +1,1976 @@
+{
+  "comparisons": {
+    "sensor_v1_deep_vs_qodo": {
+      "arm_a": "sensor_v1_deep",
+      "arm_b": "qodo",
+      "by_size_band": {
+        "gt_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.901,
+              "name": "sensor_v1_deep",
+              "posted": 67,
+              "precision": 0.955,
+              "recall": 0.853,
+              "tp": 64
+            },
+            "arm_b": {
+              "f1": 0.393,
+              "name": "qodo",
+              "posted": 47,
+              "precision": 0.511,
+              "recall": 0.32,
+              "tp": 24
+            },
+            "delta_f1": 0.508,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 10,
+            "union_total": 75
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.894,
+              "name": "sensor_v1_deep",
+              "posted": 58,
+              "precision": 0.948,
+              "recall": 0.846,
+              "tp": 55
+            },
+            "arm_b": {
+              "f1": 0.422,
+              "name": "qodo",
+              "posted": 44,
+              "precision": 0.523,
+              "recall": 0.354,
+              "tp": 23
+            },
+            "delta_f1": 0.472,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 10,
+            "union_total": 65
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.901,
+              "name": "sensor_v1_deep",
+              "posted": 67,
+              "precision": 0.955,
+              "recall": 0.853,
+              "tp": 64
+            },
+            "arm_b": {
+              "f1": 0.387,
+              "name": "qodo",
+              "posted": 44,
+              "precision": 0.523,
+              "recall": 0.307,
+              "tp": 23
+            },
+            "delta_f1": 0.515,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 10,
+            "union_total": 75
+          }
+        },
+        "lte_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.825,
+              "name": "sensor_v1_deep",
+              "posted": 28,
+              "precision": 0.929,
+              "recall": 0.743,
+              "tp": 26
+            },
+            "arm_b": {
+              "f1": 0.595,
+              "name": "qodo",
+              "posted": 39,
+              "precision": 0.564,
+              "recall": 0.629,
+              "tp": 22
+            },
+            "delta_f1": 0.231,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 20,
+            "union_total": 35
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.877,
+              "name": "sensor_v1_deep",
+              "posted": 27,
+              "precision": 0.926,
+              "recall": 0.833,
+              "tp": 25
+            },
+            "arm_b": {
+              "f1": 0.542,
+              "name": "qodo",
+              "posted": 29,
+              "precision": 0.552,
+              "recall": 0.533,
+              "tp": 16
+            },
+            "delta_f1": 0.335,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 20,
+            "union_total": 30
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.839,
+              "name": "sensor_v1_deep",
+              "posted": 28,
+              "precision": 0.929,
+              "recall": 0.765,
+              "tp": 26
+            },
+            "arm_b": {
+              "f1": 0.618,
+              "name": "qodo",
+              "posted": 34,
+              "precision": 0.618,
+              "recall": 0.618,
+              "tp": 21
+            },
+            "delta_f1": 0.221,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 20,
+            "union_total": 34
+          }
+        }
+      },
+      "by_stratum": {
+        "large": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.789,
+              "name": "sensor_v1_deep",
+              "posted": 17,
+              "precision": 0.882,
+              "recall": 0.714,
+              "tp": 15
+            },
+            "arm_b": {
+              "f1": 0.545,
+              "name": "qodo",
+              "posted": 23,
+              "precision": 0.522,
+              "recall": 0.571,
+              "tp": 12
+            },
+            "delta_f1": 0.244,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 9,
+            "union_total": 21
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.833,
+              "name": "sensor_v1_deep",
+              "posted": 17,
+              "precision": 0.882,
+              "recall": 0.789,
+              "tp": 15
+            },
+            "arm_b": {
+              "f1": 0.5,
+              "name": "qodo",
+              "posted": 17,
+              "precision": 0.529,
+              "recall": 0.474,
+              "tp": 9
+            },
+            "delta_f1": 0.333,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 9,
+            "union_total": 19
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.811,
+              "name": "sensor_v1_deep",
+              "posted": 17,
+              "precision": 0.882,
+              "recall": 0.75,
+              "tp": 15
+            },
+            "arm_b": {
+              "f1": 0.564,
+              "name": "qodo",
+              "posted": 19,
+              "precision": 0.579,
+              "recall": 0.55,
+              "tp": 11
+            },
+            "delta_f1": 0.247,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 9,
+            "union_total": 20
+          }
+        },
+        "medium": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.867,
+              "name": "sensor_v1_deep",
+              "posted": 14,
+              "precision": 0.929,
+              "recall": 0.812,
+              "tp": 13
+            },
+            "arm_b": {
+              "f1": 0.629,
+              "name": "qodo",
+              "posted": 19,
+              "precision": 0.579,
+              "recall": 0.688,
+              "tp": 11
+            },
+            "delta_f1": 0.238,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 9,
+            "union_total": 16
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.889,
+              "name": "sensor_v1_deep",
+              "posted": 13,
+              "precision": 0.923,
+              "recall": 0.857,
+              "tp": 12
+            },
+            "arm_b": {
+              "f1": 0.6,
+              "name": "qodo",
+              "posted": 16,
+              "precision": 0.562,
+              "recall": 0.643,
+              "tp": 9
+            },
+            "delta_f1": 0.289,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 9,
+            "union_total": 14
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.867,
+              "name": "sensor_v1_deep",
+              "posted": 14,
+              "precision": 0.929,
+              "recall": 0.812,
+              "tp": 13
+            },
+            "arm_b": {
+              "f1": 0.647,
+              "name": "qodo",
+              "posted": 18,
+              "precision": 0.611,
+              "recall": 0.688,
+              "tp": 11
+            },
+            "delta_f1": 0.22,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 9,
+            "union_total": 16
+          }
+        },
+        "small": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.8,
+              "name": "sensor_v1_deep",
+              "posted": 2,
+              "precision": 1.0,
+              "recall": 0.667,
+              "tp": 2
+            },
+            "arm_b": {
+              "f1": 0.333,
+              "name": "qodo",
+              "posted": 3,
+              "precision": 0.333,
+              "recall": 0.333,
+              "tp": 1
+            },
+            "delta_f1": 0.467,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 5,
+            "union_total": 3
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 1.0,
+              "name": "sensor_v1_deep",
+              "posted": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 2
+            },
+            "arm_b": {
+              "f1": 0.0,
+              "name": "qodo",
+              "posted": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "delta_f1": 1.0,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 5,
+            "union_total": 2
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.8,
+              "name": "sensor_v1_deep",
+              "posted": 2,
+              "precision": 1.0,
+              "recall": 0.667,
+              "tp": 2
+            },
+            "arm_b": {
+              "f1": 0.4,
+              "name": "qodo",
+              "posted": 2,
+              "precision": 0.5,
+              "recall": 0.333,
+              "tp": 1
+            },
+            "delta_f1": 0.4,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 5,
+            "union_total": 3
+          }
+        },
+        "xl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.889,
+              "name": "sensor_v1_deep",
+              "posted": 32,
+              "precision": 1.0,
+              "recall": 0.8,
+              "tp": 32
+            },
+            "arm_b": {
+              "f1": 0.4,
+              "name": "qodo",
+              "posted": 25,
+              "precision": 0.52,
+              "recall": 0.325,
+              "tp": 13
+            },
+            "delta_f1": 0.489,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 5,
+            "union_total": 40
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.881,
+              "name": "sensor_v1_deep",
+              "posted": 26,
+              "precision": 1.0,
+              "recall": 0.788,
+              "tp": 26
+            },
+            "arm_b": {
+              "f1": 0.429,
+              "name": "qodo",
+              "posted": 23,
+              "precision": 0.522,
+              "recall": 0.364,
+              "tp": 12
+            },
+            "delta_f1": 0.453,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 5,
+            "union_total": 33
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.889,
+              "name": "sensor_v1_deep",
+              "posted": 32,
+              "precision": 1.0,
+              "recall": 0.8,
+              "tp": 32
+            },
+            "arm_b": {
+              "f1": 0.406,
+              "name": "qodo",
+              "posted": 24,
+              "precision": 0.542,
+              "recall": 0.325,
+              "tp": 13
+            },
+            "delta_f1": 0.483,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 5,
+            "union_total": 40
+          }
+        },
+        "xxl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.933,
+              "name": "sensor_v1_deep",
+              "posted": 30,
+              "precision": 0.933,
+              "recall": 0.933,
+              "tp": 28
+            },
+            "arm_b": {
+              "f1": 0.391,
+              "name": "qodo",
+              "posted": 16,
+              "precision": 0.562,
+              "recall": 0.3,
+              "tp": 9
+            },
+            "delta_f1": 0.542,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 2,
+            "union_total": 30
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.926,
+              "name": "sensor_v1_deep",
+              "posted": 27,
+              "precision": 0.926,
+              "recall": 0.926,
+              "tp": 25
+            },
+            "arm_b": {
+              "f1": 0.419,
+              "name": "qodo",
+              "posted": 16,
+              "precision": 0.562,
+              "recall": 0.333,
+              "tp": 9
+            },
+            "delta_f1": 0.507,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 2,
+            "union_total": 27
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.933,
+              "name": "sensor_v1_deep",
+              "posted": 30,
+              "precision": 0.933,
+              "recall": 0.933,
+              "tp": 28
+            },
+            "arm_b": {
+              "f1": 0.356,
+              "name": "qodo",
+              "posted": 15,
+              "precision": 0.533,
+              "recall": 0.267,
+              "tp": 8
+            },
+            "delta_f1": 0.578,
+            "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+            "pr_count": 2,
+            "union_total": 30
+          }
+        }
+      },
+      "cohort": {
+        "arm_a_finding_judge_errors": 0,
+        "arm_a_latency": {
+          "count": 30,
+          "mean_s": 242.3,
+          "median_s": 144.9
+        },
+        "arm_a_status": {
+          "complete": 29,
+          "failed": 0,
+          "partial": 1
+        },
+        "arm_b_finding_judge_errors": 0,
+        "arm_b_latency": null,
+        "arm_b_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "excluded_prs": [],
+        "judged_prs": 30,
+        "manifest_prs": 30
+      },
+      "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+      "views": {
+        "all_posted": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.878,
+            "f1_boot_95": [
+              0.821,
+              0.914
+            ],
+            "fp": 5,
+            "name": "sensor_v1_deep",
+            "posted": 95,
+            "precision": 0.947,
+            "precision_boot_95": [
+              0.894,
+              0.989
+            ],
+            "precision_wilson_95": [
+              0.883,
+              0.977
+            ],
+            "recall": 0.818,
+            "recall_boot_95": [
+              0.729,
+              0.884
+            ],
+            "recall_wilson_95": [
+              0.736,
+              0.879
+            ],
+            "tp": 90
+          },
+          "arm_b": {
+            "dup_tp": 1,
+            "f1": 0.469,
+            "f1_boot_95": [
+              0.369,
+              0.558
+            ],
+            "fp": 39,
+            "name": "qodo",
+            "posted": 86,
+            "precision": 0.535,
+            "precision_boot_95": [
+              0.397,
+              0.654
+            ],
+            "precision_wilson_95": [
+              0.43,
+              0.637
+            ],
+            "recall": 0.418,
+            "recall_boot_95": [
+              0.333,
+              0.536
+            ],
+            "recall_wilson_95": [
+              0.33,
+              0.512
+            ],
+            "tp": 46
+          },
+          "delta_f1": 0.409,
+          "delta_f1_ci_95": [
+            0.281,
+            0.528
+          ],
+          "delta_precision": 0.412,
+          "delta_precision_ci_95": [
+            0.284,
+            0.558
+          ],
+          "delta_recall": 0.4,
+          "delta_recall_ci_95": [
+            0.216,
+            0.523
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.894,
+              0.988
+            ],
+            "arm_b_precision_boot_95": [
+              0.394,
+              0.652
+            ],
+            "delta_f1_ci_95": [
+              0.282,
+              0.527
+            ],
+            "delta_precision_ci_95": [
+              0.284,
+              0.561
+            ],
+            "delta_recall_ci_95": [
+              0.217,
+              0.525
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 27,
+          "pareto": {
+            "loss": 3,
+            "sign_p": 0.0015,
+            "tie": 9,
+            "tie_equal": 7,
+            "tie_tradeoff": 2,
+            "win": 18
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.714,
+            "arm_a_quiet": 5,
+            "arm_b_pct": 0.571,
+            "arm_b_quiet": 4,
+            "mutual_zero_bug_prs": 7
+          },
+          "recall_p": 0.0073,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.892,
+              0.989
+            ],
+            "arm_b_precision_boot_95": [
+              0.411,
+              0.667
+            ],
+            "clusters": 17,
+            "delta_f1_ci_95": [
+              0.273,
+              0.512
+            ],
+            "delta_precision_ci_95": [
+              0.261,
+              0.557
+            ],
+            "delta_recall_ci_95": [
+              0.219,
+              0.507
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 1.96,
+          "union": {
+            "arm_a_only": 64,
+            "arm_b_only": 20,
+            "shared": 26,
+            "total": 110
+          },
+          "winner": "sensor_v1_deep"
+        },
+        "judge_severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.889,
+            "f1_boot_95": [
+              0.845,
+              0.921
+            ],
+            "fp": 5,
+            "name": "sensor_v1_deep",
+            "posted": 85,
+            "precision": 0.941,
+            "precision_boot_95": [
+              0.884,
+              0.987
+            ],
+            "precision_wilson_95": [
+              0.87,
+              0.975
+            ],
+            "recall": 0.842,
+            "recall_boot_95": [
+              0.771,
+              0.902
+            ],
+            "recall_wilson_95": [
+              0.756,
+              0.902
+            ],
+            "tp": 80
+          },
+          "arm_b": {
+            "dup_tp": 1,
+            "f1": 0.464,
+            "f1_boot_95": [
+              0.349,
+              0.561
+            ],
+            "fp": 33,
+            "name": "qodo",
+            "posted": 73,
+            "precision": 0.534,
+            "precision_boot_95": [
+              0.371,
+              0.678
+            ],
+            "precision_wilson_95": [
+              0.421,
+              0.644
+            ],
+            "recall": 0.411,
+            "recall_boot_95": [
+              0.321,
+              0.506
+            ],
+            "recall_wilson_95": [
+              0.317,
+              0.511
+            ],
+            "tp": 39
+          },
+          "delta_f1": 0.425,
+          "delta_f1_ci_95": [
+            0.309,
+            0.555
+          ],
+          "delta_precision": 0.407,
+          "delta_precision_ci_95": [
+            0.249,
+            0.589
+          ],
+          "delta_recall": 0.432,
+          "delta_recall_ci_95": [
+            0.291,
+            0.556
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.885,
+              0.987
+            ],
+            "arm_b_precision_boot_95": [
+              0.364,
+              0.679
+            ],
+            "delta_f1_ci_95": [
+              0.299,
+              0.56
+            ],
+            "delta_precision_ci_95": [
+              0.25,
+              0.588
+            ],
+            "delta_recall_ci_95": [
+              0.286,
+              0.554
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 25,
+          "pareto": {
+            "loss": 3,
+            "sign_p": 0.0044,
+            "tie": 11,
+            "tie_equal": 9,
+            "tie_tradeoff": 2,
+            "win": 16
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.75,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 0.875,
+            "arm_b_quiet": 7,
+            "mutual_zero_bug_prs": 8
+          },
+          "recall_p": 0.0009,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.881,
+              0.987
+            ],
+            "arm_b_precision_boot_95": [
+              0.369,
+              0.708
+            ],
+            "clusters": 17,
+            "delta_f1_ci_95": [
+              0.274,
+              0.556
+            ],
+            "delta_precision_ci_95": [
+              0.21,
+              0.595
+            ],
+            "delta_recall_ci_95": [
+              0.275,
+              0.542
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 2.05,
+          "union": {
+            "arm_a_only": 56,
+            "arm_b_only": 15,
+            "shared": 24,
+            "total": 95
+          },
+          "winner": "sensor_v1_deep"
+        },
+        "severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.882,
+            "f1_boot_95": [
+              0.825,
+              0.918
+            ],
+            "fp": 5,
+            "name": "sensor_v1_deep",
+            "posted": 95,
+            "precision": 0.947,
+            "precision_boot_95": [
+              0.894,
+              0.989
+            ],
+            "precision_wilson_95": [
+              0.883,
+              0.977
+            ],
+            "recall": 0.826,
+            "recall_boot_95": [
+              0.737,
+              0.893
+            ],
+            "recall_wilson_95": [
+              0.744,
+              0.885
+            ],
+            "tp": 90
+          },
+          "arm_b": {
+            "dup_tp": 1,
+            "f1": 0.471,
+            "f1_boot_95": [
+              0.373,
+              0.569
+            ],
+            "fp": 33,
+            "name": "qodo",
+            "posted": 78,
+            "precision": 0.564,
+            "precision_boot_95": [
+              0.422,
+              0.691
+            ],
+            "precision_wilson_95": [
+              0.454,
+              0.669
+            ],
+            "recall": 0.404,
+            "recall_boot_95": [
+              0.32,
+              0.528
+            ],
+            "recall_wilson_95": [
+              0.316,
+              0.498
+            ],
+            "tp": 44
+          },
+          "delta_f1": 0.412,
+          "delta_f1_ci_95": [
+            0.267,
+            0.532
+          ],
+          "delta_precision": 0.383,
+          "delta_precision_ci_95": [
+            0.24,
+            0.539
+          ],
+          "delta_recall": 0.422,
+          "delta_recall_ci_95": [
+            0.231,
+            0.547
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+qodo",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.894,
+              0.988
+            ],
+            "arm_b_precision_boot_95": [
+              0.419,
+              0.694
+            ],
+            "delta_f1_ci_95": [
+              0.277,
+              0.53
+            ],
+            "delta_precision_ci_95": [
+              0.242,
+              0.54
+            ],
+            "delta_recall_ci_95": [
+              0.236,
+              0.548
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 26,
+          "pareto": {
+            "loss": 4,
+            "sign_p": 0.0118,
+            "tie": 10,
+            "tie_equal": 7,
+            "tie_tradeoff": 3,
+            "win": 16
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.714,
+            "arm_a_quiet": 5,
+            "arm_b_pct": 0.857,
+            "arm_b_quiet": 6,
+            "mutual_zero_bug_prs": 7
+          },
+          "recall_p": 0.0045,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.892,
+              0.989
+            ],
+            "arm_b_precision_boot_95": [
+              0.431,
+              0.717
+            ],
+            "clusters": 17,
+            "delta_f1_ci_95": [
+              0.265,
+              0.516
+            ],
+            "delta_precision_ci_95": [
+              0.209,
+              0.539
+            ],
+            "delta_recall_ci_95": [
+              0.241,
+              0.532
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 2.05,
+          "union": {
+            "arm_a_only": 65,
+            "arm_b_only": 19,
+            "shared": 25,
+            "total": 109
+          },
+          "winner": "sensor_v1_deep"
+        }
+      }
+    },
+    "sensor_v1_standard_vs_qodo": {
+      "arm_a": "sensor_v1_standard",
+      "arm_b": "qodo",
+      "by_size_band": {
+        "gt_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.925,
+              "name": "sensor_v1_standard",
+              "posted": 49,
+              "precision": 1.0,
+              "recall": 0.86,
+              "tp": 49
+            },
+            "arm_b": {
+              "f1": 0.462,
+              "name": "qodo",
+              "posted": 47,
+              "precision": 0.511,
+              "recall": 0.421,
+              "tp": 24
+            },
+            "delta_f1": 0.463,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 10,
+            "union_total": 57
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.909,
+              "name": "sensor_v1_standard",
+              "posted": 40,
+              "precision": 1.0,
+              "recall": 0.833,
+              "tp": 40
+            },
+            "arm_b": {
+              "f1": 0.5,
+              "name": "qodo",
+              "posted": 44,
+              "precision": 0.523,
+              "recall": 0.479,
+              "tp": 23
+            },
+            "delta_f1": 0.409,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 10,
+            "union_total": 48
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.925,
+              "name": "sensor_v1_standard",
+              "posted": 49,
+              "precision": 1.0,
+              "recall": 0.86,
+              "tp": 49
+            },
+            "arm_b": {
+              "f1": 0.455,
+              "name": "qodo",
+              "posted": 44,
+              "precision": 0.523,
+              "recall": 0.404,
+              "tp": 23
+            },
+            "delta_f1": 0.469,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 10,
+            "union_total": 57
+          }
+        },
+        "lte_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.772,
+              "name": "sensor_v1_standard",
+              "posted": 25,
+              "precision": 0.88,
+              "recall": 0.688,
+              "tp": 22
+            },
+            "arm_b": {
+              "f1": 0.62,
+              "name": "qodo",
+              "posted": 39,
+              "precision": 0.564,
+              "recall": 0.688,
+              "tp": 22
+            },
+            "delta_f1": 0.152,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 20,
+            "union_total": 32
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.83,
+              "name": "sensor_v1_standard",
+              "posted": 25,
+              "precision": 0.88,
+              "recall": 0.786,
+              "tp": 22
+            },
+            "arm_b": {
+              "f1": 0.561,
+              "name": "qodo",
+              "posted": 29,
+              "precision": 0.552,
+              "recall": 0.571,
+              "tp": 16
+            },
+            "delta_f1": 0.269,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 20,
+            "union_total": 28
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.786,
+              "name": "sensor_v1_standard",
+              "posted": 25,
+              "precision": 0.88,
+              "recall": 0.71,
+              "tp": 22
+            },
+            "arm_b": {
+              "f1": 0.646,
+              "name": "qodo",
+              "posted": 34,
+              "precision": 0.618,
+              "recall": 0.677,
+              "tp": 21
+            },
+            "delta_f1": 0.14,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 20,
+            "union_total": 31
+          }
+        }
+      },
+      "by_stratum": {
+        "large": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.774,
+              "name": "sensor_v1_standard",
+              "posted": 13,
+              "precision": 0.923,
+              "recall": 0.667,
+              "tp": 12
+            },
+            "arm_b": {
+              "f1": 0.585,
+              "name": "qodo",
+              "posted": 23,
+              "precision": 0.522,
+              "recall": 0.667,
+              "tp": 12
+            },
+            "delta_f1": 0.189,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 9,
+            "union_total": 18
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.786,
+              "name": "sensor_v1_standard",
+              "posted": 12,
+              "precision": 0.917,
+              "recall": 0.688,
+              "tp": 11
+            },
+            "arm_b": {
+              "f1": 0.545,
+              "name": "qodo",
+              "posted": 17,
+              "precision": 0.529,
+              "recall": 0.562,
+              "tp": 9
+            },
+            "delta_f1": 0.24,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 9,
+            "union_total": 16
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.8,
+              "name": "sensor_v1_standard",
+              "posted": 13,
+              "precision": 0.923,
+              "recall": 0.706,
+              "tp": 12
+            },
+            "arm_b": {
+              "f1": 0.611,
+              "name": "qodo",
+              "posted": 19,
+              "precision": 0.579,
+              "recall": 0.647,
+              "tp": 11
+            },
+            "delta_f1": 0.189,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 9,
+            "union_total": 17
+          }
+        },
+        "medium": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.786,
+              "name": "sensor_v1_standard",
+              "posted": 13,
+              "precision": 0.846,
+              "recall": 0.733,
+              "tp": 11
+            },
+            "arm_b": {
+              "f1": 0.647,
+              "name": "qodo",
+              "posted": 19,
+              "precision": 0.579,
+              "recall": 0.733,
+              "tp": 11
+            },
+            "delta_f1": 0.139,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 9,
+            "union_total": 15
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.815,
+              "name": "sensor_v1_standard",
+              "posted": 13,
+              "precision": 0.846,
+              "recall": 0.786,
+              "tp": 11
+            },
+            "arm_b": {
+              "f1": 0.6,
+              "name": "qodo",
+              "posted": 16,
+              "precision": 0.562,
+              "recall": 0.643,
+              "tp": 9
+            },
+            "delta_f1": 0.215,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 9,
+            "union_total": 14
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.786,
+              "name": "sensor_v1_standard",
+              "posted": 13,
+              "precision": 0.846,
+              "recall": 0.733,
+              "tp": 11
+            },
+            "arm_b": {
+              "f1": 0.667,
+              "name": "qodo",
+              "posted": 18,
+              "precision": 0.611,
+              "recall": 0.733,
+              "tp": 11
+            },
+            "delta_f1": 0.119,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 9,
+            "union_total": 15
+          }
+        },
+        "small": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_standard",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 0.4,
+              "name": "qodo",
+              "posted": 3,
+              "precision": 0.333,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "delta_f1": 0.267,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 5,
+            "union_total": 2
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 1.0,
+              "name": "sensor_v1_standard",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 0.0,
+              "name": "qodo",
+              "posted": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "delta_f1": 1.0,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 5,
+            "union_total": 1
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_standard",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 0.5,
+              "name": "qodo",
+              "posted": 2,
+              "precision": 0.5,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "delta_f1": 0.167,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 5,
+            "union_total": 2
+          }
+        },
+        "xl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.926,
+              "name": "sensor_v1_standard",
+              "posted": 25,
+              "precision": 1.0,
+              "recall": 0.862,
+              "tp": 25
+            },
+            "arm_b": {
+              "f1": 0.481,
+              "name": "qodo",
+              "posted": 25,
+              "precision": 0.52,
+              "recall": 0.448,
+              "tp": 13
+            },
+            "delta_f1": 0.444,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 5,
+            "union_total": 29
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.93,
+              "name": "sensor_v1_standard",
+              "posted": 20,
+              "precision": 1.0,
+              "recall": 0.87,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.522,
+              "name": "qodo",
+              "posted": 23,
+              "precision": 0.522,
+              "recall": 0.522,
+              "tp": 12
+            },
+            "delta_f1": 0.408,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 5,
+            "union_total": 23
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.926,
+              "name": "sensor_v1_standard",
+              "posted": 25,
+              "precision": 1.0,
+              "recall": 0.862,
+              "tp": 25
+            },
+            "arm_b": {
+              "f1": 0.491,
+              "name": "qodo",
+              "posted": 24,
+              "precision": 0.542,
+              "recall": 0.448,
+              "tp": 13
+            },
+            "delta_f1": 0.435,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 5,
+            "union_total": 29
+          }
+        },
+        "xxl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.936,
+              "name": "sensor_v1_standard",
+              "posted": 22,
+              "precision": 1.0,
+              "recall": 0.88,
+              "tp": 22
+            },
+            "arm_b": {
+              "f1": 0.439,
+              "name": "qodo",
+              "posted": 16,
+              "precision": 0.562,
+              "recall": 0.36,
+              "tp": 9
+            },
+            "delta_f1": 0.497,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 2,
+            "union_total": 25
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.927,
+              "name": "sensor_v1_standard",
+              "posted": 19,
+              "precision": 1.0,
+              "recall": 0.864,
+              "tp": 19
+            },
+            "arm_b": {
+              "f1": 0.474,
+              "name": "qodo",
+              "posted": 16,
+              "precision": 0.562,
+              "recall": 0.409,
+              "tp": 9
+            },
+            "delta_f1": 0.453,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 2,
+            "union_total": 22
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.936,
+              "name": "sensor_v1_standard",
+              "posted": 22,
+              "precision": 1.0,
+              "recall": 0.88,
+              "tp": 22
+            },
+            "arm_b": {
+              "f1": 0.4,
+              "name": "qodo",
+              "posted": 15,
+              "precision": 0.533,
+              "recall": 0.32,
+              "tp": 8
+            },
+            "delta_f1": 0.536,
+            "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+            "pr_count": 2,
+            "union_total": 25
+          }
+        }
+      },
+      "cohort": {
+        "arm_a_finding_judge_errors": 0,
+        "arm_a_latency": {
+          "count": 30,
+          "mean_s": 144.8,
+          "median_s": 85.3
+        },
+        "arm_a_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "arm_b_finding_judge_errors": 0,
+        "arm_b_latency": null,
+        "arm_b_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "excluded_prs": [],
+        "judged_prs": 30,
+        "manifest_prs": 30
+      },
+      "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+      "views": {
+        "all_posted": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.871,
+            "f1_boot_95": [
+              0.793,
+              0.914
+            ],
+            "fp": 3,
+            "name": "sensor_v1_standard",
+            "posted": 74,
+            "precision": 0.959,
+            "precision_boot_95": [
+              0.87,
+              1.0
+            ],
+            "precision_wilson_95": [
+              0.887,
+              0.986
+            ],
+            "recall": 0.798,
+            "recall_boot_95": [
+              0.696,
+              0.864
+            ],
+            "recall_wilson_95": [
+              0.703,
+              0.868
+            ],
+            "tp": 71
+          },
+          "arm_b": {
+            "dup_tp": 1,
+            "f1": 0.526,
+            "f1_boot_95": [
+              0.426,
+              0.61
+            ],
+            "fp": 39,
+            "name": "qodo",
+            "posted": 86,
+            "precision": 0.535,
+            "precision_boot_95": [
+              0.397,
+              0.654
+            ],
+            "precision_wilson_95": [
+              0.43,
+              0.637
+            ],
+            "recall": 0.517,
+            "recall_boot_95": [
+              0.43,
+              0.644
+            ],
+            "recall_wilson_95": [
+              0.415,
+              0.618
+            ],
+            "tp": 46
+          },
+          "delta_f1": 0.345,
+          "delta_f1_ci_95": [
+            0.221,
+            0.464
+          ],
+          "delta_precision": 0.425,
+          "delta_precision_ci_95": [
+            0.316,
+            0.551
+          ],
+          "delta_recall": 0.281,
+          "delta_recall_ci_95": [
+            0.073,
+            0.419
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.867,
+              1.0
+            ],
+            "arm_b_precision_boot_95": [
+              0.394,
+              0.652
+            ],
+            "delta_f1_ci_95": [
+              0.214,
+              0.459
+            ],
+            "delta_precision_ci_95": [
+              0.315,
+              0.551
+            ],
+            "delta_recall_ci_95": [
+              0.071,
+              0.417
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "paired_support_prs": 26,
+          "pareto": {
+            "loss": 3,
+            "sign_p": 0.0015,
+            "tie": 9,
+            "tie_equal": 5,
+            "tie_tradeoff": 4,
+            "win": 18
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.857,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 0.571,
+            "arm_b_quiet": 4,
+            "mutual_zero_bug_prs": 7
+          },
+          "recall_p": 0.0431,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.877,
+              1.0
+            ],
+            "arm_b_precision_boot_95": [
+              0.411,
+              0.667
+            ],
+            "clusters": 17,
+            "delta_f1_ci_95": [
+              0.22,
+              0.438
+            ],
+            "delta_precision_ci_95": [
+              0.306,
+              0.537
+            ],
+            "delta_recall_ci_95": [
+              0.089,
+              0.395
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "tp_ratio": 1.54,
+          "union": {
+            "arm_a_only": 43,
+            "arm_b_only": 18,
+            "shared": 28,
+            "total": 89
+          },
+          "winner": "sensor_v1_standard"
+        },
+        "judge_severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.879,
+            "f1_boot_95": [
+              0.812,
+              0.924
+            ],
+            "fp": 3,
+            "name": "sensor_v1_standard",
+            "posted": 65,
+            "precision": 0.954,
+            "precision_boot_95": [
+              0.857,
+              1.0
+            ],
+            "precision_wilson_95": [
+              0.873,
+              0.984
+            ],
+            "recall": 0.816,
+            "recall_boot_95": [
+              0.737,
+              0.887
+            ],
+            "recall_wilson_95": [
+              0.714,
+              0.887
+            ],
+            "tp": 62
+          },
+          "arm_b": {
+            "dup_tp": 1,
+            "f1": 0.523,
+            "f1_boot_95": [
+              0.391,
+              0.623
+            ],
+            "fp": 33,
+            "name": "qodo",
+            "posted": 73,
+            "precision": 0.534,
+            "precision_boot_95": [
+              0.371,
+              0.678
+            ],
+            "precision_wilson_95": [
+              0.421,
+              0.644
+            ],
+            "recall": 0.513,
+            "recall_boot_95": [
+              0.397,
+              0.619
+            ],
+            "recall_wilson_95": [
+              0.403,
+              0.622
+            ],
+            "tp": 39
+          },
+          "delta_f1": 0.356,
+          "delta_f1_ci_95": [
+            0.227,
+            0.513
+          ],
+          "delta_precision": 0.42,
+          "delta_precision_ci_95": [
+            0.274,
+            0.58
+          ],
+          "delta_recall": 0.303,
+          "delta_recall_ci_95": [
+            0.138,
+            0.477
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.855,
+              1.0
+            ],
+            "arm_b_precision_boot_95": [
+              0.364,
+              0.679
+            ],
+            "delta_f1_ci_95": [
+              0.222,
+              0.503
+            ],
+            "delta_precision_ci_95": [
+              0.274,
+              0.58
+            ],
+            "delta_recall_ci_95": [
+              0.132,
+              0.468
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "paired_support_prs": 23,
+          "pareto": {
+            "loss": 3,
+            "sign_p": 0.0075,
+            "tie": 12,
+            "tie_equal": 9,
+            "tie_tradeoff": 3,
+            "win": 15
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.875,
+            "arm_a_quiet": 7,
+            "arm_b_pct": 0.875,
+            "arm_b_quiet": 7,
+            "mutual_zero_bug_prs": 8
+          },
+          "recall_p": 0.0164,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.861,
+              1.0
+            ],
+            "arm_b_precision_boot_95": [
+              0.369,
+              0.708
+            ],
+            "clusters": 17,
+            "delta_f1_ci_95": [
+              0.213,
+              0.502
+            ],
+            "delta_precision_ci_95": [
+              0.249,
+              0.58
+            ],
+            "delta_recall_ci_95": [
+              0.136,
+              0.458
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "tp_ratio": 1.59,
+          "union": {
+            "arm_a_only": 37,
+            "arm_b_only": 14,
+            "shared": 25,
+            "total": 76
+          },
+          "winner": "sensor_v1_standard"
+        },
+        "severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.877,
+            "f1_boot_95": [
+              0.8,
+              0.919
+            ],
+            "fp": 3,
+            "name": "sensor_v1_standard",
+            "posted": 74,
+            "precision": 0.959,
+            "precision_boot_95": [
+              0.87,
+              1.0
+            ],
+            "precision_wilson_95": [
+              0.887,
+              0.986
+            ],
+            "recall": 0.807,
+            "recall_boot_95": [
+              0.712,
+              0.873
+            ],
+            "recall_wilson_95": [
+              0.712,
+              0.876
+            ],
+            "tp": 71
+          },
+          "arm_b": {
+            "dup_tp": 1,
+            "f1": 0.53,
+            "f1_boot_95": [
+              0.433,
+              0.623
+            ],
+            "fp": 33,
+            "name": "qodo",
+            "posted": 78,
+            "precision": 0.564,
+            "precision_boot_95": [
+              0.422,
+              0.691
+            ],
+            "precision_wilson_95": [
+              0.454,
+              0.669
+            ],
+            "recall": 0.5,
+            "recall_boot_95": [
+              0.412,
+              0.635
+            ],
+            "recall_wilson_95": [
+              0.398,
+              0.602
+            ],
+            "tp": 44
+          },
+          "delta_f1": 0.346,
+          "delta_f1_ci_95": [
+            0.208,
+            0.46
+          ],
+          "delta_precision": 0.395,
+          "delta_precision_ci_95": [
+            0.261,
+            0.532
+          ],
+          "delta_recall": 0.307,
+          "delta_recall_ci_95": [
+            0.094,
+            0.442
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+qodo",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.867,
+              1.0
+            ],
+            "arm_b_precision_boot_95": [
+              0.419,
+              0.694
+            ],
+            "delta_f1_ci_95": [
+              0.205,
+              0.46
+            ],
+            "delta_precision_ci_95": [
+              0.262,
+              0.533
+            ],
+            "delta_recall_ci_95": [
+              0.095,
+              0.442
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "paired_support_prs": 24,
+          "pareto": {
+            "loss": 3,
+            "sign_p": 0.0127,
+            "tie": 13,
+            "tie_equal": 9,
+            "tie_tradeoff": 4,
+            "win": 14
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.857,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 0.857,
+            "arm_b_quiet": 6,
+            "mutual_zero_bug_prs": 7
+          },
+          "recall_p": 0.0338,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.877,
+              1.0
+            ],
+            "arm_b_precision_boot_95": [
+              0.431,
+              0.717
+            ],
+            "clusters": 17,
+            "delta_f1_ci_95": [
+              0.208,
+              0.442
+            ],
+            "delta_precision_ci_95": [
+              0.245,
+              0.525
+            ],
+            "delta_recall_ci_95": [
+              0.119,
+              0.421
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "tp_ratio": 1.61,
+          "union": {
+            "arm_a_only": 44,
+            "arm_b_only": 17,
+            "shared": 27,
+            "total": 88
+          },
+          "winner": "sensor_v1_standard"
+        }
+      }
+    }
+  },
+  "dataset_id": "qodo",
+  "display_name": "Qodo",
+  "labels_sha256": "4a4e96223930873670db10a602efb7b02807fab9834b4697f69955f38cc1b427",
+  "manifest_sha256": "c1469437af2ac10dd646c1d59fb8003f81d617fd504aa374adfe6cabfcd737bf",
+  "schema_version": "sensor_comparisons_results_v1",
+  "scoring_config": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 42,
+    "cluster_namespace": "pairwise",
+    "high_precision_bootstrap_replicates": 10000,
+    "high_precision_bootstrap_seed": 20261215,
+    "min_paired_support": 5,
+    "permutation_replicates": 10000,
+    "permutation_seed_offset": 1009
+  },
+  "sensor_engine_version": "sensor-v1@a361a8c"
+}

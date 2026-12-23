@@ -614,10 +614,12 @@ def build_blended_rollup(
         for res, _ in sorted_items
     }
     scoring_config = sorted_items[0][0]["scoring_config"]
-    engine_version = sorted_items[0][0]["sensor_engine_version"]
     for res, _ in sorted_items[1:]:
-        if res["scoring_config"] != scoring_config or res["sensor_engine_version"] != engine_version:
-            raise ValueError(f"Inconsistent scoring_config or engine version in {res['dataset_id']} vs {datasets[0]}")
+        if res["scoring_config"] != scoring_config:
+            raise ValueError(f"Inconsistent scoring_config in {res['dataset_id']} vs {datasets[0]}")
+    engine_versions = {res["dataset_id"]: res["sensor_engine_version"] for res, _ in sorted_items}
+    unique_versions = sorted(set(engine_versions.values()))
+    engine_version = unique_versions[0] if len(unique_versions) == 1 else "mixed"
 
     mode_names: List[str] = []
     total_manifest_prs = 0
@@ -682,14 +684,14 @@ def build_blended_rollup(
     rollup_doc: Dict[str, Any] = {
         "schema_version": ROLLUP_SCHEMA_VERSION, "datasets": datasets, "dataset_hashes": dataset_hashes,
         "total_manifest_prs": total_manifest_prs, "sensor_engine_version": engine_version,
-        "scoring_config": scoring_config, "modes": modes_out,
+        "sensor_engine_versions": engine_versions, "scoring_config": scoring_config, "modes": modes_out,
     }
     validate_rollup(rollup_doc)
     return rollup_doc
 
 
 def rollup_filename(total_manifest_prs: int) -> str:
-    """Return canonical blended rollup filename (e.g. blended-180.json)."""
+    """Return canonical blended rollup filename (e.g. blended-240.json)."""
     return f"blended-{total_manifest_prs}.json"
 
 
@@ -835,10 +837,21 @@ def format_dataset_table(result: Mapping[str, Any], *, view_filter: str = "all",
     return _format_summary_table(title, items, is_rollup=False, view_filter=view_filter, comp_filter=comp_filter)
 
 
+def _rollup_engine_summary(rollup: Mapping[str, Any]) -> str:
+    ev = str(rollup["sensor_engine_version"])
+    if ev != "mixed":
+        return ev
+    counts: Dict[str, int] = {}
+    for ver in rollup["sensor_engine_versions"].values():
+        counts[ver] = counts.get(ver, 0) + 1
+    parts = [f"{ver} ({n})" for ver, n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))]
+    return ", ".join(parts)
+
+
 def format_rollup_table(rollup: Mapping[str, Any], *, view_filter: str = "all", comp_filter: Optional[str] = None) -> str:
     """Format blended rollup as a compact terminal table (<= 110 columns)."""
     items = [(mode, mode, m) for mode, m in rollup["modes"].items()]
-    title = f"Blended Rollup ({rollup['total_manifest_prs']} PRs across {len(rollup['datasets'])} datasets) — {rollup['sensor_engine_version']}"
+    title = f"Blended Rollup ({rollup['total_manifest_prs']} PRs across {len(rollup['datasets'])} datasets) — {_rollup_engine_summary(rollup)}"
     return _format_summary_table(title, items, is_rollup=True, view_filter=view_filter, comp_filter=comp_filter)
 
 
@@ -855,9 +868,11 @@ def format_dataset_markdown(result: Mapping[str, Any], *, view_filter: str = "al
 def format_rollup_markdown(rollup: Mapping[str, Any], *, view_filter: str = "all", comp_filter: Optional[str] = None) -> str:
     """Format the blended rollup document as GitHub-flavored Markdown."""
     items = [(mode, mode, m) for mode, m in rollup["modes"].items()]
+    ev_summary = _rollup_engine_summary(rollup)
+    label = "Engine versions" if rollup["sensor_engine_version"] == "mixed" else "Engine version"
     return _format_summary_markdown(
         f"Blended Rollup ({rollup['total_manifest_prs']} PRs across {', '.join(rollup['datasets'])})",
-        None, items, is_rollup=True, view_filter=view_filter, comp_filter=comp_filter,
+        f"- {label}: `{ev_summary}`", items, is_rollup=True, view_filter=view_filter, comp_filter=comp_filter,
     )
 
 

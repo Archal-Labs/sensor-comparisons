@@ -366,21 +366,51 @@ class TestScorerInvariants(unittest.TestCase):
         self.assertGreater(p_small, 0.0)
         self.assertAlmostEqual(p_small, 3.681442e-07, places=11)
 
-    def test_rollup_rejects_mismatched_config_or_engine(self) -> None:
-        # M18: build_blended_rollup rejects mismatched scoring_config or sensor_engine_version
+    def test_rollup_enforces_config_and_tracks_multi_commit_engine_versions(self) -> None:
+        # Uniform scoring_config is still strictly enforced; multi-commit cohorts record per-dataset provenance.
         m1 = _make_manifest(["pr_01"], dataset_id="set-one")
         m2 = _make_manifest(["pr_02"], dataset_id="set-two")
         r1, raw1 = score_dataset(
             m1, _make_labels([_pr_rec("pr_01", [], [])], dataset_id="set-one"), manifest_sha256="a" * 64, labels_sha256="b" * 64
         )
-        r2, raw2 = score_dataset(
+        r2_diff_cfg, raw2_diff_cfg = score_dataset(
+            m2,
+            _make_labels(
+                [_pr_rec("pr_02", [], [])],
+                dataset_id="set-two",
+                cfg={**DEFAULT_CFG, "bootstrap_seed": 99},
+            ),
+            manifest_sha256="c" * 64,
+            labels_sha256="d" * 64,
+        )
+        with self.assertRaises(ValueError):
+            build_blended_rollup([(r1, raw1), (r2_diff_cfg, raw2_diff_cfg)])
+
+        r2_diff_eng, raw2_diff_eng = score_dataset(
             m2,
             _make_labels([_pr_rec("pr_02", [], [])], dataset_id="set-two", engine_version="different-v2"),
             manifest_sha256="c" * 64,
             labels_sha256="d" * 64,
         )
-        with self.assertRaises(ValueError):
-            build_blended_rollup([(r1, raw1), (r2, raw2)])
+        mixed_rollup = build_blended_rollup([(r1, raw1), (r2_diff_eng, raw2_diff_eng)])
+        self.assertEqual(mixed_rollup["sensor_engine_version"], "mixed")
+        self.assertEqual(
+            mixed_rollup["sensor_engine_versions"],
+            {"set-one": "synthetic-v1", "set-two": "different-v2"},
+        )
+
+        r2_same_eng, raw2_same_eng = score_dataset(
+            m2,
+            _make_labels([_pr_rec("pr_02", [], [])], dataset_id="set-two", engine_version="synthetic-v1"),
+            manifest_sha256="c" * 64,
+            labels_sha256="d" * 64,
+        )
+        uniform_rollup = build_blended_rollup([(r1, raw1), (r2_same_eng, raw2_same_eng)])
+        self.assertEqual(uniform_rollup["sensor_engine_version"], "synthetic-v1")
+        self.assertEqual(
+            uniform_rollup["sensor_engine_versions"],
+            {"set-one": "synthetic-v1", "set-two": "synthetic-v1"},
+        )
 
     def test_synthetic_tamper_and_corrupt_json_detection(self) -> None:
         # Fast (<20ms) synthetic tamper + corrupt-JSON detection (M1, M12, M14b)
@@ -475,7 +505,9 @@ class TestScorerInvariants(unittest.TestCase):
             rc = scorer_main(["--repo-root", str(REPO_ROOT), "--verify"])
         output = buf.getvalue()
         self.assertEqual(rc, 0, f"Live --verify failed:\n{output}")
-        self.assertIn("PASS blended-180.json", output)
+        self.assertIn("PASS greptile:", output)
+        self.assertIn("PASS qodo:", output)
+        self.assertIn("PASS blended-240.json", output)
 
 
 if __name__ == "__main__":

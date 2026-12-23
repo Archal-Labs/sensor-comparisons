@@ -24,9 +24,11 @@ ALLOWED_DATASETS: Set[str] = {
     "cursor-bugbot",
     "devin-review",
     "github-copilot",
+    "greptile",
     "openai-codex",
+    "qodo",
 }
-ALLOWED_RESULT_STEMS: Set[str] = ALLOWED_DATASETS | {"blended-180"}
+ALLOWED_RESULT_STEMS: Set[str] = ALLOWED_DATASETS | {"blended-240"}
 
 REQUIRED_ROOT_FILES: Set[str] = {
     "LICENSE",

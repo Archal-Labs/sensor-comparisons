@@ -39,8 +39,10 @@ class TestSchemaValidation(unittest.TestCase):
             ok_quotas, counts = validate_stratum_quotas(manifest["prs"])
             self.assertTrue(ok_quotas, f"Unexpected stratum counts on {ds_id}: {counts}")
 
-        rollup = json.loads((REPO_ROOT / "results" / "blended-180.json").read_text(encoding="utf-8"))
+        rollup = json.loads((REPO_ROOT / "results" / "blended-240.json").read_text(encoding="utf-8"))
         validate_rollup(rollup)
+        self.assertEqual(rollup["sensor_engine_version"], "mixed")
+        self.assertEqual(len(rollup["sensor_engine_versions"]), len(ALLOWED_DATASETS))
 
     def test_manifest_rejects_forbidden_keys_traversal_and_bounds(self) -> None:
         base = json.loads(
@@ -171,11 +173,22 @@ class TestSchemaValidation(unittest.TestCase):
         with self.assertRaises(SchemaValidationError):
             validate_results(mutated_res)
 
-        rollup = json.loads((REPO_ROOT / "results" / "blended-180.json").read_text(encoding="utf-8"))
+        rollup = json.loads((REPO_ROOT / "results" / "blended-240.json").read_text(encoding="utf-8"))
         mutated_rol = copy.deepcopy(rollup)
         mutated_rol["modes"]["sensor_v1_deep"]["cohort"]["rogue_key"] = 1
         with self.assertRaises(SchemaValidationError):
             validate_rollup(mutated_rol)
+
+        # Inconsistent sensor_engine_version vs sensor_engine_versions rejected
+        bad_ev = copy.deepcopy(rollup)
+        bad_ev["sensor_engine_version"] = "sensor-v1@d2abb0a"
+        with self.assertRaises(SchemaValidationError):
+            validate_rollup(bad_ev)
+
+        missing_ev = copy.deepcopy(rollup)
+        missing_ev["sensor_engine_versions"].pop("qodo")
+        with self.assertRaises(SchemaValidationError):
+            validate_rollup(missing_ev)
 
     def test_strata_helpers(self) -> None:
         self.assertEqual(bucket_code_loc(40), "small")

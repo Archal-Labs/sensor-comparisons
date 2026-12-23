@@ -34,6 +34,8 @@ Third-party company and product names appear in plain text solely to identify th
 - **Cubic** is a trademark of **MRGE, Inc.**
 - **CodeRabbit** is a trademark of **CodeRabbit, Inc.**
 - **Devin** and **Devin Review** are trademarks of **Cognition AI, Inc.**
+- **Greptile** is a product name or trademark of **Tabnam, Inc.** (doing business as Greptile).
+- **Qodo** is a product name, trademark, or registered trademark of **Codium Ltd.** and **CodiumAI, Inc.**
 
 Archal Labs is not affiliated with, sponsored by, or endorsed by any of these organizations. No third-party logos, stylized marks, or brand assets are included.
 

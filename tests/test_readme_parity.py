@@ -19,7 +19,9 @@ EXPECTED_SLUGS: List[str] = [
     "cubic",
     "coderabbit",
     "devin-review",
-    "blended-180",
+    "greptile",
+    "qodo",
+    "blended-240",
 ]
 
 RESULT_LINK_RE = re.compile(r"\[[^\]]+\]\(results/([a-z0-9-]+)\.json\)")
@@ -63,7 +65,7 @@ def _parse_section_tables(readme_text: str) -> List[Tuple[str, List[str], List[L
 
 def _load_view(slug: str, mode: str, view_name: str) -> Dict[str, object]:
     data = json.loads((RESULTS_DIR / f"{slug}.json").read_text(encoding="utf-8"))
-    if slug == "blended-180":
+    if slug == "blended-240":
         return data["modes"][mode]["views"][view_name]
     matches = [k for k in data["comparisons"] if k.startswith(mode)]
     if len(matches) != 1:
@@ -101,7 +103,7 @@ def _expected_delta_ci(view: Dict[str, object]) -> str:
 
 
 def _expected_outcome(slug: str, view: Dict[str, object], mode: str) -> str:
-    if slug == "blended-180":
+    if slug == "blended-240":
         dsr = view["dataset_stat_record"]
         return f"**{dsr['wins']}W/{dsr['losses']}L/{dsr['ties']} inc.**"
     winner = view["winner"]
@@ -240,6 +242,10 @@ class TestReadmeParity(unittest.TestCase):
         bugbot_med = _load_view("cursor-bugbot", "sensor_v1_standard", "severity_ge_medium")
         bm_lo, bm_hi = bugbot_med["arm_b"]["precision_wilson_95"]
         self.assertIn(f"[{_fmt_pct(bm_lo)}, {_fmt_pct(bm_hi)}]", self.readme_text)
+
+        greptile_all = _load_view("greptile", "sensor_v1_standard", "all_posted")
+        g_lo, g_hi = greptile_all["arm_b"]["precision_wilson_95"]
+        self.assertIn(f"[{_fmt_pct(g_lo)}, {_fmt_pct(g_hi)}]", self.readme_text)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,1976 @@
+{
+  "comparisons": {
+    "sensor_v1_deep_vs_greptile": {
+      "arm_a": "sensor_v1_deep",
+      "arm_b": "greptile",
+      "by_size_band": {
+        "gt_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.921,
+              "name": "sensor_v1_deep",
+              "posted": 68,
+              "precision": 0.941,
+              "recall": 0.901,
+              "tp": 64
+            },
+            "arm_b": {
+              "f1": 0.379,
+              "name": "greptile",
+              "posted": 24,
+              "precision": 0.75,
+              "recall": 0.254,
+              "tp": 18
+            },
+            "delta_f1": 0.542,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 12,
+            "union_total": 71
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.911,
+              "name": "sensor_v1_deep",
+              "posted": 55,
+              "precision": 0.927,
+              "recall": 0.895,
+              "tp": 51
+            },
+            "arm_b": {
+              "f1": 0.425,
+              "name": "greptile",
+              "posted": 23,
+              "precision": 0.739,
+              "recall": 0.298,
+              "tp": 17
+            },
+            "delta_f1": 0.486,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 12,
+            "union_total": 57
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.921,
+              "name": "sensor_v1_deep",
+              "posted": 68,
+              "precision": 0.941,
+              "recall": 0.901,
+              "tp": 64
+            },
+            "arm_b": {
+              "f1": 0.379,
+              "name": "greptile",
+              "posted": 24,
+              "precision": 0.75,
+              "recall": 0.254,
+              "tp": 18
+            },
+            "delta_f1": 0.542,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 12,
+            "union_total": 71
+          }
+        },
+        "lte_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.877,
+              "name": "sensor_v1_deep",
+              "posted": 29,
+              "precision": 0.862,
+              "recall": 0.893,
+              "tp": 25
+            },
+            "arm_b": {
+              "f1": 0.553,
+              "name": "greptile",
+              "posted": 19,
+              "precision": 0.684,
+              "recall": 0.464,
+              "tp": 13
+            },
+            "delta_f1": 0.324,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 18,
+            "union_total": 28
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.851,
+              "name": "sensor_v1_deep",
+              "posted": 24,
+              "precision": 0.833,
+              "recall": 0.87,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.585,
+              "name": "greptile",
+              "posted": 18,
+              "precision": 0.667,
+              "recall": 0.522,
+              "tp": 12
+            },
+            "delta_f1": 0.266,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 18,
+            "union_total": 23
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.877,
+              "name": "sensor_v1_deep",
+              "posted": 29,
+              "precision": 0.862,
+              "recall": 0.893,
+              "tp": 25
+            },
+            "arm_b": {
+              "f1": 0.553,
+              "name": "greptile",
+              "posted": 19,
+              "precision": 0.684,
+              "recall": 0.464,
+              "tp": 13
+            },
+            "delta_f1": 0.324,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 18,
+            "union_total": 28
+          }
+        }
+      },
+      "by_stratum": {
+        "large": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.909,
+              "name": "sensor_v1_deep",
+              "posted": 11,
+              "precision": 0.909,
+              "recall": 0.909,
+              "tp": 10
+            },
+            "arm_b": {
+              "f1": 0.444,
+              "name": "greptile",
+              "posted": 7,
+              "precision": 0.571,
+              "recall": 0.364,
+              "tp": 4
+            },
+            "delta_f1": 0.465,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 9,
+            "union_total": 11
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.9,
+              "name": "sensor_v1_deep",
+              "posted": 10,
+              "precision": 0.9,
+              "recall": 0.9,
+              "tp": 9
+            },
+            "arm_b": {
+              "f1": 0.471,
+              "name": "greptile",
+              "posted": 7,
+              "precision": 0.571,
+              "recall": 0.4,
+              "tp": 4
+            },
+            "delta_f1": 0.429,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 9,
+            "union_total": 10
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.909,
+              "name": "sensor_v1_deep",
+              "posted": 11,
+              "precision": 0.909,
+              "recall": 0.909,
+              "tp": 10
+            },
+            "arm_b": {
+              "f1": 0.444,
+              "name": "greptile",
+              "posted": 7,
+              "precision": 0.571,
+              "recall": 0.364,
+              "tp": 4
+            },
+            "delta_f1": 0.465,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 9,
+            "union_total": 11
+          }
+        },
+        "medium": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.865,
+              "name": "sensor_v1_deep",
+              "posted": 19,
+              "precision": 0.842,
+              "recall": 0.889,
+              "tp": 16
+            },
+            "arm_b": {
+              "f1": 0.667,
+              "name": "greptile",
+              "posted": 12,
+              "precision": 0.833,
+              "recall": 0.556,
+              "tp": 10
+            },
+            "delta_f1": 0.198,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 9,
+            "union_total": 18
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.828,
+              "name": "sensor_v1_deep",
+              "posted": 15,
+              "precision": 0.8,
+              "recall": 0.857,
+              "tp": 12
+            },
+            "arm_b": {
+              "f1": 0.72,
+              "name": "greptile",
+              "posted": 11,
+              "precision": 0.818,
+              "recall": 0.643,
+              "tp": 9
+            },
+            "delta_f1": 0.108,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 9,
+            "union_total": 14
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.865,
+              "name": "sensor_v1_deep",
+              "posted": 19,
+              "precision": 0.842,
+              "recall": 0.889,
+              "tp": 16
+            },
+            "arm_b": {
+              "f1": 0.667,
+              "name": "greptile",
+              "posted": 12,
+              "precision": 0.833,
+              "recall": 0.556,
+              "tp": 10
+            },
+            "delta_f1": 0.198,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 9,
+            "union_total": 18
+          }
+        },
+        "small": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 1.0,
+              "name": "sensor_v1_deep",
+              "posted": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 2
+            },
+            "arm_b": {
+              "f1": 0.333,
+              "name": "greptile",
+              "posted": 4,
+              "precision": 0.25,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "delta_f1": 0.667,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 5,
+            "union_total": 2
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 1.0,
+              "name": "sensor_v1_deep",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 0.4,
+              "name": "greptile",
+              "posted": 4,
+              "precision": 0.25,
+              "recall": 1.0,
+              "tp": 1
+            },
+            "delta_f1": 0.6,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 5,
+            "union_total": 1
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 1.0,
+              "name": "sensor_v1_deep",
+              "posted": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 2
+            },
+            "arm_b": {
+              "f1": 0.333,
+              "name": "greptile",
+              "posted": 4,
+              "precision": 0.25,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "delta_f1": 0.667,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 5,
+            "union_total": 2
+          }
+        },
+        "xl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.917,
+              "name": "sensor_v1_deep",
+              "posted": 24,
+              "precision": 0.917,
+              "recall": 0.917,
+              "tp": 22
+            },
+            "arm_b": {
+              "f1": 0.438,
+              "name": "greptile",
+              "posted": 8,
+              "precision": 0.875,
+              "recall": 0.292,
+              "tp": 7
+            },
+            "delta_f1": 0.479,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 5,
+            "union_total": 24
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.895,
+              "name": "sensor_v1_deep",
+              "posted": 19,
+              "precision": 0.895,
+              "recall": 0.895,
+              "tp": 17
+            },
+            "arm_b": {
+              "f1": 0.519,
+              "name": "greptile",
+              "posted": 8,
+              "precision": 0.875,
+              "recall": 0.368,
+              "tp": 7
+            },
+            "delta_f1": 0.376,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 5,
+            "union_total": 19
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.917,
+              "name": "sensor_v1_deep",
+              "posted": 24,
+              "precision": 0.917,
+              "recall": 0.917,
+              "tp": 22
+            },
+            "arm_b": {
+              "f1": 0.438,
+              "name": "greptile",
+              "posted": 8,
+              "precision": 0.875,
+              "recall": 0.292,
+              "tp": 7
+            },
+            "delta_f1": 0.479,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 5,
+            "union_total": 24
+          }
+        },
+        "xxl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.918,
+              "name": "sensor_v1_deep",
+              "posted": 41,
+              "precision": 0.951,
+              "recall": 0.886,
+              "tp": 39
+            },
+            "arm_b": {
+              "f1": 0.321,
+              "name": "greptile",
+              "posted": 12,
+              "precision": 0.75,
+              "recall": 0.205,
+              "tp": 9
+            },
+            "delta_f1": 0.596,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 2,
+            "union_total": 44
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.914,
+              "name": "sensor_v1_deep",
+              "posted": 34,
+              "precision": 0.941,
+              "recall": 0.889,
+              "tp": 32
+            },
+            "arm_b": {
+              "f1": 0.34,
+              "name": "greptile",
+              "posted": 11,
+              "precision": 0.727,
+              "recall": 0.222,
+              "tp": 8
+            },
+            "delta_f1": 0.574,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 2,
+            "union_total": 36
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.918,
+              "name": "sensor_v1_deep",
+              "posted": 41,
+              "precision": 0.951,
+              "recall": 0.886,
+              "tp": 39
+            },
+            "arm_b": {
+              "f1": 0.321,
+              "name": "greptile",
+              "posted": 12,
+              "precision": 0.75,
+              "recall": 0.205,
+              "tp": 9
+            },
+            "delta_f1": 0.596,
+            "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+            "pr_count": 2,
+            "union_total": 44
+          }
+        }
+      },
+      "cohort": {
+        "arm_a_finding_judge_errors": 0,
+        "arm_a_latency": {
+          "count": 30,
+          "mean_s": 265.3,
+          "median_s": 180.0
+        },
+        "arm_a_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "arm_b_finding_judge_errors": 1,
+        "arm_b_latency": null,
+        "arm_b_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "excluded_prs": [],
+        "judged_prs": 30,
+        "manifest_prs": 30
+      },
+      "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+      "views": {
+        "all_posted": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.908,
+            "f1_boot_95": [
+              0.847,
+              0.949
+            ],
+            "fp": 8,
+            "name": "sensor_v1_deep",
+            "posted": 97,
+            "precision": 0.918,
+            "precision_boot_95": [
+              0.833,
+              0.971
+            ],
+            "precision_wilson_95": [
+              0.846,
+              0.958
+            ],
+            "recall": 0.899,
+            "recall_boot_95": [
+              0.845,
+              0.945
+            ],
+            "recall_wilson_95": [
+              0.824,
+              0.944
+            ],
+            "tp": 89
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.437,
+            "f1_boot_95": [
+              0.317,
+              0.582
+            ],
+            "fp": 12,
+            "name": "greptile",
+            "posted": 43,
+            "precision": 0.721,
+            "precision_boot_95": [
+              0.543,
+              0.868
+            ],
+            "precision_wilson_95": [
+              0.573,
+              0.833
+            ],
+            "recall": 0.313,
+            "recall_boot_95": [
+              0.215,
+              0.472
+            ],
+            "recall_wilson_95": [
+              0.23,
+              0.41
+            ],
+            "tp": 31
+          },
+          "delta_f1": 0.472,
+          "delta_f1_ci_95": [
+            0.319,
+            0.59
+          ],
+          "delta_precision": 0.197,
+          "delta_precision_ci_95": [
+            0.025,
+            0.367
+          ],
+          "delta_recall": 0.586,
+          "delta_recall_ci_95": [
+            0.421,
+            0.694
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.833,
+              0.973
+            ],
+            "arm_b_precision_boot_95": [
+              0.548,
+              0.861
+            ],
+            "delta_f1_ci_95": [
+              0.319,
+              0.586
+            ],
+            "delta_precision_ci_95": [
+              0.022,
+              0.37
+            ],
+            "delta_recall_ci_95": [
+              0.427,
+              0.688
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 24,
+          "pareto": {
+            "loss": 1,
+            "sign_p": 0.0003,
+            "tie": 13,
+            "tie_equal": 8,
+            "tie_tradeoff": 5,
+            "win": 16
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 1.0,
+            "arm_a_quiet": 9,
+            "arm_b_pct": 0.667,
+            "arm_b_quiet": 6,
+            "mutual_zero_bug_prs": 9
+          },
+          "recall_p": 0.0001,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.833,
+              0.973
+            ],
+            "arm_b_precision_boot_95": [
+              0.548,
+              0.861
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              0.319,
+              0.586
+            ],
+            "delta_precision_ci_95": [
+              0.022,
+              0.37
+            ],
+            "delta_recall_ci_95": [
+              0.427,
+              0.688
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 2.87,
+          "union": {
+            "arm_a_only": 68,
+            "arm_b_only": 10,
+            "shared": 21,
+            "total": 99
+          },
+          "winner": "sensor_v1_deep"
+        },
+        "judge_severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.893,
+            "f1_boot_95": [
+              0.812,
+              0.947
+            ],
+            "fp": 8,
+            "name": "sensor_v1_deep",
+            "posted": 79,
+            "precision": 0.899,
+            "precision_boot_95": [
+              0.789,
+              0.964
+            ],
+            "precision_wilson_95": [
+              0.813,
+              0.948
+            ],
+            "recall": 0.887,
+            "recall_boot_95": [
+              0.817,
+              0.945
+            ],
+            "recall_wilson_95": [
+              0.8,
+              0.94
+            ],
+            "tp": 71
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.479,
+            "f1_boot_95": [
+              0.354,
+              0.627
+            ],
+            "fp": 12,
+            "name": "greptile",
+            "posted": 41,
+            "precision": 0.707,
+            "precision_boot_95": [
+              0.529,
+              0.862
+            ],
+            "precision_wilson_95": [
+              0.555,
+              0.824
+            ],
+            "recall": 0.362,
+            "recall_boot_95": [
+              0.253,
+              0.542
+            ],
+            "recall_wilson_95": [
+              0.266,
+              0.472
+            ],
+            "tp": 29
+          },
+          "delta_f1": 0.414,
+          "delta_f1_ci_95": [
+            0.245,
+            0.546
+          ],
+          "delta_precision": 0.191,
+          "delta_precision_ci_95": [
+            0.003,
+            0.369
+          ],
+          "delta_recall": 0.525,
+          "delta_recall_ci_95": [
+            0.333,
+            0.645
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.789,
+              0.967
+            ],
+            "arm_b_precision_boot_95": [
+              0.533,
+              0.854
+            ],
+            "delta_f1_ci_95": [
+              0.246,
+              0.542
+            ],
+            "delta_precision_ci_95": [
+              0.001,
+              0.37
+            ],
+            "delta_recall_ci_95": [
+              0.333,
+              0.643
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 24,
+          "pareto": {
+            "loss": 2,
+            "sign_p": 0.0023,
+            "tie": 13,
+            "tie_equal": 9,
+            "tie_tradeoff": 4,
+            "win": 15
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.909,
+            "arm_a_quiet": 10,
+            "arm_b_pct": 0.636,
+            "arm_b_quiet": 7,
+            "mutual_zero_bug_prs": 11
+          },
+          "recall_p": 0.0001,
+          "recall_p_method": "exact",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.789,
+              0.967
+            ],
+            "arm_b_precision_boot_95": [
+              0.533,
+              0.854
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              0.246,
+              0.542
+            ],
+            "delta_precision_ci_95": [
+              0.001,
+              0.37
+            ],
+            "delta_recall_ci_95": [
+              0.333,
+              0.643
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 2.45,
+          "union": {
+            "arm_a_only": 51,
+            "arm_b_only": 9,
+            "shared": 20,
+            "total": 80
+          },
+          "winner": "sensor_v1_deep"
+        },
+        "severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.908,
+            "f1_boot_95": [
+              0.847,
+              0.949
+            ],
+            "fp": 8,
+            "name": "sensor_v1_deep",
+            "posted": 97,
+            "precision": 0.918,
+            "precision_boot_95": [
+              0.833,
+              0.971
+            ],
+            "precision_wilson_95": [
+              0.846,
+              0.958
+            ],
+            "recall": 0.899,
+            "recall_boot_95": [
+              0.845,
+              0.945
+            ],
+            "recall_wilson_95": [
+              0.824,
+              0.944
+            ],
+            "tp": 89
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.437,
+            "f1_boot_95": [
+              0.317,
+              0.582
+            ],
+            "fp": 12,
+            "name": "greptile",
+            "posted": 43,
+            "precision": 0.721,
+            "precision_boot_95": [
+              0.543,
+              0.868
+            ],
+            "precision_wilson_95": [
+              0.573,
+              0.833
+            ],
+            "recall": 0.313,
+            "recall_boot_95": [
+              0.215,
+              0.472
+            ],
+            "recall_wilson_95": [
+              0.23,
+              0.41
+            ],
+            "tp": 31
+          },
+          "delta_f1": 0.472,
+          "delta_f1_ci_95": [
+            0.319,
+            0.59
+          ],
+          "delta_precision": 0.197,
+          "delta_precision_ci_95": [
+            0.025,
+            0.367
+          ],
+          "delta_recall": 0.586,
+          "delta_recall_ci_95": [
+            0.421,
+            0.694
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+greptile",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.833,
+              0.973
+            ],
+            "arm_b_precision_boot_95": [
+              0.548,
+              0.861
+            ],
+            "delta_f1_ci_95": [
+              0.319,
+              0.586
+            ],
+            "delta_precision_ci_95": [
+              0.022,
+              0.37
+            ],
+            "delta_recall_ci_95": [
+              0.427,
+              0.688
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 24,
+          "pareto": {
+            "loss": 1,
+            "sign_p": 0.0003,
+            "tie": 13,
+            "tie_equal": 8,
+            "tie_tradeoff": 5,
+            "win": 16
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 1.0,
+            "arm_a_quiet": 9,
+            "arm_b_pct": 0.667,
+            "arm_b_quiet": 6,
+            "mutual_zero_bug_prs": 9
+          },
+          "recall_p": 0.0001,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.833,
+              0.973
+            ],
+            "arm_b_precision_boot_95": [
+              0.548,
+              0.861
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              0.319,
+              0.586
+            ],
+            "delta_precision_ci_95": [
+              0.022,
+              0.37
+            ],
+            "delta_recall_ci_95": [
+              0.427,
+              0.688
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 2.87,
+          "union": {
+            "arm_a_only": 68,
+            "arm_b_only": 10,
+            "shared": 21,
+            "total": 99
+          },
+          "winner": "sensor_v1_deep"
+        }
+      }
+    },
+    "sensor_v1_standard_vs_greptile": {
+      "arm_a": "sensor_v1_standard",
+      "arm_b": "greptile",
+      "by_size_band": {
+        "gt_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.897,
+              "name": "sensor_v1_standard",
+              "posted": 53,
+              "precision": 0.906,
+              "recall": 0.889,
+              "tp": 48
+            },
+            "arm_b": {
+              "f1": 0.462,
+              "name": "greptile",
+              "posted": 24,
+              "precision": 0.75,
+              "recall": 0.333,
+              "tp": 18
+            },
+            "delta_f1": 0.436,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 12,
+            "union_total": 54
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.884,
+              "name": "sensor_v1_standard",
+              "posted": 43,
+              "precision": 0.884,
+              "recall": 0.884,
+              "tp": 38
+            },
+            "arm_b": {
+              "f1": 0.515,
+              "name": "greptile",
+              "posted": 23,
+              "precision": 0.739,
+              "recall": 0.395,
+              "tp": 17
+            },
+            "delta_f1": 0.369,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 12,
+            "union_total": 43
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.897,
+              "name": "sensor_v1_standard",
+              "posted": 53,
+              "precision": 0.906,
+              "recall": 0.889,
+              "tp": 48
+            },
+            "arm_b": {
+              "f1": 0.462,
+              "name": "greptile",
+              "posted": 24,
+              "precision": 0.75,
+              "recall": 0.333,
+              "tp": 18
+            },
+            "delta_f1": 0.436,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 12,
+            "union_total": 54
+          }
+        },
+        "lte_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.84,
+              "name": "sensor_v1_standard",
+              "posted": 23,
+              "precision": 0.913,
+              "recall": 0.778,
+              "tp": 21
+            },
+            "arm_b": {
+              "f1": 0.565,
+              "name": "greptile",
+              "posted": 19,
+              "precision": 0.684,
+              "recall": 0.481,
+              "tp": 13
+            },
+            "delta_f1": 0.275,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 18,
+            "union_total": 27
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.829,
+              "name": "sensor_v1_standard",
+              "posted": 19,
+              "precision": 0.895,
+              "recall": 0.773,
+              "tp": 17
+            },
+            "arm_b": {
+              "f1": 0.6,
+              "name": "greptile",
+              "posted": 18,
+              "precision": 0.667,
+              "recall": 0.545,
+              "tp": 12
+            },
+            "delta_f1": 0.229,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 18,
+            "union_total": 22
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.84,
+              "name": "sensor_v1_standard",
+              "posted": 23,
+              "precision": 0.913,
+              "recall": 0.778,
+              "tp": 21
+            },
+            "arm_b": {
+              "f1": 0.565,
+              "name": "greptile",
+              "posted": 19,
+              "precision": 0.684,
+              "recall": 0.481,
+              "tp": 13
+            },
+            "delta_f1": 0.275,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 18,
+            "union_total": 27
+          }
+        }
+      },
+      "by_stratum": {
+        "large": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.818,
+              "name": "sensor_v1_standard",
+              "posted": 12,
+              "precision": 0.75,
+              "recall": 0.9,
+              "tp": 9
+            },
+            "arm_b": {
+              "f1": 0.471,
+              "name": "greptile",
+              "posted": 7,
+              "precision": 0.571,
+              "recall": 0.4,
+              "tp": 4
+            },
+            "delta_f1": 0.348,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 9,
+            "union_total": 10
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.8,
+              "name": "sensor_v1_standard",
+              "posted": 11,
+              "precision": 0.727,
+              "recall": 0.889,
+              "tp": 8
+            },
+            "arm_b": {
+              "f1": 0.5,
+              "name": "greptile",
+              "posted": 7,
+              "precision": 0.571,
+              "recall": 0.444,
+              "tp": 4
+            },
+            "delta_f1": 0.3,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 9,
+            "union_total": 9
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.818,
+              "name": "sensor_v1_standard",
+              "posted": 12,
+              "precision": 0.75,
+              "recall": 0.9,
+              "tp": 9
+            },
+            "arm_b": {
+              "f1": 0.471,
+              "name": "greptile",
+              "posted": 7,
+              "precision": 0.571,
+              "recall": 0.4,
+              "tp": 4
+            },
+            "delta_f1": 0.348,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 9,
+            "union_total": 10
+          }
+        },
+        "medium": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.848,
+              "name": "sensor_v1_standard",
+              "posted": 15,
+              "precision": 0.933,
+              "recall": 0.778,
+              "tp": 14
+            },
+            "arm_b": {
+              "f1": 0.667,
+              "name": "greptile",
+              "posted": 12,
+              "precision": 0.833,
+              "recall": 0.556,
+              "tp": 10
+            },
+            "delta_f1": 0.182,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 9,
+            "union_total": 18
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.857,
+              "name": "sensor_v1_standard",
+              "posted": 13,
+              "precision": 0.923,
+              "recall": 0.8,
+              "tp": 12
+            },
+            "arm_b": {
+              "f1": 0.692,
+              "name": "greptile",
+              "posted": 11,
+              "precision": 0.818,
+              "recall": 0.6,
+              "tp": 9
+            },
+            "delta_f1": 0.165,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 9,
+            "union_total": 15
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.848,
+              "name": "sensor_v1_standard",
+              "posted": 15,
+              "precision": 0.933,
+              "recall": 0.778,
+              "tp": 14
+            },
+            "arm_b": {
+              "f1": 0.667,
+              "name": "greptile",
+              "posted": 12,
+              "precision": 0.833,
+              "recall": 0.556,
+              "tp": 10
+            },
+            "delta_f1": 0.182,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 9,
+            "union_total": 18
+          }
+        },
+        "small": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_standard",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 0.333,
+              "name": "greptile",
+              "posted": 4,
+              "precision": 0.25,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "delta_f1": 0.333,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 5,
+            "union_total": 2
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.0,
+              "name": "sensor_v1_standard",
+              "posted": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "arm_b": {
+              "f1": 0.4,
+              "name": "greptile",
+              "posted": 4,
+              "precision": 0.25,
+              "recall": 1.0,
+              "tp": 1
+            },
+            "delta_f1": -0.4,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 5,
+            "union_total": 1
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_standard",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 0.333,
+              "name": "greptile",
+              "posted": 4,
+              "precision": 0.25,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "delta_f1": 0.333,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 5,
+            "union_total": 2
+          }
+        },
+        "xl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.914,
+              "name": "sensor_v1_standard",
+              "posted": 17,
+              "precision": 0.941,
+              "recall": 0.889,
+              "tp": 16
+            },
+            "arm_b": {
+              "f1": 0.538,
+              "name": "greptile",
+              "posted": 8,
+              "precision": 0.875,
+              "recall": 0.389,
+              "tp": 7
+            },
+            "delta_f1": 0.376,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 5,
+            "union_total": 18
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.889,
+              "name": "sensor_v1_standard",
+              "posted": 13,
+              "precision": 0.923,
+              "recall": 0.857,
+              "tp": 12
+            },
+            "arm_b": {
+              "f1": 0.636,
+              "name": "greptile",
+              "posted": 8,
+              "precision": 0.875,
+              "recall": 0.5,
+              "tp": 7
+            },
+            "delta_f1": 0.253,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 5,
+            "union_total": 14
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.914,
+              "name": "sensor_v1_standard",
+              "posted": 17,
+              "precision": 0.941,
+              "recall": 0.889,
+              "tp": 16
+            },
+            "arm_b": {
+              "f1": 0.538,
+              "name": "greptile",
+              "posted": 8,
+              "precision": 0.875,
+              "recall": 0.389,
+              "tp": 7
+            },
+            "delta_f1": 0.376,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 5,
+            "union_total": 18
+          }
+        },
+        "xxl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.906,
+              "name": "sensor_v1_standard",
+              "posted": 31,
+              "precision": 0.935,
+              "recall": 0.879,
+              "tp": 29
+            },
+            "arm_b": {
+              "f1": 0.4,
+              "name": "greptile",
+              "posted": 12,
+              "precision": 0.75,
+              "recall": 0.273,
+              "tp": 9
+            },
+            "delta_f1": 0.506,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 2,
+            "union_total": 33
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.902,
+              "name": "sensor_v1_standard",
+              "posted": 25,
+              "precision": 0.92,
+              "recall": 0.885,
+              "tp": 23
+            },
+            "arm_b": {
+              "f1": 0.432,
+              "name": "greptile",
+              "posted": 11,
+              "precision": 0.727,
+              "recall": 0.308,
+              "tp": 8
+            },
+            "delta_f1": 0.47,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 2,
+            "union_total": 26
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.906,
+              "name": "sensor_v1_standard",
+              "posted": 31,
+              "precision": 0.935,
+              "recall": 0.879,
+              "tp": 29
+            },
+            "arm_b": {
+              "f1": 0.4,
+              "name": "greptile",
+              "posted": 12,
+              "precision": 0.75,
+              "recall": 0.273,
+              "tp": 9
+            },
+            "delta_f1": 0.506,
+            "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+            "pr_count": 2,
+            "union_total": 33
+          }
+        }
+      },
+      "cohort": {
+        "arm_a_finding_judge_errors": 0,
+        "arm_a_latency": {
+          "count": 30,
+          "mean_s": 171.7,
+          "median_s": 124.6
+        },
+        "arm_a_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "arm_b_finding_judge_errors": 1,
+        "arm_b_latency": null,
+        "arm_b_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "excluded_prs": [],
+        "judged_prs": 30,
+        "manifest_prs": 30
+      },
+      "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+      "views": {
+        "all_posted": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.879,
+            "f1_boot_95": [
+              0.797,
+              0.932
+            ],
+            "fp": 7,
+            "name": "sensor_v1_standard",
+            "posted": 76,
+            "precision": 0.908,
+            "precision_boot_95": [
+              0.792,
+              0.974
+            ],
+            "precision_wilson_95": [
+              0.822,
+              0.955
+            ],
+            "recall": 0.852,
+            "recall_boot_95": [
+              0.761,
+              0.921
+            ],
+            "recall_wilson_95": [
+              0.759,
+              0.913
+            ],
+            "tp": 69
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.5,
+            "f1_boot_95": [
+              0.371,
+              0.64
+            ],
+            "fp": 12,
+            "name": "greptile",
+            "posted": 43,
+            "precision": 0.721,
+            "precision_boot_95": [
+              0.543,
+              0.868
+            ],
+            "precision_wilson_95": [
+              0.573,
+              0.833
+            ],
+            "recall": 0.383,
+            "recall_boot_95": [
+              0.27,
+              0.538
+            ],
+            "recall_wilson_95": [
+              0.284,
+              0.492
+            ],
+            "tp": 31
+          },
+          "delta_f1": 0.379,
+          "delta_f1_ci_95": [
+            0.189,
+            0.535
+          ],
+          "delta_precision": 0.187,
+          "delta_precision_ci_95": [
+            -0.009,
+            0.364
+          ],
+          "delta_recall": 0.469,
+          "delta_recall_ci_95": [
+            0.25,
+            0.628
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.793,
+              0.978
+            ],
+            "arm_b_precision_boot_95": [
+              0.548,
+              0.861
+            ],
+            "delta_f1_ci_95": [
+              0.19,
+              0.533
+            ],
+            "delta_precision_ci_95": [
+              -0.005,
+              0.365
+            ],
+            "delta_recall_ci_95": [
+              0.25,
+              0.625
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "paired_support_prs": 26,
+          "pareto": {
+            "loss": 4,
+            "sign_p": 0.0118,
+            "tie": 10,
+            "tie_equal": 6,
+            "tie_tradeoff": 4,
+            "win": 16
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.857,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 0.714,
+            "arm_b_quiet": 5,
+            "mutual_zero_bug_prs": 7
+          },
+          "recall_p": 0.0005,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.793,
+              0.978
+            ],
+            "arm_b_precision_boot_95": [
+              0.548,
+              0.861
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              0.19,
+              0.533
+            ],
+            "delta_precision_ci_95": [
+              -0.005,
+              0.365
+            ],
+            "delta_recall_ci_95": [
+              0.25,
+              0.625
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "tp_ratio": 2.23,
+          "union": {
+            "arm_a_only": 50,
+            "arm_b_only": 12,
+            "shared": 19,
+            "total": 81
+          },
+          "winner": "sensor_v1_standard"
+        },
+        "judge_severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.866,
+            "f1_boot_95": [
+              0.75,
+              0.936
+            ],
+            "fp": 7,
+            "name": "sensor_v1_standard",
+            "posted": 62,
+            "precision": 0.887,
+            "precision_boot_95": [
+              0.74,
+              0.968
+            ],
+            "precision_wilson_95": [
+              0.785,
+              0.944
+            ],
+            "recall": 0.846,
+            "recall_boot_95": [
+              0.737,
+              0.926
+            ],
+            "recall_wilson_95": [
+              0.739,
+              0.914
+            ],
+            "tp": 55
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.547,
+            "f1_boot_95": [
+              0.4,
+              0.697
+            ],
+            "fp": 12,
+            "name": "greptile",
+            "posted": 41,
+            "precision": 0.707,
+            "precision_boot_95": [
+              0.529,
+              0.862
+            ],
+            "precision_wilson_95": [
+              0.555,
+              0.824
+            ],
+            "recall": 0.446,
+            "recall_boot_95": [
+              0.312,
+              0.628
+            ],
+            "recall_wilson_95": [
+              0.332,
+              0.567
+            ],
+            "tp": 29
+          },
+          "delta_f1": 0.319,
+          "delta_f1_ci_95": [
+            0.101,
+            0.508
+          ],
+          "delta_precision": 0.18,
+          "delta_precision_ci_95": [
+            -0.047,
+            0.371
+          ],
+          "delta_recall": 0.4,
+          "delta_recall_ci_95": [
+            0.14,
+            0.6
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.744,
+              0.973
+            ],
+            "arm_b_precision_boot_95": [
+              0.533,
+              0.854
+            ],
+            "delta_f1_ci_95": [
+              0.102,
+              0.498
+            ],
+            "delta_precision_ci_95": [
+              -0.039,
+              0.371
+            ],
+            "delta_recall_ci_95": [
+              0.146,
+              0.588
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "paired_support_prs": 25,
+          "pareto": {
+            "loss": 4,
+            "sign_p": 0.049,
+            "tie": 13,
+            "tie_equal": 10,
+            "tie_tradeoff": 3,
+            "win": 13
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.889,
+            "arm_a_quiet": 8,
+            "arm_b_pct": 0.667,
+            "arm_b_quiet": 6,
+            "mutual_zero_bug_prs": 9
+          },
+          "recall_p": 0.0071,
+          "recall_p_method": "exact",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.744,
+              0.973
+            ],
+            "arm_b_precision_boot_95": [
+              0.533,
+              0.854
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              0.102,
+              0.498
+            ],
+            "delta_precision_ci_95": [
+              -0.039,
+              0.371
+            ],
+            "delta_recall_ci_95": [
+              0.146,
+              0.588
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "tp_ratio": 1.9,
+          "union": {
+            "arm_a_only": 36,
+            "arm_b_only": 10,
+            "shared": 19,
+            "total": 65
+          },
+          "winner": "sensor_v1_standard"
+        },
+        "severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.879,
+            "f1_boot_95": [
+              0.797,
+              0.932
+            ],
+            "fp": 7,
+            "name": "sensor_v1_standard",
+            "posted": 76,
+            "precision": 0.908,
+            "precision_boot_95": [
+              0.792,
+              0.974
+            ],
+            "precision_wilson_95": [
+              0.822,
+              0.955
+            ],
+            "recall": 0.852,
+            "recall_boot_95": [
+              0.761,
+              0.921
+            ],
+            "recall_wilson_95": [
+              0.759,
+              0.913
+            ],
+            "tp": 69
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.5,
+            "f1_boot_95": [
+              0.371,
+              0.64
+            ],
+            "fp": 12,
+            "name": "greptile",
+            "posted": 43,
+            "precision": 0.721,
+            "precision_boot_95": [
+              0.543,
+              0.868
+            ],
+            "precision_wilson_95": [
+              0.573,
+              0.833
+            ],
+            "recall": 0.383,
+            "recall_boot_95": [
+              0.27,
+              0.538
+            ],
+            "recall_wilson_95": [
+              0.284,
+              0.492
+            ],
+            "tp": 31
+          },
+          "delta_f1": 0.379,
+          "delta_f1_ci_95": [
+            0.189,
+            0.535
+          ],
+          "delta_precision": 0.187,
+          "delta_precision_ci_95": [
+            -0.009,
+            0.364
+          ],
+          "delta_recall": 0.469,
+          "delta_recall_ci_95": [
+            0.25,
+            0.628
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+greptile",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.793,
+              0.978
+            ],
+            "arm_b_precision_boot_95": [
+              0.548,
+              0.861
+            ],
+            "delta_f1_ci_95": [
+              0.19,
+              0.533
+            ],
+            "delta_precision_ci_95": [
+              -0.005,
+              0.365
+            ],
+            "delta_recall_ci_95": [
+              0.25,
+              0.625
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "paired_support_prs": 26,
+          "pareto": {
+            "loss": 4,
+            "sign_p": 0.0118,
+            "tie": 10,
+            "tie_equal": 6,
+            "tie_tradeoff": 4,
+            "win": 16
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.857,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 0.714,
+            "arm_b_quiet": 5,
+            "mutual_zero_bug_prs": 7
+          },
+          "recall_p": 0.0005,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.793,
+              0.978
+            ],
+            "arm_b_precision_boot_95": [
+              0.548,
+              0.861
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              0.19,
+              0.533
+            ],
+            "delta_precision_ci_95": [
+              -0.005,
+              0.365
+            ],
+            "delta_recall_ci_95": [
+              0.25,
+              0.625
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "tp_ratio": 2.23,
+          "union": {
+            "arm_a_only": 50,
+            "arm_b_only": 12,
+            "shared": 19,
+            "total": 81
+          },
+          "winner": "sensor_v1_standard"
+        }
+      }
+    }
+  },
+  "dataset_id": "greptile",
+  "display_name": "Greptile",
+  "labels_sha256": "b6a87d3c7c2a533bbe703ca016f9f81dca75e97286204f21a263a19ba5ed308b",
+  "manifest_sha256": "e826f91337d60ca364e12987e857870b3f5090d75211c358150c677fa7a7d640",
+  "schema_version": "sensor_comparisons_results_v1",
+  "scoring_config": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 42,
+    "cluster_namespace": "pairwise",
+    "high_precision_bootstrap_replicates": 10000,
+    "high_precision_bootstrap_seed": 20261215,
+    "min_paired_support": 5,
+    "permutation_replicates": 10000,
+    "permutation_seed_offset": 1009
+  },
+  "sensor_engine_version": "sensor-v1@a361a8c"
+}
