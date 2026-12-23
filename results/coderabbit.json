@@ -1,0 +1,1976 @@
+{
+  "comparisons": {
+    "sensor_v1_deep_vs_coderabbit": {
+      "arm_a": "sensor_v1_deep",
+      "arm_b": "coderabbit",
+      "by_size_band": {
+        "gt_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.733,
+              "name": "sensor_v1_deep",
+              "posted": 51,
+              "precision": 0.941,
+              "recall": 0.6,
+              "tp": 48
+            },
+            "arm_b": {
+              "f1": 0.676,
+              "name": "coderabbit",
+              "posted": 56,
+              "precision": 0.821,
+              "recall": 0.575,
+              "tp": 46
+            },
+            "delta_f1": 0.056,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 11,
+            "union_total": 80
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.73,
+              "name": "sensor_v1_deep",
+              "posted": 45,
+              "precision": 0.933,
+              "recall": 0.6,
+              "tp": 42
+            },
+            "arm_b": {
+              "f1": 0.714,
+              "name": "coderabbit",
+              "posted": 42,
+              "precision": 0.952,
+              "recall": 0.571,
+              "tp": 40
+            },
+            "delta_f1": 0.016,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 11,
+            "union_total": 70
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.814,
+              "name": "sensor_v1_deep",
+              "posted": 51,
+              "precision": 0.941,
+              "recall": 0.716,
+              "tp": 48
+            },
+            "arm_b": {
+              "f1": 0.562,
+              "name": "coderabbit",
+              "posted": 29,
+              "precision": 0.931,
+              "recall": 0.403,
+              "tp": 27
+            },
+            "delta_f1": 0.251,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 11,
+            "union_total": 67
+          }
+        },
+        "lte_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.833,
+              "name": "sensor_v1_deep",
+              "posted": 36,
+              "precision": 0.972,
+              "recall": 0.729,
+              "tp": 35
+            },
+            "arm_b": {
+              "f1": 0.619,
+              "name": "coderabbit",
+              "posted": 36,
+              "precision": 0.722,
+              "recall": 0.542,
+              "tp": 26
+            },
+            "delta_f1": 0.214,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 19,
+            "union_total": 48
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.849,
+              "name": "sensor_v1_deep",
+              "posted": 32,
+              "precision": 0.969,
+              "recall": 0.756,
+              "tp": 31
+            },
+            "arm_b": {
+              "f1": 0.646,
+              "name": "coderabbit",
+              "posted": 24,
+              "precision": 0.875,
+              "recall": 0.512,
+              "tp": 21
+            },
+            "delta_f1": 0.203,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 19,
+            "union_total": 41
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.897,
+              "name": "sensor_v1_deep",
+              "posted": 36,
+              "precision": 0.972,
+              "recall": 0.833,
+              "tp": 35
+            },
+            "arm_b": {
+              "f1": 0.508,
+              "name": "coderabbit",
+              "posted": 17,
+              "precision": 0.882,
+              "recall": 0.357,
+              "tp": 15
+            },
+            "delta_f1": 0.389,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 19,
+            "union_total": 42
+          }
+        }
+      },
+      "by_stratum": {
+        "large": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.833,
+              "name": "sensor_v1_deep",
+              "posted": 41,
+              "precision": 0.976,
+              "recall": 0.727,
+              "tp": 40
+            },
+            "arm_b": {
+              "f1": 0.602,
+              "name": "coderabbit",
+              "posted": 38,
+              "precision": 0.737,
+              "recall": 0.509,
+              "tp": 28
+            },
+            "delta_f1": 0.231,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 9,
+            "union_total": 55
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.833,
+              "name": "sensor_v1_deep",
+              "posted": 36,
+              "precision": 0.972,
+              "recall": 0.729,
+              "tp": 35
+            },
+            "arm_b": {
+              "f1": 0.676,
+              "name": "coderabbit",
+              "posted": 26,
+              "precision": 0.962,
+              "recall": 0.521,
+              "tp": 25
+            },
+            "delta_f1": 0.158,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 9,
+            "union_total": 48
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.899,
+              "name": "sensor_v1_deep",
+              "posted": 41,
+              "precision": 0.976,
+              "recall": 0.833,
+              "tp": 40
+            },
+            "arm_b": {
+              "f1": 0.567,
+              "name": "coderabbit",
+              "posted": 19,
+              "precision": 1.0,
+              "recall": 0.396,
+              "tp": 19
+            },
+            "delta_f1": 0.332,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 9,
+            "union_total": 48
+          }
+        },
+        "medium": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.828,
+              "name": "sensor_v1_deep",
+              "posted": 13,
+              "precision": 0.923,
+              "recall": 0.75,
+              "tp": 12
+            },
+            "arm_b": {
+              "f1": 0.643,
+              "name": "coderabbit",
+              "posted": 12,
+              "precision": 0.75,
+              "recall": 0.562,
+              "tp": 9
+            },
+            "delta_f1": 0.185,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 9,
+            "union_total": 16
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.846,
+              "name": "sensor_v1_deep",
+              "posted": 12,
+              "precision": 0.917,
+              "recall": 0.786,
+              "tp": 11
+            },
+            "arm_b": {
+              "f1": 0.571,
+              "name": "coderabbit",
+              "posted": 7,
+              "precision": 0.857,
+              "recall": 0.429,
+              "tp": 6
+            },
+            "delta_f1": 0.275,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 9,
+            "union_total": 14
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.889,
+              "name": "sensor_v1_deep",
+              "posted": 13,
+              "precision": 0.923,
+              "recall": 0.857,
+              "tp": 12
+            },
+            "arm_b": {
+              "f1": 0.235,
+              "name": "coderabbit",
+              "posted": 3,
+              "precision": 0.667,
+              "recall": 0.143,
+              "tp": 2
+            },
+            "delta_f1": 0.654,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 9,
+            "union_total": 14
+          }
+        },
+        "small": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.5,
+              "name": "sensor_v1_deep",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 0.333,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 0.667,
+              "name": "coderabbit",
+              "posted": 3,
+              "precision": 0.667,
+              "recall": 0.667,
+              "tp": 2
+            },
+            "delta_f1": -0.167,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 5,
+            "union_total": 3
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_deep",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 0.5,
+              "name": "coderabbit",
+              "posted": 2,
+              "precision": 0.5,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "delta_f1": 0.167,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 5,
+            "union_total": 2
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_deep",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 0.5,
+              "name": "coderabbit",
+              "posted": 2,
+              "precision": 0.5,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "delta_f1": 0.167,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 5,
+            "union_total": 2
+          }
+        },
+        "xl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_deep",
+              "posted": 14,
+              "precision": 0.929,
+              "recall": 0.52,
+              "tp": 13
+            },
+            "arm_b": {
+              "f1": 0.711,
+              "name": "coderabbit",
+              "posted": 20,
+              "precision": 0.8,
+              "recall": 0.64,
+              "tp": 16
+            },
+            "delta_f1": -0.044,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 5,
+            "union_total": 25
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_deep",
+              "posted": 13,
+              "precision": 0.923,
+              "recall": 0.522,
+              "tp": 12
+            },
+            "arm_b": {
+              "f1": 0.757,
+              "name": "coderabbit",
+              "posted": 14,
+              "precision": 1.0,
+              "recall": 0.609,
+              "tp": 14
+            },
+            "delta_f1": -0.09,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 5,
+            "union_total": 23
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.839,
+              "name": "sensor_v1_deep",
+              "posted": 14,
+              "precision": 0.929,
+              "recall": 0.765,
+              "tp": 13
+            },
+            "arm_b": {
+              "f1": 0.522,
+              "name": "coderabbit",
+              "posted": 6,
+              "precision": 1.0,
+              "recall": 0.353,
+              "tp": 6
+            },
+            "delta_f1": 0.317,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 5,
+            "union_total": 17
+          }
+        },
+        "xxl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.723,
+              "name": "sensor_v1_deep",
+              "posted": 18,
+              "precision": 0.944,
+              "recall": 0.586,
+              "tp": 17
+            },
+            "arm_b": {
+              "f1": 0.708,
+              "name": "coderabbit",
+              "posted": 19,
+              "precision": 0.895,
+              "recall": 0.586,
+              "tp": 17
+            },
+            "delta_f1": 0.015,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 2,
+            "union_total": 29
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.718,
+              "name": "sensor_v1_deep",
+              "posted": 15,
+              "precision": 0.933,
+              "recall": 0.583,
+              "tp": 14
+            },
+            "arm_b": {
+              "f1": 0.732,
+              "name": "coderabbit",
+              "posted": 17,
+              "precision": 0.882,
+              "recall": 0.625,
+              "tp": 15
+            },
+            "delta_f1": -0.014,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 2,
+            "union_total": 24
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.739,
+              "name": "sensor_v1_deep",
+              "posted": 18,
+              "precision": 0.944,
+              "recall": 0.607,
+              "tp": 17
+            },
+            "arm_b": {
+              "f1": 0.636,
+              "name": "coderabbit",
+              "posted": 16,
+              "precision": 0.875,
+              "recall": 0.5,
+              "tp": 14
+            },
+            "delta_f1": 0.103,
+            "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+            "pr_count": 2,
+            "union_total": 28
+          }
+        }
+      },
+      "cohort": {
+        "arm_a_finding_judge_errors": 0,
+        "arm_a_latency": {
+          "count": 30,
+          "mean_s": 261.8,
+          "median_s": 185.3
+        },
+        "arm_a_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "arm_b_finding_judge_errors": 0,
+        "arm_b_latency": null,
+        "arm_b_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "excluded_prs": [],
+        "judged_prs": 30,
+        "manifest_prs": 30
+      },
+      "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+      "views": {
+        "all_posted": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.772,
+            "f1_boot_95": [
+              0.699,
+              0.841
+            ],
+            "fp": 4,
+            "name": "sensor_v1_deep",
+            "posted": 87,
+            "precision": 0.954,
+            "precision_boot_95": [
+              0.908,
+              0.99
+            ],
+            "precision_wilson_95": [
+              0.888,
+              0.982
+            ],
+            "recall": 0.648,
+            "recall_boot_95": [
+              0.556,
+              0.748
+            ],
+            "recall_wilson_95": [
+              0.562,
+              0.726
+            ],
+            "tp": 83
+          },
+          "arm_b": {
+            "dup_tp": 1,
+            "f1": 0.655,
+            "f1_boot_95": [
+              0.559,
+              0.726
+            ],
+            "fp": 19,
+            "name": "coderabbit",
+            "posted": 92,
+            "precision": 0.783,
+            "precision_boot_95": [
+              0.662,
+              0.87
+            ],
+            "precision_wilson_95": [
+              0.688,
+              0.855
+            ],
+            "recall": 0.562,
+            "recall_boot_95": [
+              0.471,
+              0.636
+            ],
+            "recall_wilson_95": [
+              0.476,
+              0.645
+            ],
+            "tp": 72
+          },
+          "delta_f1": 0.118,
+          "delta_f1_ci_95": [
+            -0.018,
+            0.274
+          ],
+          "delta_precision": 0.171,
+          "delta_precision_ci_95": [
+            0.071,
+            0.302
+          ],
+          "delta_recall": 0.086,
+          "delta_recall_ci_95": [
+            -0.073,
+            0.26
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.908,
+              0.989
+            ],
+            "arm_b_precision_boot_95": [
+              0.667,
+              0.868
+            ],
+            "delta_f1_ci_95": [
+              -0.017,
+              0.273
+            ],
+            "delta_precision_ci_95": [
+              0.073,
+              0.294
+            ],
+            "delta_recall_ci_95": [
+              -0.07,
+              0.263
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "paired_support_prs": 24,
+          "pareto": {
+            "loss": 4,
+            "sign_p": 0.0192,
+            "tie": 11,
+            "tie_equal": 7,
+            "tie_tradeoff": 4,
+            "win": 15
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.857,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 0.857,
+            "arm_b_quiet": 6,
+            "mutual_zero_bug_prs": 7
+          },
+          "recall_p": 0.3477,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.903,
+              0.989
+            ],
+            "arm_b_precision_boot_95": [
+              0.656,
+              0.859
+            ],
+            "clusters": 21,
+            "delta_f1_ci_95": [
+              -0.011,
+              0.293
+            ],
+            "delta_precision_ci_95": [
+              0.076,
+              0.302
+            ],
+            "delta_recall_ci_95": [
+              -0.063,
+              0.289
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "tp_ratio": 1.15,
+          "union": {
+            "arm_a_only": 56,
+            "arm_b_only": 45,
+            "shared": 27,
+            "total": 128
+          },
+          "winner": "tie/inconclusive"
+        },
+        "judge_severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.777,
+            "f1_boot_95": [
+              0.689,
+              0.859
+            ],
+            "fp": 4,
+            "name": "sensor_v1_deep",
+            "posted": 77,
+            "precision": 0.948,
+            "precision_boot_95": [
+              0.896,
+              0.989
+            ],
+            "precision_wilson_95": [
+              0.874,
+              0.98
+            ],
+            "recall": 0.658,
+            "recall_boot_95": [
+              0.546,
+              0.774
+            ],
+            "recall_wilson_95": [
+              0.565,
+              0.739
+            ],
+            "tp": 73
+          },
+          "arm_b": {
+            "dup_tp": 1,
+            "f1": 0.689,
+            "f1_boot_95": [
+              0.576,
+              0.763
+            ],
+            "fp": 4,
+            "name": "coderabbit",
+            "posted": 66,
+            "precision": 0.924,
+            "precision_boot_95": [
+              0.861,
+              0.976
+            ],
+            "precision_wilson_95": [
+              0.835,
+              0.967
+            ],
+            "recall": 0.55,
+            "recall_boot_95": [
+              0.426,
+              0.639
+            ],
+            "recall_wilson_95": [
+              0.457,
+              0.639
+            ],
+            "tp": 61
+          },
+          "delta_f1": 0.087,
+          "delta_f1_ci_95": [
+            -0.061,
+            0.27
+          ],
+          "delta_precision": 0.024,
+          "delta_precision_ci_95": [
+            -0.058,
+            0.101
+          ],
+          "delta_recall": 0.108,
+          "delta_recall_ci_95": [
+            -0.078,
+            0.337
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.895,
+              0.988
+            ],
+            "arm_b_precision_boot_95": [
+              0.857,
+              0.977
+            ],
+            "delta_f1_ci_95": [
+              -0.064,
+              0.276
+            ],
+            "delta_precision_ci_95": [
+              -0.053,
+              0.103
+            ],
+            "delta_recall_ci_95": [
+              -0.079,
+              0.346
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "paired_support_prs": 24,
+          "pareto": {
+            "loss": 5,
+            "sign_p": 0.3018,
+            "tie": 15,
+            "tie_equal": 13,
+            "tie_tradeoff": 2,
+            "win": 10
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.857,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 1.0,
+            "arm_b_quiet": 7,
+            "mutual_zero_bug_prs": 7
+          },
+          "recall_p": 0.3242,
+          "recall_p_method": "exact",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.887,
+              0.988
+            ],
+            "arm_b_precision_boot_95": [
+              0.839,
+              0.974
+            ],
+            "clusters": 21,
+            "delta_f1_ci_95": [
+              -0.067,
+              0.326
+            ],
+            "delta_precision_ci_95": [
+              -0.057,
+              0.117
+            ],
+            "delta_recall_ci_95": [
+              -0.079,
+              0.402
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "tp_ratio": 1.2,
+          "union": {
+            "arm_a_only": 50,
+            "arm_b_only": 38,
+            "shared": 23,
+            "total": 111
+          },
+          "winner": "tie/inconclusive"
+        },
+        "severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.847,
+            "f1_boot_95": [
+              0.775,
+              0.915
+            ],
+            "fp": 4,
+            "name": "sensor_v1_deep",
+            "posted": 87,
+            "precision": 0.954,
+            "precision_boot_95": [
+              0.908,
+              0.99
+            ],
+            "precision_wilson_95": [
+              0.888,
+              0.982
+            ],
+            "recall": 0.761,
+            "recall_boot_95": [
+              0.65,
+              0.872
+            ],
+            "recall_wilson_95": [
+              0.673,
+              0.832
+            ],
+            "tp": 83
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.542,
+            "f1_boot_95": [
+              0.394,
+              0.648
+            ],
+            "fp": 4,
+            "name": "coderabbit",
+            "posted": 46,
+            "precision": 0.913,
+            "precision_boot_95": [
+              0.815,
+              0.98
+            ],
+            "precision_wilson_95": [
+              0.797,
+              0.966
+            ],
+            "recall": 0.385,
+            "recall_boot_95": [
+              0.255,
+              0.496
+            ],
+            "recall_wilson_95": [
+              0.299,
+              0.479
+            ],
+            "tp": 42
+          },
+          "delta_f1": 0.305,
+          "delta_f1_ci_95": [
+            0.136,
+            0.509
+          ],
+          "delta_precision": 0.041,
+          "delta_precision_ci_95": [
+            -0.041,
+            0.137
+          ],
+          "delta_recall": 0.376,
+          "delta_recall_ci_95": [
+            0.168,
+            0.608
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+coderabbit",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.908,
+              0.989
+            ],
+            "arm_b_precision_boot_95": [
+              0.811,
+              0.978
+            ],
+            "delta_f1_ci_95": [
+              0.142,
+              0.515
+            ],
+            "delta_precision_ci_95": [
+              -0.036,
+              0.141
+            ],
+            "delta_recall_ci_95": [
+              0.169,
+              0.609
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 24,
+          "pareto": {
+            "loss": 2,
+            "sign_p": 0.0004,
+            "tie": 10,
+            "tie_equal": 7,
+            "tie_tradeoff": 3,
+            "win": 18
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.857,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 1.0,
+            "arm_b_quiet": 7,
+            "mutual_zero_bug_prs": 7
+          },
+          "recall_p": 0.0001,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.903,
+              0.989
+            ],
+            "arm_b_precision_boot_95": [
+              0.765,
+              0.973
+            ],
+            "clusters": 21,
+            "delta_f1_ci_95": [
+              0.124,
+              0.57
+            ],
+            "delta_precision_ci_95": [
+              -0.034,
+              0.179
+            ],
+            "delta_recall_ci_95": [
+              0.153,
+              0.659
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 1.98,
+          "union": {
+            "arm_a_only": 67,
+            "arm_b_only": 26,
+            "shared": 16,
+            "total": 109
+          },
+          "winner": "sensor_v1_deep"
+        }
+      }
+    },
+    "sensor_v1_standard_vs_coderabbit": {
+      "arm_a": "sensor_v1_standard",
+      "arm_b": "coderabbit",
+      "by_size_band": {
+        "gt_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.655,
+              "name": "sensor_v1_standard",
+              "posted": 41,
+              "precision": 0.927,
+              "recall": 0.507,
+              "tp": 38
+            },
+            "arm_b": {
+              "f1": 0.702,
+              "name": "coderabbit",
+              "posted": 56,
+              "precision": 0.821,
+              "recall": 0.613,
+              "tp": 46
+            },
+            "delta_f1": -0.047,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 11,
+            "union_total": 75
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.685,
+              "name": "sensor_v1_standard",
+              "posted": 40,
+              "precision": 0.925,
+              "recall": 0.544,
+              "tp": 37
+            },
+            "arm_b": {
+              "f1": 0.727,
+              "name": "coderabbit",
+              "posted": 42,
+              "precision": 0.952,
+              "recall": 0.588,
+              "tp": 40
+            },
+            "delta_f1": -0.042,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 11,
+            "union_total": 68
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.752,
+              "name": "sensor_v1_standard",
+              "posted": 41,
+              "precision": 0.927,
+              "recall": 0.633,
+              "tp": 38
+            },
+            "arm_b": {
+              "f1": 0.607,
+              "name": "coderabbit",
+              "posted": 29,
+              "precision": 0.931,
+              "recall": 0.45,
+              "tp": 27
+            },
+            "delta_f1": 0.146,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 11,
+            "union_total": 60
+          }
+        },
+        "lte_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.656,
+              "name": "sensor_v1_standard",
+              "posted": 24,
+              "precision": 0.875,
+              "recall": 0.525,
+              "tp": 21
+            },
+            "arm_b": {
+              "f1": 0.684,
+              "name": "coderabbit",
+              "posted": 36,
+              "precision": 0.722,
+              "recall": 0.65,
+              "tp": 26
+            },
+            "delta_f1": -0.028,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 19,
+            "union_total": 40
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.64,
+              "name": "sensor_v1_standard",
+              "posted": 19,
+              "precision": 0.842,
+              "recall": 0.516,
+              "tp": 16
+            },
+            "arm_b": {
+              "f1": 0.764,
+              "name": "coderabbit",
+              "posted": 24,
+              "precision": 0.875,
+              "recall": 0.677,
+              "tp": 21
+            },
+            "delta_f1": -0.124,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 19,
+            "union_total": 31
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.75,
+              "name": "sensor_v1_standard",
+              "posted": 24,
+              "precision": 0.875,
+              "recall": 0.656,
+              "tp": 21
+            },
+            "arm_b": {
+              "f1": 0.612,
+              "name": "coderabbit",
+              "posted": 17,
+              "precision": 0.882,
+              "recall": 0.469,
+              "tp": 15
+            },
+            "delta_f1": 0.138,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 19,
+            "union_total": 32
+          }
+        }
+      },
+      "by_stratum": {
+        "large": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.647,
+              "name": "sensor_v1_standard",
+              "posted": 23,
+              "precision": 0.957,
+              "recall": 0.489,
+              "tp": 22
+            },
+            "arm_b": {
+              "f1": 0.675,
+              "name": "coderabbit",
+              "posted": 38,
+              "precision": 0.737,
+              "recall": 0.622,
+              "tp": 28
+            },
+            "delta_f1": -0.028,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 9,
+            "union_total": 45
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.656,
+              "name": "sensor_v1_standard",
+              "posted": 21,
+              "precision": 0.952,
+              "recall": 0.5,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.758,
+              "name": "coderabbit",
+              "posted": 26,
+              "precision": 0.962,
+              "recall": 0.625,
+              "tp": 25
+            },
+            "delta_f1": -0.102,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 9,
+            "union_total": 40
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.746,
+              "name": "sensor_v1_standard",
+              "posted": 23,
+              "precision": 0.957,
+              "recall": 0.611,
+              "tp": 22
+            },
+            "arm_b": {
+              "f1": 0.691,
+              "name": "coderabbit",
+              "posted": 19,
+              "precision": 1.0,
+              "recall": 0.528,
+              "tp": 19
+            },
+            "delta_f1": 0.055,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 9,
+            "union_total": 36
+          }
+        },
+        "medium": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.692,
+              "name": "sensor_v1_standard",
+              "posted": 11,
+              "precision": 0.818,
+              "recall": 0.6,
+              "tp": 9
+            },
+            "arm_b": {
+              "f1": 0.667,
+              "name": "coderabbit",
+              "posted": 12,
+              "precision": 0.75,
+              "recall": 0.6,
+              "tp": 9
+            },
+            "delta_f1": 0.026,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 9,
+            "union_total": 15
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_standard",
+              "posted": 8,
+              "precision": 0.75,
+              "recall": 0.6,
+              "tp": 6
+            },
+            "arm_b": {
+              "f1": 0.706,
+              "name": "coderabbit",
+              "posted": 7,
+              "precision": 0.857,
+              "recall": 0.6,
+              "tp": 6
+            },
+            "delta_f1": -0.039,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 9,
+            "union_total": 10
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.818,
+              "name": "sensor_v1_standard",
+              "posted": 11,
+              "precision": 0.818,
+              "recall": 0.818,
+              "tp": 9
+            },
+            "arm_b": {
+              "f1": 0.286,
+              "name": "coderabbit",
+              "posted": 3,
+              "precision": 0.667,
+              "recall": 0.182,
+              "tp": 2
+            },
+            "delta_f1": 0.532,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 9,
+            "union_total": 11
+          }
+        },
+        "small": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.5,
+              "name": "sensor_v1_standard",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 0.333,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 0.667,
+              "name": "coderabbit",
+              "posted": 3,
+              "precision": 0.667,
+              "recall": 0.667,
+              "tp": 2
+            },
+            "delta_f1": -0.167,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 5,
+            "union_total": 3
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_standard",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 0.5,
+              "name": "coderabbit",
+              "posted": 2,
+              "precision": 0.5,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "delta_f1": 0.167,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 5,
+            "union_total": 2
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_standard",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 0.5,
+              "name": "coderabbit",
+              "posted": 2,
+              "precision": 0.5,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "delta_f1": 0.167,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 5,
+            "union_total": 2
+          }
+        },
+        "xl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.615,
+              "name": "sensor_v1_standard",
+              "posted": 15,
+              "precision": 0.8,
+              "recall": 0.5,
+              "tp": 12
+            },
+            "arm_b": {
+              "f1": 0.727,
+              "name": "coderabbit",
+              "posted": 20,
+              "precision": 0.8,
+              "recall": 0.667,
+              "tp": 16
+            },
+            "delta_f1": -0.112,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 5,
+            "union_total": 24
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.649,
+              "name": "sensor_v1_standard",
+              "posted": 15,
+              "precision": 0.8,
+              "recall": 0.545,
+              "tp": 12
+            },
+            "arm_b": {
+              "f1": 0.778,
+              "name": "coderabbit",
+              "posted": 14,
+              "precision": 1.0,
+              "recall": 0.636,
+              "tp": 14
+            },
+            "delta_f1": -0.129,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 5,
+            "union_total": 22
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.774,
+              "name": "sensor_v1_standard",
+              "posted": 15,
+              "precision": 0.8,
+              "recall": 0.75,
+              "tp": 12
+            },
+            "arm_b": {
+              "f1": 0.545,
+              "name": "coderabbit",
+              "posted": 6,
+              "precision": 1.0,
+              "recall": 0.375,
+              "tp": 6
+            },
+            "delta_f1": 0.229,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 5,
+            "union_total": 16
+          }
+        },
+        "xxl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.698,
+              "name": "sensor_v1_standard",
+              "posted": 15,
+              "precision": 1.0,
+              "recall": 0.536,
+              "tp": 15
+            },
+            "arm_b": {
+              "f1": 0.723,
+              "name": "coderabbit",
+              "posted": 19,
+              "precision": 0.895,
+              "recall": 0.607,
+              "tp": 17
+            },
+            "delta_f1": -0.026,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 2,
+            "union_total": 28
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.718,
+              "name": "sensor_v1_standard",
+              "posted": 14,
+              "precision": 1.0,
+              "recall": 0.56,
+              "tp": 14
+            },
+            "arm_b": {
+              "f1": 0.714,
+              "name": "coderabbit",
+              "posted": 17,
+              "precision": 0.882,
+              "recall": 0.6,
+              "tp": 15
+            },
+            "delta_f1": 0.004,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 2,
+            "union_total": 25
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.714,
+              "name": "sensor_v1_standard",
+              "posted": 15,
+              "precision": 1.0,
+              "recall": 0.556,
+              "tp": 15
+            },
+            "arm_b": {
+              "f1": 0.651,
+              "name": "coderabbit",
+              "posted": 16,
+              "precision": 0.875,
+              "recall": 0.519,
+              "tp": 14
+            },
+            "delta_f1": 0.063,
+            "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+            "pr_count": 2,
+            "union_total": 27
+          }
+        }
+      },
+      "cohort": {
+        "arm_a_finding_judge_errors": 1,
+        "arm_a_latency": {
+          "count": 30,
+          "mean_s": 141.3,
+          "median_s": 102.6
+        },
+        "arm_a_status": {
+          "complete": 29,
+          "failed": 0,
+          "partial": 1
+        },
+        "arm_b_finding_judge_errors": 0,
+        "arm_b_latency": null,
+        "arm_b_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "excluded_prs": [],
+        "judged_prs": 30,
+        "manifest_prs": 30
+      },
+      "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+      "views": {
+        "all_posted": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.656,
+            "f1_boot_95": [
+              0.573,
+              0.747
+            ],
+            "fp": 6,
+            "name": "sensor_v1_standard",
+            "posted": 65,
+            "precision": 0.908,
+            "precision_boot_95": [
+              0.819,
+              0.976
+            ],
+            "precision_wilson_95": [
+              0.813,
+              0.957
+            ],
+            "recall": 0.513,
+            "recall_boot_95": [
+              0.43,
+              0.624
+            ],
+            "recall_wilson_95": [
+              0.423,
+              0.602
+            ],
+            "tp": 59
+          },
+          "arm_b": {
+            "dup_tp": 1,
+            "f1": 0.696,
+            "f1_boot_95": [
+              0.595,
+              0.765
+            ],
+            "fp": 19,
+            "name": "coderabbit",
+            "posted": 92,
+            "precision": 0.783,
+            "precision_boot_95": [
+              0.662,
+              0.87
+            ],
+            "precision_wilson_95": [
+              0.688,
+              0.855
+            ],
+            "recall": 0.626,
+            "recall_boot_95": [
+              0.52,
+              0.71
+            ],
+            "recall_wilson_95": [
+              0.535,
+              0.709
+            ],
+            "tp": 72
+          },
+          "delta_f1": -0.04,
+          "delta_f1_ci_95": [
+            -0.183,
+            0.14
+          ],
+          "delta_precision": 0.125,
+          "delta_precision_ci_95": [
+            -0.005,
+            0.263
+          ],
+          "delta_recall": -0.113,
+          "delta_recall_ci_95": [
+            -0.265,
+            0.086
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.815,
+              0.978
+            ],
+            "arm_b_precision_boot_95": [
+              0.667,
+              0.868
+            ],
+            "delta_f1_ci_95": [
+              -0.186,
+              0.137
+            ],
+            "delta_precision_ci_95": [
+              -0.006,
+              0.263
+            ],
+            "delta_recall_ci_95": [
+              -0.271,
+              0.081
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "paired_support_prs": 25,
+          "pareto": {
+            "loss": 7,
+            "sign_p": 0.8036,
+            "tie": 14,
+            "tie_equal": 6,
+            "tie_tradeoff": 8,
+            "win": 9
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.714,
+            "arm_a_quiet": 5,
+            "arm_b_pct": 0.857,
+            "arm_b_quiet": 6,
+            "mutual_zero_bug_prs": 7
+          },
+          "recall_p": 0.2976,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.822,
+              0.973
+            ],
+            "arm_b_precision_boot_95": [
+              0.656,
+              0.859
+            ],
+            "clusters": 21,
+            "delta_f1_ci_95": [
+              -0.197,
+              0.172
+            ],
+            "delta_precision_ci_95": [
+              0.001,
+              0.271
+            ],
+            "delta_recall_ci_95": [
+              -0.282,
+              0.125
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "tp_ratio": 0.82,
+          "union": {
+            "arm_a_only": 43,
+            "arm_b_only": 56,
+            "shared": 16,
+            "total": 115
+          },
+          "winner": "tie/inconclusive"
+        },
+        "judge_severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.671,
+            "f1_boot_95": [
+              0.578,
+              0.774
+            ],
+            "fp": 6,
+            "name": "sensor_v1_standard",
+            "posted": 59,
+            "precision": 0.898,
+            "precision_boot_95": [
+              0.8,
+              0.973
+            ],
+            "precision_wilson_95": [
+              0.795,
+              0.953
+            ],
+            "recall": 0.535,
+            "recall_boot_95": [
+              0.442,
+              0.664
+            ],
+            "recall_wilson_95": [
+              0.438,
+              0.63
+            ],
+            "tp": 53
+          },
+          "arm_b": {
+            "dup_tp": 1,
+            "f1": 0.739,
+            "f1_boot_95": [
+              0.635,
+              0.814
+            ],
+            "fp": 4,
+            "name": "coderabbit",
+            "posted": 66,
+            "precision": 0.924,
+            "precision_boot_95": [
+              0.861,
+              0.976
+            ],
+            "precision_wilson_95": [
+              0.835,
+              0.967
+            ],
+            "recall": 0.616,
+            "recall_boot_95": [
+              0.492,
+              0.713
+            ],
+            "recall_wilson_95": [
+              0.518,
+              0.706
+            ],
+            "tp": 61
+          },
+          "delta_f1": -0.069,
+          "delta_f1_ci_95": [
+            -0.228,
+            0.131
+          ],
+          "delta_precision": -0.026,
+          "delta_precision_ci_95": [
+            -0.158,
+            0.083
+          ],
+          "delta_recall": -0.081,
+          "delta_recall_ci_95": [
+            -0.259,
+            0.161
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.796,
+              0.974
+            ],
+            "arm_b_precision_boot_95": [
+              0.857,
+              0.977
+            ],
+            "delta_f1_ci_95": [
+              -0.23,
+              0.127
+            ],
+            "delta_precision_ci_95": [
+              -0.157,
+              0.087
+            ],
+            "delta_recall_ci_95": [
+              -0.258,
+              0.157
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "paired_support_prs": 24,
+          "pareto": {
+            "loss": 12,
+            "sign_p": 0.3593,
+            "tie": 11,
+            "tie_equal": 8,
+            "tie_tradeoff": 3,
+            "win": 7
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.75,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 1.0,
+            "arm_b_quiet": 8,
+            "mutual_zero_bug_prs": 8
+          },
+          "recall_p": 0.5364,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.8,
+              0.969
+            ],
+            "arm_b_precision_boot_95": [
+              0.839,
+              0.974
+            ],
+            "clusters": 21,
+            "delta_f1_ci_95": [
+              -0.236,
+              0.182
+            ],
+            "delta_precision_ci_95": [
+              -0.147,
+              0.097
+            ],
+            "delta_recall_ci_95": [
+              -0.274,
+              0.224
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "tp_ratio": 0.87,
+          "union": {
+            "arm_a_only": 38,
+            "arm_b_only": 46,
+            "shared": 15,
+            "total": 99
+          },
+          "winner": "tie/inconclusive"
+        },
+        "severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.752,
+            "f1_boot_95": [
+              0.667,
+              0.846
+            ],
+            "fp": 6,
+            "name": "sensor_v1_standard",
+            "posted": 65,
+            "precision": 0.908,
+            "precision_boot_95": [
+              0.819,
+              0.976
+            ],
+            "precision_wilson_95": [
+              0.813,
+              0.957
+            ],
+            "recall": 0.641,
+            "recall_boot_95": [
+              0.536,
+              0.778
+            ],
+            "recall_wilson_95": [
+              0.539,
+              0.732
+            ],
+            "tp": 59
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.609,
+            "f1_boot_95": [
+              0.444,
+              0.722
+            ],
+            "fp": 4,
+            "name": "coderabbit",
+            "posted": 46,
+            "precision": 0.913,
+            "precision_boot_95": [
+              0.815,
+              0.98
+            ],
+            "precision_wilson_95": [
+              0.797,
+              0.966
+            ],
+            "recall": 0.457,
+            "recall_boot_95": [
+              0.303,
+              0.585
+            ],
+            "recall_wilson_95": [
+              0.359,
+              0.558
+            ],
+            "tp": 42
+          },
+          "delta_f1": 0.143,
+          "delta_f1_ci_95": [
+            -0.045,
+            0.386
+          ],
+          "delta_precision": -0.005,
+          "delta_precision_ci_95": [
+            -0.138,
+            0.122
+          ],
+          "delta_recall": 0.185,
+          "delta_recall_ci_95": [
+            -0.04,
+            0.467
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+coderabbit",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.815,
+              0.978
+            ],
+            "arm_b_precision_boot_95": [
+              0.811,
+              0.978
+            ],
+            "delta_f1_ci_95": [
+              -0.041,
+              0.392
+            ],
+            "delta_precision_ci_95": [
+              -0.133,
+              0.123
+            ],
+            "delta_recall_ci_95": [
+              -0.031,
+              0.475
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "paired_support_prs": 25,
+          "pareto": {
+            "loss": 7,
+            "sign_p": 0.3593,
+            "tie": 11,
+            "tie_equal": 9,
+            "tie_tradeoff": 2,
+            "win": 12
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.714,
+            "arm_a_quiet": 5,
+            "arm_b_pct": 1.0,
+            "arm_b_quiet": 7,
+            "mutual_zero_bug_prs": 7
+          },
+          "recall_p": 0.1344,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.822,
+              0.973
+            ],
+            "arm_b_precision_boot_95": [
+              0.765,
+              0.973
+            ],
+            "clusters": 21,
+            "delta_f1_ci_95": [
+              -0.066,
+              0.472
+            ],
+            "delta_precision_ci_95": [
+              -0.117,
+              0.161
+            ],
+            "delta_recall_ci_95": [
+              -0.067,
+              0.556
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "tp_ratio": 1.4,
+          "union": {
+            "arm_a_only": 50,
+            "arm_b_only": 33,
+            "shared": 9,
+            "total": 92
+          },
+          "winner": "tie/inconclusive"
+        }
+      }
+    }
+  },
+  "dataset_id": "coderabbit",
+  "display_name": "CodeRabbit",
+  "labels_sha256": "d1e17372c532c19211209bf1e7e5d655e8191e2d27846a9581163333d0d14131",
+  "manifest_sha256": "679867bfde9ec48688405dd487877939141d8f7b053b0fe85171b60204d33c99",
+  "schema_version": "sensor_comparisons_results_v1",
+  "scoring_config": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 42,
+    "cluster_namespace": "pairwise",
+    "high_precision_bootstrap_replicates": 10000,
+    "high_precision_bootstrap_seed": 20261215,
+    "min_paired_support": 5,
+    "permutation_replicates": 10000,
+    "permutation_seed_offset": 1009
+  },
+  "sensor_engine_version": "sensor-v1@d2abb0a"
+}

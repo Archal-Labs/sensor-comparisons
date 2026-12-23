@@ -1,0 +1,2472 @@
+{
+  "comparisons": [
+    {
+      "arm_a": "sensor_v1_deep",
+      "arm_b": "openai_codex",
+      "comparison_id": "sensor_v1_deep_vs_openai_codex",
+      "prs": [
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 216.214,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "4gray_iptvnator_2460"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 273.108,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "DataDog_integrations-core_26238"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 385.978,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "block_buzz_10276"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 280.178,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "block_buzz_9795"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 150.401,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "can1357_oh-my-pi_22005"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 159.836,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "can1357_oh-my-pi_22526"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 108.949,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "cokice_japanese-analyzer_83"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 174.383,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "cokice_japanese-analyzer_86"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 405.116,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "dongbeixiaohuo_writing-agent_59"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 24.848,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "geekjourneyx_md2wechat-skill_39"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 93.124,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "lakasir_lakasir_406"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a03",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a06",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a07",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a08",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 175.847,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "lakasir_lakasir_412"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 335.667,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "leepokai_Codync_682"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 296.134,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "leepokai_Codync_732"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 767.823,
+              "review_status": "partial"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "marin-community_marin_12517"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 23.573,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "meta-pytorch_attention-gym_797"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 274.31,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "meta-pytorch_attention-gym_798"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 109.335,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "pegainfer-project_pegainfer_1284"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 51.603,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "pegainfer-project_pegainfer_1287"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a04",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-10",
+                  "finding_id": "a05",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-11",
+                  "finding_id": "a06",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-12",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-13",
+                  "finding_id": "a08",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-14",
+                  "finding_id": "a09",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a10",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a11",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a12",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a13",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 868.533,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "puppyone-ai_puppyone_195"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 130.001,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "radareorg_radare2_27673"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 166.821,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "radareorg_radare2_27676"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 97.456,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "router-for-me_CLIProxyAPI_7628"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 324.99,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "router-for-me_CLIProxyAPI_8975"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-10",
+                  "finding_id": "a07",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-11",
+                  "finding_id": "a08",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-12",
+                  "finding_id": "a09",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a10",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a11",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a12",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 1821.708,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "thkruz_keeptrack.space_1493"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 380.651,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "thkruz_keeptrack.space_1512"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 68.238,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "wakujs_waku_2451"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 32.626,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "wakujs_waku_2482"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a05",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a06",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a08",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a09",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 1109.438,
+              "review_status": "partial"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "zhongkaifu_TensorSharp_385"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 981.77,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "zhongkaifu_TensorSharp_461"
+        }
+      ]
+    },
+    {
+      "arm_a": "sensor_v1_standard",
+      "arm_b": "openai_codex",
+      "comparison_id": "sensor_v1_standard_vs_openai_codex",
+      "prs": [
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 87.212,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "4gray_iptvnator_2460"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 232.182,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "DataDog_integrations-core_26238"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 263.253,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "block_buzz_10276"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 246.578,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "block_buzz_9795"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 110.354,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "can1357_oh-my-pi_22005"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 79.666,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "can1357_oh-my-pi_22526"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 68.886,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "cokice_japanese-analyzer_83"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 21.635,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "cokice_japanese-analyzer_86"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 308.73,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "dongbeixiaohuo_writing-agent_59"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 14.451,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "geekjourneyx_md2wechat-skill_39"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 66.634,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "lakasir_lakasir_406"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a04",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a06",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 73.422,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "lakasir_lakasir_412"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 176.255,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "leepokai_Codync_682"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 63.32,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "leepokai_Codync_732"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 236.007,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "marin-community_marin_12517"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 15.795,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "meta-pytorch_attention-gym_797"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 135.459,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "meta-pytorch_attention-gym_798"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 75.628,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "pegainfer-project_pegainfer_1284"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 25.86,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "pegainfer-project_pegainfer_1287"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a07",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 577.036,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "puppyone-ai_puppyone_195"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 73.151,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "radareorg_radare2_27673"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 69.474,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "radareorg_radare2_27676"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 60.565,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "router-for-me_CLIProxyAPI_7628"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 197.222,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "router-for-me_CLIProxyAPI_8975"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a07",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a08",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a09",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 1039.003,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "thkruz_keeptrack.space_1493"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 256.238,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "thkruz_keeptrack.space_1512"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 46.239,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "wakujs_waku_2451"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 76.842,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "wakujs_waku_2482"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "openai_codex",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a04",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a05",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a08",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 496.482,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "zhongkaifu_TensorSharp_385"
+        },
+        {
+          "arms": {
+            "openai_codex": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 419.426,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "zhongkaifu_TensorSharp_461"
+        }
+      ]
+    }
+  ],
+  "dataset_id": "openai-codex",
+  "judge_protocol_version": "blinded-open-world-h2h-v1",
+  "schema_version": "sensor_comparisons_labels_v1",
+  "scoring_config": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 42,
+    "cluster_namespace": "pairwise",
+    "high_precision_bootstrap_replicates": 10000,
+    "high_precision_bootstrap_seed": 20261215,
+    "min_paired_support": 5,
+    "permutation_replicates": 10000,
+    "permutation_seed_offset": 1009
+  },
+  "sensor_engine_version": "sensor-v1@d2abb0a"
+}

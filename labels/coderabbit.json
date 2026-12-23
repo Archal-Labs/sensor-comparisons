@@ -1,0 +1,3960 @@
+{
+  "comparisons": [
+    {
+      "arm_a": "sensor_v1_deep",
+      "arm_b": "coderabbit",
+      "comparison_id": "sensor_v1_deep_vs_coderabbit",
+      "prs": [
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 196.72,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ai-dynamo_dynamo_19629"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 74.273,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ai-dynamo_dynamo_20426"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 119.066,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "armpro24-blip_cad-cae-copilot_566"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 329.364,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "basedosdados_pipelines_2376"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 103.334,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "caipe-io_ai-platform-engineering_3157"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 88.453,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "caipe-io_ai-platform-engineering_3511"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-7",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-8",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b04",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-10",
+                  "finding_id": "b05",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b06",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b07",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b08",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b09",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-11",
+                  "finding_id": "a06",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a07",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a08",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 211.634,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "cornerstonejs_cornerstone3D_3067"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "high",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-9",
+                  "finding_id": "b03",
+                  "judge_severity": "low",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-12",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-14",
+                  "finding_id": "b06",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-16",
+                  "finding_id": "b07",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-18",
+                  "finding_id": "b08",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b09",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b10",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b11",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b12",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-7",
+                  "finding_id": "b13",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-10",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-11",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-13",
+                  "finding_id": "a06",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-15",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-17",
+                  "finding_id": "a08",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 615.715,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "cornerstonejs_cornerstone3D_3163"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b02",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 157.605,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "craftersoftware_craftercms_9638"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b02",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a04",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 447.799,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "databk_rustdesk-console_565"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b02",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b03",
+                  "judge_severity": "critical",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a03",
+                  "judge_severity": "critical",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 394.89,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ddmms_ml-peg_625"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "high",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b02",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 113.471,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "debpalash_VoiceStudio_4349"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 32.521,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "debpalash_VoiceStudio_4461"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 807.232,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "dsx-ai-factory_nvke_2145"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 515.334,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "dsx-ai-factory_nvke_2306"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-7",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-8",
+                  "finding_id": "b06",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b07",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-9",
+                  "finding_id": "b08",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 370.291,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "gofiber_fiber_4918"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-7",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b04",
+                  "judge_severity": null,
+                  "severity": "high",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-9",
+                  "finding_id": "b06",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a03",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a04",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a07",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-10",
+                  "finding_id": "a08",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-11",
+                  "finding_id": "a09",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a10",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 875.143,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "hxreborn_playstore-adblock_41"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 180.928,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "librenms_librenms_21255"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "dup_tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b04",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b06",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a05",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a06",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 149.341,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "maester365_maester_2932"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b03",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 191.474,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "mattermost_mattermost_39036"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 213.816,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "mattermost_mattermost_40646"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 171.358,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "mautic_mautic_18133"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 50.497,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "openshift_machine-config-operator_6751"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-7",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-10",
+                  "finding_id": "b06",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-12",
+                  "finding_id": "b07",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a05",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a06",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-11",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a08",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 370.183,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "overmind-core_overmind_348"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b05",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 373.129,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "overmind-core_overmind_357"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 144.691,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "pingcap_tidb_73808"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 189.728,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "pingcap_tidb_74214"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b03",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b04",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 176.72,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "tsparticles_tsparticles_6014"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 29.649,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "tsparticles_tsparticles_6015"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 159.0,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "unraid_webgui_2874"
+        }
+      ]
+    },
+    {
+      "arm_a": "sensor_v1_standard",
+      "arm_b": "coderabbit",
+      "comparison_id": "sensor_v1_standard_vs_coderabbit",
+      "prs": [
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 161.534,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ai-dynamo_dynamo_19629"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 19.876,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ai-dynamo_dynamo_20426"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 78.837,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "armpro24-blip_cad-cae-copilot_566"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 101.38,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "basedosdados_pipelines_2376"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a03",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "judge_error"
+                }
+              ],
+              "latency_s": 63.439,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "caipe-io_ai-platform-engineering_3157"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 58.21,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "caipe-io_ai-platform-engineering_3511"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-7",
+                  "finding_id": "b04",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-8",
+                  "finding_id": "b05",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b06",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b07",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-9",
+                  "finding_id": "b08",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b09",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 116.691,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "cornerstonejs_cornerstone3D_3067"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "high",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-10",
+                  "finding_id": "b03",
+                  "judge_severity": "low",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-12",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-14",
+                  "finding_id": "b06",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-16",
+                  "finding_id": "b07",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b08",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-18",
+                  "finding_id": "b09",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b10",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b11",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-7",
+                  "finding_id": "b12",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-8",
+                  "finding_id": "b13",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-11",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-13",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-15",
+                  "finding_id": "a07",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-17",
+                  "finding_id": "a08",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 448.176,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "cornerstonejs_cornerstone3D_3163"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b02",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 95.317,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "craftersoftware_craftercms_9638"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b02",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 129.702,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "databk_rustdesk-console_565"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b02",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b03",
+                  "judge_severity": "critical",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "critical",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 283.465,
+              "review_status": "partial"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ddmms_ml-peg_625"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "high",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b02",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 69.246,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "debpalash_VoiceStudio_4349"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 21.996,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "debpalash_VoiceStudio_4461"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 300.636,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "dsx-ai-factory_nvke_2145"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 254.642,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "dsx-ai-factory_nvke_2306"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-7",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-8",
+                  "finding_id": "b06",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b07",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-9",
+                  "finding_id": "b08",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 196.431,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "gofiber_fiber_4918"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b04",
+                  "judge_severity": null,
+                  "severity": "high",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-9",
+                  "finding_id": "b06",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a05",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a06",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-10",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 348.61,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "hxreborn_playstore-adblock_41"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 168.141,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "librenms_librenms_21255"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "dup_tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b04",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b06",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 184.14,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "maester365_maester_2932"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b03",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 87.142,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "mattermost_mattermost_39036"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 93.703,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "mattermost_mattermost_40646"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 35.622,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "mautic_mautic_18133"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 30.802,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "openshift_machine-config-operator_6751"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-8",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-10",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-11",
+                  "finding_id": "b06",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-12",
+                  "finding_id": "b07",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a05",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 287.648,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "overmind-core_overmind_348"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b05",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 207.901,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "overmind-core_overmind_357"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 103.765,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "pingcap_tidb_73808"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 112.199,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "pingcap_tidb_74214"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b03",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": null,
+                  "finding_id": "b04",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 90.882,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "tsparticles_tsparticles_6014"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 16.708,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "tsparticles_tsparticles_6015"
+        },
+        {
+          "arms": {
+            "coderabbit": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b02",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "coderabbit",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 70.722,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "unraid_webgui_2874"
+        }
+      ]
+    }
+  ],
+  "dataset_id": "coderabbit",
+  "judge_protocol_version": "blinded-open-world-h2h-v1",
+  "schema_version": "sensor_comparisons_labels_v1",
+  "scoring_config": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 42,
+    "cluster_namespace": "pairwise",
+    "high_precision_bootstrap_replicates": 10000,
+    "high_precision_bootstrap_seed": 20261215,
+    "min_paired_support": 5,
+    "permutation_replicates": 10000,
+    "permutation_seed_offset": 1009
+  },
+  "sensor_engine_version": "sensor-v1@d2abb0a"
+}

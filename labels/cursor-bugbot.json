@@ -1,0 +1,3051 @@
+{
+  "comparisons": [
+    {
+      "arm_a": "sensor_v1_deep",
+      "arm_b": "cursor_bugbot",
+      "comparison_id": "sensor_v1_deep_vs_cursor_bugbot",
+      "prs": [
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 129.031,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ClickHouse_clickhouse-java_3343"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 63.151,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ClickHouse_mcp-clickhouse_281"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "critical",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 229.253,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "Consensys-Incorporated_teku_11728"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 174.562,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "Consensys-Incorporated_teku_11848"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 148.937,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "FuelLabs_sway_7765"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a04",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a05",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a06",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 755.63,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "SemiAnalysisAI_InferenceX-app_2028"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 138.271,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "SocketDev_socket-cli_1610"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 84.245,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "SocketDev_socket-cli_1816"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 148.508,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "elodin-sys_elodin_977"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a08",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a09",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a10",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 599.186,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "entireio_cli_3314"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 174.861,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "espressif_esp-protocols_1182"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 133.604,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "getsentry_sentry-python_8349"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 19.173,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "getsentry_sentry-rust_1410"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 682.13,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "gmickel_gno_353"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 81.61,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "grafana_dskit_1197"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 270.812,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "grafana_dskit_1201"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 161.137,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "huggingface_huggingface.js_2931"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 196.661,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "huggingface_huggingface.js_2977"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a05",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a06",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 156.814,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "jdx_fnox_1310"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a05",
+                  "judge_severity": "critical",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a07",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 397.538,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "komoot_photon_1155"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-11",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-13",
+                  "finding_id": "a03",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-14",
+                  "finding_id": "a04",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-15",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-16",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-17",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-18",
+                  "finding_id": "a08",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-19",
+                  "finding_id": "a09",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a10",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a11",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a12",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a13",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a14",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a15",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a16",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a17",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a18",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-10",
+                  "finding_id": "a19",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-12",
+                  "finding_id": "a20",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 499.894,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "komoot_photon_1159"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 75.742,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "microlinkhq_browserless_1056"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 53.422,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "microlinkhq_browserless_1057"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 180.535,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "openenv_OpenEnv_1301"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 117.565,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "openenv_OpenEnv_1787"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 261.253,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "rbouteiller_airplay-esp32_226"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "high",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a05",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 387.672,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "rbouteiller_airplay-esp32_246"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 102.722,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "sanity-io_sanity_17106"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 440.739,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "sierra-research_tau2-bench_758"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b02",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 286.798,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "sierra-research_tau2-bench_815"
+        }
+      ]
+    },
+    {
+      "arm_a": "sensor_v1_standard",
+      "arm_b": "cursor_bugbot",
+      "comparison_id": "sensor_v1_standard_vs_cursor_bugbot",
+      "prs": [
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 84.536,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ClickHouse_clickhouse-java_3343"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 43.261,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ClickHouse_mcp-clickhouse_281"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "critical",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 52.638,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "Consensys-Incorporated_teku_11728"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 174.854,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "Consensys-Incorporated_teku_11848"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 83.185,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "FuelLabs_sway_7765"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a03",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a05",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 478.698,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "SemiAnalysisAI_InferenceX-app_2028"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 53.581,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "SocketDev_socket-cli_1610"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 21.644,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "SocketDev_socket-cli_1816"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 150.568,
+              "review_status": "partial"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "elodin-sys_elodin_977"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 385.775,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "entireio_cli_3314"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 282.296,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "espressif_esp-protocols_1182"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 44.108,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "getsentry_sentry-python_8349"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 10.963,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "getsentry_sentry-rust_1410"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 356.612,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "gmickel_gno_353"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 114.434,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "grafana_dskit_1197"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 122.703,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "grafana_dskit_1201"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 195.639,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "huggingface_huggingface.js_2931"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 124.436,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "huggingface_huggingface.js_2977"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 75.265,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "jdx_fnox_1310"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a05",
+                  "judge_severity": "critical",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 120.873,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "komoot_photon_1155"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a03",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a05",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-10",
+                  "finding_id": "a07",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-11",
+                  "finding_id": "a08",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-12",
+                  "finding_id": "a09",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a10",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a11",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a12",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a13",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 302.948,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "komoot_photon_1159"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 34.23,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "microlinkhq_browserless_1056"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 18.884,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "microlinkhq_browserless_1057"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 187.279,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "openenv_OpenEnv_1301"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 184.47,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "openenv_OpenEnv_1787"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 97.114,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "rbouteiller_airplay-esp32_226"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "high",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 251.551,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "rbouteiller_airplay-esp32_246"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 80.932,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "sanity-io_sanity_17106"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 258.617,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "sierra-research_tau2-bench_758"
+        },
+        {
+          "arms": {
+            "cursor_bugbot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b02",
+                  "judge_severity": "low",
+                  "severity": "low",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "cursor_bugbot",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a03",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 185.743,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "sierra-research_tau2-bench_815"
+        }
+      ]
+    }
+  ],
+  "dataset_id": "cursor-bugbot",
+  "judge_protocol_version": "blinded-open-world-h2h-v1",
+  "schema_version": "sensor_comparisons_labels_v1",
+  "scoring_config": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 42,
+    "cluster_namespace": "pairwise",
+    "high_precision_bootstrap_replicates": 10000,
+    "high_precision_bootstrap_seed": 20261215,
+    "min_paired_support": 5,
+    "permutation_replicates": 10000,
+    "permutation_seed_offset": 1009
+  },
+  "sensor_engine_version": "sensor-v1@d2abb0a"
+}

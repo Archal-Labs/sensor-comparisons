@@ -1,0 +1,3500 @@
+{
+  "comparisons": [
+    {
+      "arm_a": "sensor_v1_deep",
+      "arm_b": "github_copilot",
+      "comparison_id": "sensor_v1_deep_vs_github_copilot",
+      "prs": [
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 13.812,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ARM-software_CMSIS_6_343"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-7",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-9",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a05",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-10",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-11",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 786.701,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "Azure_azure-cli-extensions_10618"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 215.175,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "Azure_azure-sdk-for-go_28142"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "high",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 143.215,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "E3SM-Project_E3SM_9301"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b03",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b04",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 156.216,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "JuliaPackaging_Yggdrasil_15892"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "high",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b02",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-8",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a05",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-10",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-11",
+                  "finding_id": "a08",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 517.741,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ModelEngine-Group_nexent_4542"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 361.637,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "NVIDIA_NVFlare_5771"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b04",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-7",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 679.815,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ROCm_aiter_8975"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 257.74,
+              "review_status": "partial"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "bolna-ai_bolna_1241"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 311.015,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "containerd_containerd_14705"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 71.659,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "dfinity_ic_12089"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 348.519,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "dotnet_diagnostics_6037"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 158.126,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "dotnet_extensions_7999"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 344.707,
+              "review_status": "partial"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "elastic_apm-agent-php_1527"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 169.716,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "home-assistant_frontend_56434"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b04",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 964.068,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "iterate-ch_cyberduck_18802"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 85.879,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "microsoft_semantic-kernel_14919"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 603.559,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "microsoft_vscode-pull-request-github_9212"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b02",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-7",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b05",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a04",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a05",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-10",
+                  "finding_id": "a07",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a08",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-11",
+                  "finding_id": "a09",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 1239.952,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "near_nearcore_16810"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 159.887,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "nrfconnect_sdk-nrf_32320"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 153.971,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "nunit_nunit_5613"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b03",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 708.85,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "open-telemetry_opentelemetry-ebpf-instrumentation_4373"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 113.413,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "openhab_openhab-webui_4722"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 86.508,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "project-satisfy_satisfy_220"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "high",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 224.938,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "radius-project_radius_13803"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 171.58,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "sakura-editor_sakura_3008"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 61.539,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "sonic-net_sonic-buildimage_31278"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 518.067,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "spiceai_spiceai_16482"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-14",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-22",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-23",
+                  "finding_id": "b04",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-25",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-28",
+                  "finding_id": "b07",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-30",
+                  "finding_id": "b08",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-13",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-21",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-24",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-26",
+                  "finding_id": "a06",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-27",
+                  "finding_id": "a07",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-29",
+                  "finding_id": "a08",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-31",
+                  "finding_id": "a09",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a10",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a11",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a12",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-31",
+                  "finding_id": "a13",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "dup_tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a14",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a15",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a16",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-10",
+                  "finding_id": "a17",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-11",
+                  "finding_id": "a18",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-12",
+                  "finding_id": "a19",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-15",
+                  "finding_id": "a20",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-16",
+                  "finding_id": "a21",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-17",
+                  "finding_id": "a22",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a23",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-18",
+                  "finding_id": "a24",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-19",
+                  "finding_id": "a25",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_deep",
+                  "cluster_id": "UB-20",
+                  "finding_id": "a26",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 2445.498,
+              "review_status": "partial"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "umutxyp_Shroudly_109"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_deep": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 148.591,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "wolfSSL_wolfssl_12263"
+        }
+      ]
+    },
+    {
+      "arm_a": "sensor_v1_standard",
+      "arm_b": "github_copilot",
+      "comparison_id": "sensor_v1_standard_vs_github_copilot",
+      "prs": [
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 7.848,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ARM-software_CMSIS_6_343"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-8",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a03",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-7",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 381.381,
+              "review_status": "partial"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "Azure_azure-cli-extensions_10618"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 34.764,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "Azure_azure-sdk-for-go_28142"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "high",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 97.21,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "E3SM-Project_E3SM_9301"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b03",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b04",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 50.625,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "JuliaPackaging_Yggdrasil_15892"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "high",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b02",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-7",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "low",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a07",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 264.285,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ModelEngine-Group_nexent_4542"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 208.197,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "NVIDIA_NVFlare_5771"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b04",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 357.711,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "ROCm_aiter_8975"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 112.513,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "bolna-ai_bolna_1241"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 133.386,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "containerd_containerd_14705"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 37.183,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "dfinity_ic_12089"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 262.739,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "dotnet_diagnostics_6037"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 84.876,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "dotnet_extensions_7999"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 139.438,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "elastic_apm-agent-php_1527"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 66.66,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "home-assistant_frontend_56434"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-6",
+                  "finding_id": "b04",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 437.93,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "iterate-ch_cyberduck_18802"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": 112.992,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "microsoft_semantic-kernel_14919"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 350.14,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "microsoft_vscode-pull-request-github_9212"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-3",
+                  "finding_id": "b02",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-5",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-7",
+                  "finding_id": "b04",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b05",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": null,
+                  "finding_id": "a01",
+                  "judge_severity": null,
+                  "severity": "medium",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-9",
+                  "finding_id": "a06",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 606.863,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "near_nearcore_16810"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 62.683,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "nrfconnect_sdk-nrf_32320"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 51.467,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "nunit_nunit_5613"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b03",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a02",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 450.131,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "open-telemetry_opentelemetry-ebpf-instrumentation_4373"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "low",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 35.674,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "openhab_openhab-webui_4722"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-4",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 56.273,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "project-satisfy_satisfy_220"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b02",
+                  "judge_severity": null,
+                  "severity": "high",
+                  "verdict": "fp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 135.166,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "radius-project_radius_13803"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a01",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 61.123,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "sakura-editor_sakura_3008"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 52.095,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "sonic-net_sonic-buildimage_31278"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 148.144,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "spiceai_spiceai_16482"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b01",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-7",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-9",
+                  "finding_id": "b03",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-11",
+                  "finding_id": "b04",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-13",
+                  "finding_id": "b05",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-2",
+                  "finding_id": "b06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-15",
+                  "finding_id": "b07",
+                  "judge_severity": "medium",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-17",
+                  "finding_id": "b08",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-3",
+                  "finding_id": "a01",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-6",
+                  "finding_id": "a02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-8",
+                  "finding_id": "a03",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-10",
+                  "finding_id": "a04",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-12",
+                  "finding_id": "a05",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-2",
+                  "finding_id": "a06",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-14",
+                  "finding_id": "a07",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-16",
+                  "finding_id": "a08",
+                  "judge_severity": "high",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-18",
+                  "finding_id": "a09",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-1",
+                  "finding_id": "a10",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-12",
+                  "finding_id": "a11",
+                  "judge_severity": "high",
+                  "severity": "high",
+                  "verdict": "dup_tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-4",
+                  "finding_id": "a12",
+                  "judge_severity": "critical",
+                  "severity": "high",
+                  "verdict": "tp"
+                },
+                {
+                  "arm": "sensor_v1_standard",
+                  "cluster_id": "UB-5",
+                  "finding_id": "a13",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": 1065.491,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "umutxyp_Shroudly_109"
+        },
+        {
+          "arms": {
+            "github_copilot": {
+              "arm_judged": true,
+              "findings": [
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": null,
+                  "finding_id": "b01",
+                  "judge_severity": null,
+                  "severity": "low",
+                  "verdict": "fp"
+                },
+                {
+                  "arm": "github_copilot",
+                  "cluster_id": "UB-1",
+                  "finding_id": "b02",
+                  "judge_severity": "medium",
+                  "severity": "medium",
+                  "verdict": "tp"
+                }
+              ],
+              "latency_s": null,
+              "review_status": "complete"
+            },
+            "sensor_v1_standard": {
+              "arm_judged": true,
+              "findings": [],
+              "latency_s": 58.096,
+              "review_status": "complete"
+            }
+          },
+          "exclude_reason": null,
+          "judged": true,
+          "pr_id": "wolfSSL_wolfssl_12263"
+        }
+      ]
+    }
+  ],
+  "dataset_id": "github-copilot",
+  "judge_protocol_version": "blinded-open-world-h2h-v1",
+  "schema_version": "sensor_comparisons_labels_v1",
+  "scoring_config": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 42,
+    "cluster_namespace": "pairwise",
+    "high_precision_bootstrap_replicates": 10000,
+    "high_precision_bootstrap_seed": 20261215,
+    "min_paired_support": 5,
+    "permutation_replicates": 10000,
+    "permutation_seed_offset": 1009
+  },
+  "sensor_engine_version": "sensor-v1@d2abb0a"
+}

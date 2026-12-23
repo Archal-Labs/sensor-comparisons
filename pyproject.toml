@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sensor-comparisons"
+version = "1.0.0"
+description = "Offline scoring, schema validation, and local diff hydration for Sensor open-world code review comparisons."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE", "DATA_LICENSE", "NOTICE.md"]
+authors = [
+    {name = "Archal Labs"}
+]
+keywords = ["code-review", "comparisons", "evaluation", "reproducibility", "statistics"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Archal-Labs/sensor-comparisons"
+Repository = "https://github.com/Archal-Labs/sensor-comparisons"
+Issues = "https://github.com/Archal-Labs/sensor-comparisons/issues"
+Security = "https://github.com/Archal-Labs/sensor-comparisons/security"
+
+[project.scripts]
+sensor-comparisons-score = "sensor_comparisons.scorer:main"
+sensor-comparisons-hydrate = "sensor_comparisons.hydrate:main"
+
+[tool.setuptools.packages.find]
+include = ["sensor_comparisons*"]

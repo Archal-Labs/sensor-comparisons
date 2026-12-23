@@ -1,0 +1,1976 @@
+{
+  "comparisons": {
+    "sensor_v1_deep_vs_cubic": {
+      "arm_a": "sensor_v1_deep",
+      "arm_b": "cubic",
+      "by_size_band": {
+        "gt_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.725,
+              "name": "sensor_v1_deep",
+              "posted": 61,
+              "precision": 0.951,
+              "recall": 0.586,
+              "tp": 58
+            },
+            "arm_b": {
+              "f1": 0.526,
+              "name": "cubic",
+              "posted": 114,
+              "precision": 0.491,
+              "recall": 0.566,
+              "tp": 56
+            },
+            "delta_f1": 0.199,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 10,
+            "union_total": 99
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.773,
+              "name": "sensor_v1_deep",
+              "posted": 54,
+              "precision": 0.944,
+              "recall": 0.654,
+              "tp": 51
+            },
+            "arm_b": {
+              "f1": 0.513,
+              "name": "cubic",
+              "posted": 78,
+              "precision": 0.513,
+              "recall": 0.513,
+              "tp": 40
+            },
+            "delta_f1": 0.26,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 10,
+            "union_total": 78
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.739,
+              "name": "sensor_v1_deep",
+              "posted": 61,
+              "precision": 0.951,
+              "recall": 0.604,
+              "tp": 58
+            },
+            "arm_b": {
+              "f1": 0.567,
+              "name": "cubic",
+              "posted": 91,
+              "precision": 0.582,
+              "recall": 0.552,
+              "tp": 53
+            },
+            "delta_f1": 0.172,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 10,
+            "union_total": 96
+          }
+        },
+        "lte_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.755,
+              "name": "sensor_v1_deep",
+              "posted": 25,
+              "precision": 0.8,
+              "recall": 0.714,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.338,
+              "name": "cubic",
+              "posted": 43,
+              "precision": 0.279,
+              "recall": 0.429,
+              "tp": 12
+            },
+            "delta_f1": 0.417,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 20,
+            "union_total": 28
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.769,
+              "name": "sensor_v1_deep",
+              "posted": 20,
+              "precision": 0.75,
+              "recall": 0.789,
+              "tp": 15
+            },
+            "arm_b": {
+              "f1": 0.227,
+              "name": "cubic",
+              "posted": 25,
+              "precision": 0.2,
+              "recall": 0.263,
+              "tp": 5
+            },
+            "delta_f1": 0.542,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 20,
+            "union_total": 19
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.784,
+              "name": "sensor_v1_deep",
+              "posted": 25,
+              "precision": 0.8,
+              "recall": 0.769,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.321,
+              "name": "cubic",
+              "posted": 30,
+              "precision": 0.3,
+              "recall": 0.346,
+              "tp": 9
+            },
+            "delta_f1": 0.463,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 20,
+            "union_total": 26
+          }
+        }
+      },
+      "by_stratum": {
+        "large": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.784,
+              "name": "sensor_v1_deep",
+              "posted": 22,
+              "precision": 0.909,
+              "recall": 0.69,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.368,
+              "name": "cubic",
+              "posted": 47,
+              "precision": 0.298,
+              "recall": 0.483,
+              "tp": 14
+            },
+            "delta_f1": 0.416,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 9,
+            "union_total": 29
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.8,
+              "name": "sensor_v1_deep",
+              "posted": 16,
+              "precision": 0.875,
+              "recall": 0.737,
+              "tp": 14
+            },
+            "arm_b": {
+              "f1": 0.314,
+              "name": "cubic",
+              "posted": 32,
+              "precision": 0.25,
+              "recall": 0.421,
+              "tp": 8
+            },
+            "delta_f1": 0.486,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 9,
+            "union_total": 19
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.8,
+              "name": "sensor_v1_deep",
+              "posted": 22,
+              "precision": 0.909,
+              "recall": 0.714,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.394,
+              "name": "cubic",
+              "posted": 38,
+              "precision": 0.342,
+              "recall": 0.464,
+              "tp": 13
+            },
+            "delta_f1": 0.406,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 9,
+            "union_total": 28
+          }
+        },
+        "medium": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.778,
+              "name": "sensor_v1_deep",
+              "posted": 10,
+              "precision": 0.7,
+              "recall": 0.875,
+              "tp": 7
+            },
+            "arm_b": {
+              "f1": 0.194,
+              "name": "cubic",
+              "posted": 23,
+              "precision": 0.13,
+              "recall": 0.375,
+              "tp": 3
+            },
+            "delta_f1": 0.584,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 9,
+            "union_total": 8
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.8,
+              "name": "sensor_v1_deep",
+              "posted": 9,
+              "precision": 0.667,
+              "recall": 1.0,
+              "tp": 6
+            },
+            "arm_b": {
+              "f1": 0.0,
+              "name": "cubic",
+              "posted": 12,
+              "precision": 0.0,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "delta_f1": 0.8,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 9,
+            "union_total": 6
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.778,
+              "name": "sensor_v1_deep",
+              "posted": 10,
+              "precision": 0.7,
+              "recall": 0.875,
+              "tp": 7
+            },
+            "arm_b": {
+              "f1": 0.182,
+              "name": "cubic",
+              "posted": 14,
+              "precision": 0.143,
+              "recall": 0.25,
+              "tp": 2
+            },
+            "delta_f1": 0.596,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 9,
+            "union_total": 8
+          }
+        },
+        "small": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.6,
+              "name": "sensor_v1_deep",
+              "posted": 4,
+              "precision": 0.75,
+              "recall": 0.5,
+              "tp": 3
+            },
+            "arm_b": {
+              "f1": 0.545,
+              "name": "cubic",
+              "posted": 5,
+              "precision": 0.6,
+              "recall": 0.5,
+              "tp": 3
+            },
+            "delta_f1": 0.055,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 5,
+            "union_total": 6
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.6,
+              "name": "sensor_v1_deep",
+              "posted": 4,
+              "precision": 0.75,
+              "recall": 0.5,
+              "tp": 3
+            },
+            "arm_b": {
+              "f1": 0.6,
+              "name": "cubic",
+              "posted": 4,
+              "precision": 0.75,
+              "recall": 0.5,
+              "tp": 3
+            },
+            "delta_f1": 0.0,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 5,
+            "union_total": 6
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_deep",
+              "posted": 4,
+              "precision": 0.75,
+              "recall": 0.6,
+              "tp": 3
+            },
+            "arm_b": {
+              "f1": 0.5,
+              "name": "cubic",
+              "posted": 3,
+              "precision": 0.667,
+              "recall": 0.4,
+              "tp": 2
+            },
+            "delta_f1": 0.167,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 5,
+            "union_total": 5
+          }
+        },
+        "xl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.769,
+              "name": "sensor_v1_deep",
+              "posted": 21,
+              "precision": 0.952,
+              "recall": 0.645,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.469,
+              "name": "cubic",
+              "posted": 33,
+              "precision": 0.455,
+              "recall": 0.484,
+              "tp": 15
+            },
+            "delta_f1": 0.3,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 5,
+            "union_total": 31
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.792,
+              "name": "sensor_v1_deep",
+              "posted": 20,
+              "precision": 0.95,
+              "recall": 0.679,
+              "tp": 19
+            },
+            "arm_b": {
+              "f1": 0.481,
+              "name": "cubic",
+              "posted": 26,
+              "precision": 0.5,
+              "recall": 0.464,
+              "tp": 13
+            },
+            "delta_f1": 0.31,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 5,
+            "union_total": 28
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.784,
+              "name": "sensor_v1_deep",
+              "posted": 21,
+              "precision": 0.952,
+              "recall": 0.667,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.491,
+              "name": "cubic",
+              "posted": 27,
+              "precision": 0.519,
+              "recall": 0.467,
+              "tp": 14
+            },
+            "delta_f1": 0.293,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 5,
+            "union_total": 30
+          }
+        },
+        "xxl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.683,
+              "name": "sensor_v1_deep",
+              "posted": 29,
+              "precision": 0.966,
+              "recall": 0.528,
+              "tp": 28
+            },
+            "arm_b": {
+              "f1": 0.647,
+              "name": "cubic",
+              "posted": 49,
+              "precision": 0.673,
+              "recall": 0.623,
+              "tp": 33
+            },
+            "delta_f1": 0.036,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 2,
+            "union_total": 53
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.762,
+              "name": "sensor_v1_deep",
+              "posted": 25,
+              "precision": 0.96,
+              "recall": 0.632,
+              "tp": 24
+            },
+            "arm_b": {
+              "f1": 0.627,
+              "name": "cubic",
+              "posted": 29,
+              "precision": 0.724,
+              "recall": 0.553,
+              "tp": 21
+            },
+            "delta_f1": 0.135,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 2,
+            "union_total": 38
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.7,
+              "name": "sensor_v1_deep",
+              "posted": 29,
+              "precision": 0.966,
+              "recall": 0.549,
+              "tp": 28
+            },
+            "arm_b": {
+              "f1": 0.689,
+              "name": "cubic",
+              "posted": 39,
+              "precision": 0.795,
+              "recall": 0.608,
+              "tp": 31
+            },
+            "delta_f1": 0.011,
+            "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+            "pr_count": 2,
+            "union_total": 51
+          }
+        }
+      },
+      "cohort": {
+        "arm_a_finding_judge_errors": 0,
+        "arm_a_latency": {
+          "count": 30,
+          "mean_s": 282.6,
+          "median_s": 187.1
+        },
+        "arm_a_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "arm_b_finding_judge_errors": 0,
+        "arm_b_latency": null,
+        "arm_b_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "excluded_prs": [],
+        "judged_prs": 30,
+        "manifest_prs": 30
+      },
+      "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+      "views": {
+        "all_posted": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.732,
+            "f1_boot_95": [
+              0.65,
+              0.822
+            ],
+            "fp": 8,
+            "name": "sensor_v1_deep",
+            "posted": 86,
+            "precision": 0.907,
+            "precision_boot_95": [
+              0.815,
+              0.968
+            ],
+            "precision_wilson_95": [
+              0.827,
+              0.952
+            ],
+            "recall": 0.614,
+            "recall_boot_95": [
+              0.512,
+              0.759
+            ],
+            "recall_wilson_95": [
+              0.527,
+              0.694
+            ],
+            "tp": 78
+          },
+          "arm_b": {
+            "dup_tp": 3,
+            "f1": 0.479,
+            "f1_boot_95": [
+              0.319,
+              0.567
+            ],
+            "fp": 86,
+            "name": "cubic",
+            "posted": 157,
+            "precision": 0.433,
+            "precision_boot_95": [
+              0.25,
+              0.56
+            ],
+            "precision_wilson_95": [
+              0.358,
+              0.511
+            ],
+            "recall": 0.535,
+            "recall_boot_95": [
+              0.4,
+              0.608
+            ],
+            "recall_wilson_95": [
+              0.449,
+              0.62
+            ],
+            "tp": 68
+          },
+          "delta_f1": 0.254,
+          "delta_f1_ci_95": [
+            0.108,
+            0.479
+          ],
+          "delta_precision": 0.474,
+          "delta_precision_ci_95": [
+            0.337,
+            0.634
+          ],
+          "delta_recall": 0.079,
+          "delta_recall_ci_95": [
+            -0.082,
+            0.346
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.81,
+              0.965
+            ],
+            "arm_b_precision_boot_95": [
+              0.259,
+              0.562
+            ],
+            "delta_f1_ci_95": [
+              0.112,
+              0.481
+            ],
+            "delta_precision_ci_95": [
+              0.343,
+              0.636
+            ],
+            "delta_recall_ci_95": [
+              -0.082,
+              0.348
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 28,
+          "pareto": {
+            "loss": 3,
+            "sign_p": 0.0015,
+            "tie": 9,
+            "tie_equal": 4,
+            "tie_tradeoff": 5,
+            "win": 18
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.667,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 0.444,
+            "arm_b_quiet": 4,
+            "mutual_zero_bug_prs": 9
+          },
+          "recall_p": 0.4352,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.81,
+              0.965
+            ],
+            "arm_b_precision_boot_95": [
+              0.259,
+              0.562
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              0.112,
+              0.481
+            ],
+            "delta_precision_ci_95": [
+              0.343,
+              0.636
+            ],
+            "delta_recall_ci_95": [
+              -0.082,
+              0.348
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 1.15,
+          "union": {
+            "arm_a_only": 59,
+            "arm_b_only": 49,
+            "shared": 19,
+            "total": 127
+          },
+          "winner": "sensor_v1_deep"
+        },
+        "judge_severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.772,
+            "f1_boot_95": [
+              0.694,
+              0.845
+            ],
+            "fp": 8,
+            "name": "sensor_v1_deep",
+            "posted": 74,
+            "precision": 0.892,
+            "precision_boot_95": [
+              0.783,
+              0.964
+            ],
+            "precision_wilson_95": [
+              0.801,
+              0.944
+            ],
+            "recall": 0.68,
+            "recall_boot_95": [
+              0.595,
+              0.8
+            ],
+            "recall_wilson_95": [
+              0.582,
+              0.765
+            ],
+            "tp": 66
+          },
+          "arm_b": {
+            "dup_tp": 2,
+            "f1": 0.45,
+            "f1_boot_95": [
+              0.279,
+              0.554
+            ],
+            "fp": 56,
+            "name": "cubic",
+            "posted": 103,
+            "precision": 0.437,
+            "precision_boot_95": [
+              0.237,
+              0.593
+            ],
+            "precision_wilson_95": [
+              0.345,
+              0.533
+            ],
+            "recall": 0.464,
+            "recall_boot_95": [
+              0.327,
+              0.545
+            ],
+            "recall_wilson_95": [
+              0.368,
+              0.563
+            ],
+            "tp": 45
+          },
+          "delta_f1": 0.322,
+          "delta_f1_ci_95": [
+            0.182,
+            0.538
+          ],
+          "delta_precision": 0.455,
+          "delta_precision_ci_95": [
+            0.29,
+            0.636
+          ],
+          "delta_recall": 0.216,
+          "delta_recall_ci_95": [
+            0.073,
+            0.462
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.778,
+              0.959
+            ],
+            "arm_b_precision_boot_95": [
+              0.239,
+              0.597
+            ],
+            "delta_f1_ci_95": [
+              0.181,
+              0.538
+            ],
+            "delta_precision_ci_95": [
+              0.288,
+              0.64
+            ],
+            "delta_recall_ci_95": [
+              0.074,
+              0.453
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 26,
+          "pareto": {
+            "loss": 4,
+            "sign_p": 0.0026,
+            "tie": 7,
+            "tie_equal": 5,
+            "tie_tradeoff": 2,
+            "win": 19
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.667,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 0.667,
+            "arm_b_quiet": 6,
+            "mutual_zero_bug_prs": 9
+          },
+          "recall_p": 0.0089,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.778,
+              0.959
+            ],
+            "arm_b_precision_boot_95": [
+              0.239,
+              0.597
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              0.181,
+              0.538
+            ],
+            "delta_precision_ci_95": [
+              0.288,
+              0.64
+            ],
+            "delta_recall_ci_95": [
+              0.074,
+              0.453
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 1.47,
+          "union": {
+            "arm_a_only": 52,
+            "arm_b_only": 31,
+            "shared": 14,
+            "total": 97
+          },
+          "winner": "sensor_v1_deep"
+        },
+        "severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.75,
+            "f1_boot_95": [
+              0.667,
+              0.841
+            ],
+            "fp": 8,
+            "name": "sensor_v1_deep",
+            "posted": 86,
+            "precision": 0.907,
+            "precision_boot_95": [
+              0.815,
+              0.968
+            ],
+            "precision_wilson_95": [
+              0.827,
+              0.952
+            ],
+            "recall": 0.639,
+            "recall_boot_95": [
+              0.534,
+              0.789
+            ],
+            "recall_wilson_95": [
+              0.551,
+              0.719
+            ],
+            "tp": 78
+          },
+          "arm_b": {
+            "dup_tp": 3,
+            "f1": 0.51,
+            "f1_boot_95": [
+              0.333,
+              0.604
+            ],
+            "fp": 56,
+            "name": "cubic",
+            "posted": 121,
+            "precision": 0.512,
+            "precision_boot_95": [
+              0.297,
+              0.658
+            ],
+            "precision_wilson_95": [
+              0.424,
+              0.6
+            ],
+            "recall": 0.508,
+            "recall_boot_95": [
+              0.36,
+              0.583
+            ],
+            "recall_wilson_95": [
+              0.421,
+              0.595
+            ],
+            "tp": 62
+          },
+          "delta_f1": 0.24,
+          "delta_f1_ci_95": [
+            0.085,
+            0.493
+          ],
+          "delta_precision": 0.395,
+          "delta_precision_ci_95": [
+            0.243,
+            0.59
+          ],
+          "delta_recall": 0.131,
+          "delta_recall_ci_95": [
+            -0.037,
+            0.429
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+cubic",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.81,
+              0.965
+            ],
+            "arm_b_precision_boot_95": [
+              0.298,
+              0.663
+            ],
+            "delta_f1_ci_95": [
+              0.086,
+              0.498
+            ],
+            "delta_precision_ci_95": [
+              0.245,
+              0.596
+            ],
+            "delta_recall_ci_95": [
+              -0.037,
+              0.419
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 26,
+          "pareto": {
+            "loss": 4,
+            "sign_p": 0.0072,
+            "tie": 9,
+            "tie_equal": 5,
+            "tie_tradeoff": 4,
+            "win": 17
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.667,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 0.667,
+            "arm_b_quiet": 6,
+            "mutual_zero_bug_prs": 9
+          },
+          "recall_p": 0.1661,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.81,
+              0.965
+            ],
+            "arm_b_precision_boot_95": [
+              0.298,
+              0.663
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              0.086,
+              0.498
+            ],
+            "delta_precision_ci_95": [
+              0.245,
+              0.596
+            ],
+            "delta_recall_ci_95": [
+              -0.037,
+              0.419
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 1.26,
+          "union": {
+            "arm_a_only": 60,
+            "arm_b_only": 44,
+            "shared": 18,
+            "total": 122
+          },
+          "winner": "sensor_v1_deep"
+        }
+      }
+    },
+    "sensor_v1_standard_vs_cubic": {
+      "arm_a": "sensor_v1_standard",
+      "arm_b": "cubic",
+      "by_size_band": {
+        "gt_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.651,
+              "name": "sensor_v1_standard",
+              "posted": 47,
+              "precision": 0.894,
+              "recall": 0.512,
+              "tp": 42
+            },
+            "arm_b": {
+              "f1": 0.571,
+              "name": "cubic",
+              "posted": 114,
+              "precision": 0.491,
+              "recall": 0.683,
+              "tp": 56
+            },
+            "delta_f1": 0.08,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 10,
+            "union_total": 82
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.698,
+              "name": "sensor_v1_standard",
+              "posted": 42,
+              "precision": 0.881,
+              "recall": 0.578,
+              "tp": 37
+            },
+            "arm_b": {
+              "f1": 0.563,
+              "name": "cubic",
+              "posted": 78,
+              "precision": 0.513,
+              "recall": 0.625,
+              "tp": 40
+            },
+            "delta_f1": 0.135,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 10,
+            "union_total": 64
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_standard",
+              "posted": 47,
+              "precision": 0.894,
+              "recall": 0.532,
+              "tp": 42
+            },
+            "arm_b": {
+              "f1": 0.624,
+              "name": "cubic",
+              "posted": 91,
+              "precision": 0.582,
+              "recall": 0.671,
+              "tp": 53
+            },
+            "delta_f1": 0.043,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 10,
+            "union_total": 79
+          }
+        },
+        "lte_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.606,
+              "name": "sensor_v1_standard",
+              "posted": 14,
+              "precision": 0.714,
+              "recall": 0.526,
+              "tp": 10
+            },
+            "arm_b": {
+              "f1": 0.387,
+              "name": "cubic",
+              "posted": 43,
+              "precision": 0.279,
+              "recall": 0.632,
+              "tp": 12
+            },
+            "delta_f1": 0.219,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 20,
+            "union_total": 19
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.636,
+              "name": "sensor_v1_standard",
+              "posted": 11,
+              "precision": 0.636,
+              "recall": 0.636,
+              "tp": 7
+            },
+            "arm_b": {
+              "f1": 0.278,
+              "name": "cubic",
+              "posted": 25,
+              "precision": 0.2,
+              "recall": 0.455,
+              "tp": 5
+            },
+            "delta_f1": 0.359,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 20,
+            "union_total": 11
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.645,
+              "name": "sensor_v1_standard",
+              "posted": 14,
+              "precision": 0.714,
+              "recall": 0.588,
+              "tp": 10
+            },
+            "arm_b": {
+              "f1": 0.383,
+              "name": "cubic",
+              "posted": 30,
+              "precision": 0.3,
+              "recall": 0.529,
+              "tp": 9
+            },
+            "delta_f1": 0.262,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 20,
+            "union_total": 17
+          }
+        }
+      },
+      "by_stratum": {
+        "large": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_standard",
+              "posted": 13,
+              "precision": 0.846,
+              "recall": 0.55,
+              "tp": 11
+            },
+            "arm_b": {
+              "f1": 0.418,
+              "name": "cubic",
+              "posted": 47,
+              "precision": 0.298,
+              "recall": 0.7,
+              "tp": 14
+            },
+            "delta_f1": 0.249,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 9,
+            "union_total": 20
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.696,
+              "name": "sensor_v1_standard",
+              "posted": 10,
+              "precision": 0.8,
+              "recall": 0.615,
+              "tp": 8
+            },
+            "arm_b": {
+              "f1": 0.356,
+              "name": "cubic",
+              "posted": 32,
+              "precision": 0.25,
+              "recall": 0.615,
+              "tp": 8
+            },
+            "delta_f1": 0.34,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 9,
+            "union_total": 13
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.688,
+              "name": "sensor_v1_standard",
+              "posted": 13,
+              "precision": 0.846,
+              "recall": 0.579,
+              "tp": 11
+            },
+            "arm_b": {
+              "f1": 0.456,
+              "name": "cubic",
+              "posted": 38,
+              "precision": 0.342,
+              "recall": 0.684,
+              "tp": 13
+            },
+            "delta_f1": 0.231,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 9,
+            "union_total": 19
+          }
+        },
+        "medium": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.714,
+              "name": "sensor_v1_standard",
+              "posted": 7,
+              "precision": 0.714,
+              "recall": 0.714,
+              "tp": 5
+            },
+            "arm_b": {
+              "f1": 0.2,
+              "name": "cubic",
+              "posted": 23,
+              "precision": 0.13,
+              "recall": 0.429,
+              "tp": 3
+            },
+            "delta_f1": 0.514,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 9,
+            "union_total": 7
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.75,
+              "name": "sensor_v1_standard",
+              "posted": 5,
+              "precision": 0.6,
+              "recall": 1.0,
+              "tp": 3
+            },
+            "arm_b": {
+              "f1": 0.0,
+              "name": "cubic",
+              "posted": 12,
+              "precision": 0.0,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "delta_f1": 0.75,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 9,
+            "union_total": 3
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.714,
+              "name": "sensor_v1_standard",
+              "posted": 7,
+              "precision": 0.714,
+              "recall": 0.714,
+              "tp": 5
+            },
+            "arm_b": {
+              "f1": 0.19,
+              "name": "cubic",
+              "posted": 14,
+              "precision": 0.143,
+              "recall": 0.286,
+              "tp": 2
+            },
+            "delta_f1": 0.524,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 9,
+            "union_total": 7
+          }
+        },
+        "small": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.5,
+              "name": "sensor_v1_standard",
+              "posted": 3,
+              "precision": 0.667,
+              "recall": 0.4,
+              "tp": 2
+            },
+            "arm_b": {
+              "f1": 0.6,
+              "name": "cubic",
+              "posted": 5,
+              "precision": 0.6,
+              "recall": 0.6,
+              "tp": 3
+            },
+            "delta_f1": -0.1,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 5,
+            "union_total": 5
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.5,
+              "name": "sensor_v1_standard",
+              "posted": 3,
+              "precision": 0.667,
+              "recall": 0.4,
+              "tp": 2
+            },
+            "arm_b": {
+              "f1": 0.667,
+              "name": "cubic",
+              "posted": 4,
+              "precision": 0.75,
+              "recall": 0.6,
+              "tp": 3
+            },
+            "delta_f1": -0.167,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 5,
+            "union_total": 5
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.571,
+              "name": "sensor_v1_standard",
+              "posted": 3,
+              "precision": 0.667,
+              "recall": 0.5,
+              "tp": 2
+            },
+            "arm_b": {
+              "f1": 0.571,
+              "name": "cubic",
+              "posted": 3,
+              "precision": 0.667,
+              "recall": 0.5,
+              "tp": 2
+            },
+            "delta_f1": 0.0,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 5,
+            "union_total": 4
+          }
+        },
+        "xl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.632,
+              "name": "sensor_v1_standard",
+              "posted": 16,
+              "precision": 0.75,
+              "recall": 0.545,
+              "tp": 12
+            },
+            "arm_b": {
+              "f1": 0.545,
+              "name": "cubic",
+              "posted": 33,
+              "precision": 0.455,
+              "recall": 0.682,
+              "tp": 15
+            },
+            "delta_f1": 0.086,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 5,
+            "union_total": 22
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.647,
+              "name": "sensor_v1_standard",
+              "posted": 15,
+              "precision": 0.733,
+              "recall": 0.579,
+              "tp": 11
+            },
+            "arm_b": {
+              "f1": 0.578,
+              "name": "cubic",
+              "posted": 26,
+              "precision": 0.5,
+              "recall": 0.684,
+              "tp": 13
+            },
+            "delta_f1": 0.069,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 5,
+            "union_total": 19
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.649,
+              "name": "sensor_v1_standard",
+              "posted": 16,
+              "precision": 0.75,
+              "recall": 0.571,
+              "tp": 12
+            },
+            "arm_b": {
+              "f1": 0.583,
+              "name": "cubic",
+              "posted": 27,
+              "precision": 0.519,
+              "recall": 0.667,
+              "tp": 14
+            },
+            "delta_f1": 0.065,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 5,
+            "union_total": 21
+          }
+        },
+        "xxl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.638,
+              "name": "sensor_v1_standard",
+              "posted": 22,
+              "precision": 1.0,
+              "recall": 0.468,
+              "tp": 22
+            },
+            "arm_b": {
+              "f1": 0.688,
+              "name": "cubic",
+              "posted": 49,
+              "precision": 0.673,
+              "recall": 0.702,
+              "tp": 33
+            },
+            "delta_f1": -0.05,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 2,
+            "union_total": 47
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.727,
+              "name": "sensor_v1_standard",
+              "posted": 20,
+              "precision": 1.0,
+              "recall": 0.571,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.656,
+              "name": "cubic",
+              "posted": 29,
+              "precision": 0.724,
+              "recall": 0.6,
+              "tp": 21
+            },
+            "delta_f1": 0.071,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 2,
+            "union_total": 35
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.657,
+              "name": "sensor_v1_standard",
+              "posted": 22,
+              "precision": 1.0,
+              "recall": 0.489,
+              "tp": 22
+            },
+            "arm_b": {
+              "f1": 0.738,
+              "name": "cubic",
+              "posted": 39,
+              "precision": 0.795,
+              "recall": 0.689,
+              "tp": 31
+            },
+            "delta_f1": -0.081,
+            "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+            "pr_count": 2,
+            "union_total": 45
+          }
+        }
+      },
+      "cohort": {
+        "arm_a_finding_judge_errors": 1,
+        "arm_a_latency": {
+          "count": 30,
+          "mean_s": 134.2,
+          "median_s": 89.7
+        },
+        "arm_a_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "arm_b_finding_judge_errors": 0,
+        "arm_b_latency": null,
+        "arm_b_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "excluded_prs": [],
+        "judged_prs": 30,
+        "manifest_prs": 30
+      },
+      "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+      "views": {
+        "all_posted": {
+          "arm_a": {
+            "dup_tp": 1,
+            "f1": 0.642,
+            "f1_boot_95": [
+              0.561,
+              0.731
+            ],
+            "fp": 8,
+            "name": "sensor_v1_standard",
+            "posted": 61,
+            "precision": 0.852,
+            "precision_boot_95": [
+              0.704,
+              0.954
+            ],
+            "precision_wilson_95": [
+              0.743,
+              0.92
+            ],
+            "recall": 0.515,
+            "recall_boot_95": [
+              0.44,
+              0.636
+            ],
+            "recall_wilson_95": [
+              0.419,
+              0.61
+            ],
+            "tp": 52
+          },
+          "arm_b": {
+            "dup_tp": 3,
+            "f1": 0.527,
+            "f1_boot_95": [
+              0.354,
+              0.626
+            ],
+            "fp": 86,
+            "name": "cubic",
+            "posted": 157,
+            "precision": 0.433,
+            "precision_boot_95": [
+              0.25,
+              0.56
+            ],
+            "precision_wilson_95": [
+              0.358,
+              0.511
+            ],
+            "recall": 0.673,
+            "recall_boot_95": [
+              0.556,
+              0.757
+            ],
+            "recall_wilson_95": [
+              0.577,
+              0.757
+            ],
+            "tp": 68
+          },
+          "delta_f1": 0.115,
+          "delta_f1_ci_95": [
+            -0.032,
+            0.353
+          ],
+          "delta_precision": 0.419,
+          "delta_precision_ci_95": [
+            0.247,
+            0.594
+          ],
+          "delta_recall": -0.158,
+          "delta_recall_ci_95": [
+            -0.287,
+            0.066
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.696,
+              0.952
+            ],
+            "arm_b_precision_boot_95": [
+              0.259,
+              0.562
+            ],
+            "delta_f1_ci_95": [
+              -0.029,
+              0.347
+            ],
+            "delta_precision_ci_95": [
+              0.25,
+              0.589
+            ],
+            "delta_recall_ci_95": [
+              -0.293,
+              0.06
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "paired_support_prs": 28,
+          "pareto": {
+            "loss": 4,
+            "sign_p": 0.0072,
+            "tie": 9,
+            "tie_equal": 5,
+            "tie_tradeoff": 4,
+            "win": 17
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.667,
+            "arm_a_quiet": 8,
+            "arm_b_pct": 0.25,
+            "arm_b_quiet": 3,
+            "mutual_zero_bug_prs": 12
+          },
+          "recall_p": 0.1919,
+          "recall_p_method": "exact",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.696,
+              0.952
+            ],
+            "arm_b_precision_boot_95": [
+              0.259,
+              0.562
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              -0.029,
+              0.347
+            ],
+            "delta_precision_ci_95": [
+              0.25,
+              0.589
+            ],
+            "delta_recall_ci_95": [
+              -0.293,
+              0.06
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "tp_ratio": 0.76,
+          "union": {
+            "arm_a_only": 33,
+            "arm_b_only": 49,
+            "shared": 19,
+            "total": 101
+          },
+          "winner": "tie/inconclusive"
+        },
+        "judge_severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 1,
+            "f1": 0.688,
+            "f1_boot_95": [
+              0.582,
+              0.773
+            ],
+            "fp": 8,
+            "name": "sensor_v1_standard",
+            "posted": 53,
+            "precision": 0.83,
+            "precision_boot_95": [
+              0.657,
+              0.947
+            ],
+            "precision_wilson_95": [
+              0.708,
+              0.908
+            ],
+            "recall": 0.587,
+            "recall_boot_95": [
+              0.507,
+              0.698
+            ],
+            "recall_wilson_95": [
+              0.474,
+              0.691
+            ],
+            "tp": 44
+          },
+          "arm_b": {
+            "dup_tp": 2,
+            "f1": 0.506,
+            "f1_boot_95": [
+              0.325,
+              0.626
+            ],
+            "fp": 56,
+            "name": "cubic",
+            "posted": 103,
+            "precision": 0.437,
+            "precision_boot_95": [
+              0.237,
+              0.593
+            ],
+            "precision_wilson_95": [
+              0.345,
+              0.533
+            ],
+            "recall": 0.6,
+            "recall_boot_95": [
+              0.473,
+              0.71
+            ],
+            "recall_wilson_95": [
+              0.487,
+              0.703
+            ],
+            "tp": 45
+          },
+          "delta_f1": 0.182,
+          "delta_f1_ci_95": [
+            0.005,
+            0.411
+          ],
+          "delta_precision": 0.393,
+          "delta_precision_ci_95": [
+            0.181,
+            0.6
+          ],
+          "delta_recall": -0.013,
+          "delta_recall_ci_95": [
+            -0.179,
+            0.205
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.649,
+              0.944
+            ],
+            "arm_b_precision_boot_95": [
+              0.239,
+              0.597
+            ],
+            "delta_f1_ci_95": [
+              0.001,
+              0.411
+            ],
+            "delta_precision_ci_95": [
+              0.174,
+              0.596
+            ],
+            "delta_recall_ci_95": [
+              -0.186,
+              0.208
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "paired_support_prs": 25,
+          "pareto": {
+            "loss": 4,
+            "sign_p": 0.0118,
+            "tie": 10,
+            "tie_equal": 7,
+            "tie_tradeoff": 3,
+            "win": 16
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.692,
+            "arm_a_quiet": 9,
+            "arm_b_pct": 0.462,
+            "arm_b_quiet": 6,
+            "mutual_zero_bug_prs": 13
+          },
+          "recall_p": 1.0,
+          "recall_p_method": "exact",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.649,
+              0.944
+            ],
+            "arm_b_precision_boot_95": [
+              0.239,
+              0.597
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              0.001,
+              0.411
+            ],
+            "delta_precision_ci_95": [
+              0.174,
+              0.596
+            ],
+            "delta_recall_ci_95": [
+              -0.186,
+              0.208
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "tp_ratio": 0.98,
+          "union": {
+            "arm_a_only": 30,
+            "arm_b_only": 31,
+            "shared": 14,
+            "total": 75
+          },
+          "winner": "sensor_v1_standard"
+        },
+        "severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 1,
+            "f1": 0.662,
+            "f1_boot_95": [
+              0.577,
+              0.758
+            ],
+            "fp": 8,
+            "name": "sensor_v1_standard",
+            "posted": 61,
+            "precision": 0.852,
+            "precision_boot_95": [
+              0.704,
+              0.954
+            ],
+            "precision_wilson_95": [
+              0.743,
+              0.92
+            ],
+            "recall": 0.542,
+            "recall_boot_95": [
+              0.465,
+              0.677
+            ],
+            "recall_wilson_95": [
+              0.442,
+              0.638
+            ],
+            "tp": 52
+          },
+          "arm_b": {
+            "dup_tp": 3,
+            "f1": 0.571,
+            "f1_boot_95": [
+              0.383,
+              0.676
+            ],
+            "fp": 56,
+            "name": "cubic",
+            "posted": 121,
+            "precision": 0.512,
+            "precision_boot_95": [
+              0.297,
+              0.658
+            ],
+            "precision_wilson_95": [
+              0.424,
+              0.6
+            ],
+            "recall": 0.646,
+            "recall_boot_95": [
+              0.512,
+              0.732
+            ],
+            "recall_wilson_95": [
+              0.546,
+              0.734
+            ],
+            "tp": 62
+          },
+          "delta_f1": 0.091,
+          "delta_f1_ci_95": [
+            -0.063,
+            0.351
+          ],
+          "delta_precision": 0.34,
+          "delta_precision_ci_95": [
+            0.151,
+            0.55
+          ],
+          "delta_recall": -0.104,
+          "delta_recall_ci_95": [
+            -0.24,
+            0.149
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+cubic",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.696,
+              0.952
+            ],
+            "arm_b_precision_boot_95": [
+              0.298,
+              0.663
+            ],
+            "delta_f1_ci_95": [
+              -0.067,
+              0.361
+            ],
+            "delta_precision_ci_95": [
+              0.146,
+              0.549
+            ],
+            "delta_recall_ci_95": [
+              -0.245,
+              0.153
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "paired_support_prs": 26,
+          "pareto": {
+            "loss": 4,
+            "sign_p": 0.0072,
+            "tie": 9,
+            "tie_equal": 5,
+            "tie_tradeoff": 4,
+            "win": 17
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.667,
+            "arm_a_quiet": 8,
+            "arm_b_pct": 0.417,
+            "arm_b_quiet": 5,
+            "mutual_zero_bug_prs": 12
+          },
+          "recall_p": 0.388,
+          "recall_p_method": "exact",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.696,
+              0.952
+            ],
+            "arm_b_precision_boot_95": [
+              0.298,
+              0.663
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              -0.067,
+              0.361
+            ],
+            "delta_precision_ci_95": [
+              0.146,
+              0.549
+            ],
+            "delta_recall_ci_95": [
+              -0.245,
+              0.153
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "tp_ratio": 0.84,
+          "union": {
+            "arm_a_only": 34,
+            "arm_b_only": 44,
+            "shared": 18,
+            "total": 96
+          },
+          "winner": "tie/inconclusive"
+        }
+      }
+    }
+  },
+  "dataset_id": "cubic",
+  "display_name": "Cubic",
+  "labels_sha256": "c44ff855c632dc9177f773acad5d298a430304d7bfac2fca50a36a4da7450bd2",
+  "manifest_sha256": "30c1fe31c5cc9fa54371b001ad4197f7c09e28577d03d54cfd163cb3ab223662",
+  "schema_version": "sensor_comparisons_results_v1",
+  "scoring_config": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 42,
+    "cluster_namespace": "pairwise",
+    "high_precision_bootstrap_replicates": 10000,
+    "high_precision_bootstrap_seed": 20261215,
+    "min_paired_support": 5,
+    "permutation_replicates": 10000,
+    "permutation_seed_offset": 1009
+  },
+  "sensor_engine_version": "sensor-v1@d2abb0a"
+}

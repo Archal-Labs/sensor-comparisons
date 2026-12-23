@@ -1,0 +1,1976 @@
+{
+  "comparisons": {
+    "sensor_v1_deep_vs_cursor_bugbot": {
+      "arm_a": "sensor_v1_deep",
+      "arm_b": "cursor_bugbot",
+      "by_size_band": {
+        "gt_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.91,
+              "name": "sensor_v1_deep",
+              "posted": 67,
+              "precision": 0.91,
+              "recall": 0.91,
+              "tp": 61
+            },
+            "arm_b": {
+              "f1": 0.268,
+              "name": "cursor_bugbot",
+              "posted": 15,
+              "precision": 0.733,
+              "recall": 0.164,
+              "tp": 11
+            },
+            "delta_f1": 0.642,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 11,
+            "union_total": 67
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.904,
+              "name": "sensor_v1_deep",
+              "posted": 58,
+              "precision": 0.897,
+              "recall": 0.912,
+              "tp": 52
+            },
+            "arm_b": {
+              "f1": 0.29,
+              "name": "cursor_bugbot",
+              "posted": 12,
+              "precision": 0.833,
+              "recall": 0.175,
+              "tp": 10
+            },
+            "delta_f1": 0.614,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 11,
+            "union_total": 57
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.917,
+              "name": "sensor_v1_deep",
+              "posted": 67,
+              "precision": 0.91,
+              "recall": 0.924,
+              "tp": 61
+            },
+            "arm_b": {
+              "f1": 0.256,
+              "name": "cursor_bugbot",
+              "posted": 12,
+              "precision": 0.833,
+              "recall": 0.152,
+              "tp": 10
+            },
+            "delta_f1": 0.661,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 11,
+            "union_total": 66
+          }
+        },
+        "lte_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.776,
+              "name": "sensor_v1_deep",
+              "posted": 34,
+              "precision": 0.765,
+              "recall": 0.788,
+              "tp": 26
+            },
+            "arm_b": {
+              "f1": 0.565,
+              "name": "cursor_bugbot",
+              "posted": 13,
+              "precision": 1.0,
+              "recall": 0.394,
+              "tp": 13
+            },
+            "delta_f1": 0.211,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 19,
+            "union_total": 33
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.762,
+              "name": "sensor_v1_deep",
+              "posted": 32,
+              "precision": 0.75,
+              "recall": 0.774,
+              "tp": 24
+            },
+            "arm_b": {
+              "f1": 0.591,
+              "name": "cursor_bugbot",
+              "posted": 13,
+              "precision": 1.0,
+              "recall": 0.419,
+              "tp": 13
+            },
+            "delta_f1": 0.171,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 19,
+            "union_total": 31
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.788,
+              "name": "sensor_v1_deep",
+              "posted": 34,
+              "precision": 0.765,
+              "recall": 0.812,
+              "tp": 26
+            },
+            "arm_b": {
+              "f1": 0.545,
+              "name": "cursor_bugbot",
+              "posted": 12,
+              "precision": 1.0,
+              "recall": 0.375,
+              "tp": 12
+            },
+            "delta_f1": 0.242,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 19,
+            "union_total": 32
+          }
+        }
+      },
+      "by_stratum": {
+        "large": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.816,
+              "name": "sensor_v1_deep",
+              "posted": 24,
+              "precision": 0.833,
+              "recall": 0.8,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.595,
+              "name": "cursor_bugbot",
+              "posted": 12,
+              "precision": 0.917,
+              "recall": 0.44,
+              "tp": 11
+            },
+            "delta_f1": 0.222,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 9,
+            "union_total": 25
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.816,
+              "name": "sensor_v1_deep",
+              "posted": 24,
+              "precision": 0.833,
+              "recall": 0.8,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.611,
+              "name": "cursor_bugbot",
+              "posted": 11,
+              "precision": 1.0,
+              "recall": 0.44,
+              "tp": 11
+            },
+            "delta_f1": 0.205,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 9,
+            "union_total": 25
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.833,
+              "name": "sensor_v1_deep",
+              "posted": 24,
+              "precision": 0.833,
+              "recall": 0.833,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.588,
+              "name": "cursor_bugbot",
+              "posted": 10,
+              "precision": 1.0,
+              "recall": 0.417,
+              "tp": 10
+            },
+            "delta_f1": 0.245,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 9,
+            "union_total": 24
+          }
+        },
+        "medium": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.842,
+              "name": "sensor_v1_deep",
+              "posted": 19,
+              "precision": 0.842,
+              "recall": 0.842,
+              "tp": 16
+            },
+            "arm_b": {
+              "f1": 0.417,
+              "name": "cursor_bugbot",
+              "posted": 5,
+              "precision": 1.0,
+              "recall": 0.263,
+              "tp": 5
+            },
+            "delta_f1": 0.425,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 9,
+            "union_total": 19
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.833,
+              "name": "sensor_v1_deep",
+              "posted": 18,
+              "precision": 0.833,
+              "recall": 0.833,
+              "tp": 15
+            },
+            "arm_b": {
+              "f1": 0.435,
+              "name": "cursor_bugbot",
+              "posted": 5,
+              "precision": 1.0,
+              "recall": 0.278,
+              "tp": 5
+            },
+            "delta_f1": 0.399,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 9,
+            "union_total": 18
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.842,
+              "name": "sensor_v1_deep",
+              "posted": 19,
+              "precision": 0.842,
+              "recall": 0.842,
+              "tp": 16
+            },
+            "arm_b": {
+              "f1": 0.417,
+              "name": "cursor_bugbot",
+              "posted": 5,
+              "precision": 1.0,
+              "recall": 0.263,
+              "tp": 5
+            },
+            "delta_f1": 0.425,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 9,
+            "union_total": 19
+          }
+        },
+        "small": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_deep",
+              "posted": 4,
+              "precision": 0.5,
+              "recall": 1.0,
+              "tp": 2
+            },
+            "arm_b": {
+              "f1": 0.667,
+              "name": "cursor_bugbot",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "delta_f1": 0.0,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 5,
+            "union_total": 2
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.5,
+              "name": "sensor_v1_deep",
+              "posted": 3,
+              "precision": 0.333,
+              "recall": 1.0,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 1.0,
+              "name": "cursor_bugbot",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 1
+            },
+            "delta_f1": -0.5,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 5,
+            "union_total": 1
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_deep",
+              "posted": 4,
+              "precision": 0.5,
+              "recall": 1.0,
+              "tp": 2
+            },
+            "arm_b": {
+              "f1": 0.667,
+              "name": "cursor_bugbot",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "tp": 1
+            },
+            "delta_f1": 0.0,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 5,
+            "union_total": 2
+          }
+        },
+        "xl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.926,
+              "name": "sensor_v1_deep",
+              "posted": 46,
+              "precision": 0.957,
+              "recall": 0.898,
+              "tp": 44
+            },
+            "arm_b": {
+              "f1": 0.241,
+              "name": "cursor_bugbot",
+              "posted": 9,
+              "precision": 0.778,
+              "recall": 0.143,
+              "tp": 7
+            },
+            "delta_f1": 0.685,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 5,
+            "union_total": 49
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.925,
+              "name": "sensor_v1_deep",
+              "posted": 39,
+              "precision": 0.949,
+              "recall": 0.902,
+              "tp": 37
+            },
+            "arm_b": {
+              "f1": 0.25,
+              "name": "cursor_bugbot",
+              "posted": 7,
+              "precision": 0.857,
+              "recall": 0.146,
+              "tp": 6
+            },
+            "delta_f1": 0.675,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 5,
+            "union_total": 41
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.936,
+              "name": "sensor_v1_deep",
+              "posted": 46,
+              "precision": 0.957,
+              "recall": 0.917,
+              "tp": 44
+            },
+            "arm_b": {
+              "f1": 0.218,
+              "name": "cursor_bugbot",
+              "posted": 7,
+              "precision": 0.857,
+              "recall": 0.125,
+              "tp": 6
+            },
+            "delta_f1": 0.718,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 5,
+            "union_total": 48
+          }
+        },
+        "xxl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.769,
+              "name": "sensor_v1_deep",
+              "posted": 8,
+              "precision": 0.625,
+              "recall": 1.0,
+              "tp": 5
+            },
+            "arm_b": {
+              "f1": 0.0,
+              "name": "cursor_bugbot",
+              "posted": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "delta_f1": 0.769,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 2,
+            "union_total": 5
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.667,
+              "name": "sensor_v1_deep",
+              "posted": 6,
+              "precision": 0.5,
+              "recall": 1.0,
+              "tp": 3
+            },
+            "arm_b": {
+              "f1": 0.0,
+              "name": "cursor_bugbot",
+              "posted": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "delta_f1": 0.667,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 2,
+            "union_total": 3
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.769,
+              "name": "sensor_v1_deep",
+              "posted": 8,
+              "precision": 0.625,
+              "recall": 1.0,
+              "tp": 5
+            },
+            "arm_b": {
+              "f1": 0.0,
+              "name": "cursor_bugbot",
+              "posted": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "delta_f1": 0.769,
+            "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+            "pr_count": 2,
+            "union_total": 5
+          }
+        }
+      },
+      "cohort": {
+        "arm_a_finding_judge_errors": 0,
+        "arm_a_latency": {
+          "count": 30,
+          "mean_s": 238.4,
+          "median_s": 167.8
+        },
+        "arm_a_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "arm_b_finding_judge_errors": 0,
+        "arm_b_latency": null,
+        "arm_b_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "excluded_prs": [],
+        "judged_prs": 30,
+        "manifest_prs": 30
+      },
+      "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+      "views": {
+        "all_posted": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.866,
+            "f1_boot_95": [
+              0.773,
+              0.919
+            ],
+            "fp": 14,
+            "name": "sensor_v1_deep",
+            "posted": 101,
+            "precision": 0.861,
+            "precision_boot_95": [
+              0.756,
+              0.927
+            ],
+            "precision_wilson_95": [
+              0.781,
+              0.916
+            ],
+            "recall": 0.87,
+            "recall_boot_95": [
+              0.753,
+              0.949
+            ],
+            "recall_wilson_95": [
+              0.79,
+              0.922
+            ],
+            "tp": 87
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.375,
+            "f1_boot_95": [
+              0.257,
+              0.525
+            ],
+            "fp": 4,
+            "name": "cursor_bugbot",
+            "posted": 28,
+            "precision": 0.857,
+            "precision_boot_95": [
+              0.722,
+              1.0
+            ],
+            "precision_wilson_95": [
+              0.685,
+              0.943
+            ],
+            "recall": 0.24,
+            "recall_boot_95": [
+              0.153,
+              0.365
+            ],
+            "recall_wilson_95": [
+              0.167,
+              0.332
+            ],
+            "tp": 24
+          },
+          "delta_f1": 0.491,
+          "delta_f1_ci_95": [
+            0.274,
+            0.646
+          ],
+          "delta_precision": 0.004,
+          "delta_precision_ci_95": [
+            -0.179,
+            0.154
+          ],
+          "delta_recall": 0.63,
+          "delta_recall_ci_95": [
+            0.402,
+            0.781
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.756,
+              0.927
+            ],
+            "arm_b_precision_boot_95": [
+              0.722,
+              1.0
+            ],
+            "delta_f1_ci_95": [
+              0.264,
+              0.653
+            ],
+            "delta_precision_ci_95": [
+              -0.173,
+              0.15
+            ],
+            "delta_recall_ci_95": [
+              0.4,
+              0.789
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 26,
+          "pareto": {
+            "loss": 8,
+            "sign_p": 0.6476,
+            "tie": 11,
+            "tie_equal": 6,
+            "tie_tradeoff": 5,
+            "win": 11
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.5,
+            "arm_a_quiet": 4,
+            "arm_b_pct": 1.0,
+            "arm_b_quiet": 8,
+            "mutual_zero_bug_prs": 8
+          },
+          "recall_p": 0.0009,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.721,
+              0.93
+            ],
+            "arm_b_precision_boot_95": [
+              0.75,
+              1.0
+            ],
+            "clusters": 21,
+            "delta_f1_ci_95": [
+              0.263,
+              0.622
+            ],
+            "delta_precision_ci_95": [
+              -0.216,
+              0.135
+            ],
+            "delta_recall_ci_95": [
+              0.417,
+              0.767
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 3.62,
+          "union": {
+            "arm_a_only": 76,
+            "arm_b_only": 13,
+            "shared": 11,
+            "total": 100
+          },
+          "winner": "sensor_v1_deep"
+        },
+        "judge_severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.854,
+            "f1_boot_95": [
+              0.76,
+              0.911
+            ],
+            "fp": 14,
+            "name": "sensor_v1_deep",
+            "posted": 90,
+            "precision": 0.844,
+            "precision_boot_95": [
+              0.73,
+              0.921
+            ],
+            "precision_wilson_95": [
+              0.756,
+              0.905
+            ],
+            "recall": 0.864,
+            "recall_boot_95": [
+              0.754,
+              0.944
+            ],
+            "recall_wilson_95": [
+              0.777,
+              0.92
+            ],
+            "tp": 76
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.407,
+            "f1_boot_95": [
+              0.291,
+              0.543
+            ],
+            "fp": 2,
+            "name": "cursor_bugbot",
+            "posted": 25,
+            "precision": 0.92,
+            "precision_boot_95": [
+              0.808,
+              1.0
+            ],
+            "precision_wilson_95": [
+              0.75,
+              0.978
+            ],
+            "recall": 0.261,
+            "recall_boot_95": [
+              0.176,
+              0.378
+            ],
+            "recall_wilson_95": [
+              0.181,
+              0.362
+            ],
+            "tp": 23
+          },
+          "delta_f1": 0.447,
+          "delta_f1_ci_95": [
+            0.24,
+            0.598
+          ],
+          "delta_precision": -0.076,
+          "delta_precision_ci_95": [
+            -0.222,
+            0.044
+          ],
+          "delta_recall": 0.602,
+          "delta_recall_ci_95": [
+            0.391,
+            0.752
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.73,
+              0.918
+            ],
+            "arm_b_precision_boot_95": [
+              0.8,
+              1.0
+            ],
+            "delta_f1_ci_95": [
+              0.23,
+              0.604
+            ],
+            "delta_precision_ci_95": [
+              -0.218,
+              0.044
+            ],
+            "delta_recall_ci_95": [
+              0.385,
+              0.757
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 25,
+          "pareto": {
+            "loss": 9,
+            "sign_p": 1.0,
+            "tie": 11,
+            "tie_equal": 7,
+            "tie_tradeoff": 4,
+            "win": 10
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.5,
+            "arm_a_quiet": 5,
+            "arm_b_pct": 1.0,
+            "arm_b_quiet": 10,
+            "mutual_zero_bug_prs": 10
+          },
+          "recall_p": 0.0009,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.69,
+              0.922
+            ],
+            "arm_b_precision_boot_95": [
+              0.811,
+              1.0
+            ],
+            "clusters": 21,
+            "delta_f1_ci_95": [
+              0.217,
+              0.574
+            ],
+            "delta_precision_ci_95": [
+              -0.253,
+              0.033
+            ],
+            "delta_recall_ci_95": [
+              0.391,
+              0.735
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 3.3,
+          "union": {
+            "arm_a_only": 65,
+            "arm_b_only": 12,
+            "shared": 11,
+            "total": 88
+          },
+          "winner": "sensor_v1_deep"
+        },
+        "severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.874,
+            "f1_boot_95": [
+              0.786,
+              0.924
+            ],
+            "fp": 14,
+            "name": "sensor_v1_deep",
+            "posted": 101,
+            "precision": 0.861,
+            "precision_boot_95": [
+              0.756,
+              0.927
+            ],
+            "precision_wilson_95": [
+              0.781,
+              0.916
+            ],
+            "recall": 0.888,
+            "recall_boot_95": [
+              0.786,
+              0.954
+            ],
+            "recall_wilson_95": [
+              0.81,
+              0.936
+            ],
+            "tp": 87
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.361,
+            "f1_boot_95": [
+              0.244,
+              0.511
+            ],
+            "fp": 2,
+            "name": "cursor_bugbot",
+            "posted": 24,
+            "precision": 0.917,
+            "precision_boot_95": [
+              0.8,
+              1.0
+            ],
+            "precision_wilson_95": [
+              0.742,
+              0.977
+            ],
+            "recall": 0.224,
+            "recall_boot_95": [
+              0.143,
+              0.347
+            ],
+            "recall_wilson_95": [
+              0.153,
+              0.317
+            ],
+            "tp": 22
+          },
+          "delta_f1": 0.514,
+          "delta_f1_ci_95": [
+            0.307,
+            0.663
+          ],
+          "delta_precision": -0.055,
+          "delta_precision_ci_95": [
+            -0.203,
+            0.065
+          ],
+          "delta_recall": 0.663,
+          "delta_recall_ci_95": [
+            0.459,
+            0.798
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+cursor_bugbot",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.756,
+              0.927
+            ],
+            "arm_b_precision_boot_95": [
+              0.8,
+              1.0
+            ],
+            "delta_f1_ci_95": [
+              0.294,
+              0.666
+            ],
+            "delta_precision_ci_95": [
+              -0.196,
+              0.064
+            ],
+            "delta_recall_ci_95": [
+              0.452,
+              0.804
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 26,
+          "pareto": {
+            "loss": 8,
+            "sign_p": 0.5034,
+            "tie": 10,
+            "tie_equal": 5,
+            "tie_tradeoff": 5,
+            "win": 12
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.5,
+            "arm_a_quiet": 4,
+            "arm_b_pct": 1.0,
+            "arm_b_quiet": 8,
+            "mutual_zero_bug_prs": 8
+          },
+          "recall_p": 0.0003,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.721,
+              0.93
+            ],
+            "arm_b_precision_boot_95": [
+              0.8,
+              1.0
+            ],
+            "clusters": 21,
+            "delta_f1_ci_95": [
+              0.293,
+              0.632
+            ],
+            "delta_precision_ci_95": [
+              -0.222,
+              0.049
+            ],
+            "delta_recall_ci_95": [
+              0.461,
+              0.784
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 3.95,
+          "union": {
+            "arm_a_only": 76,
+            "arm_b_only": 11,
+            "shared": 11,
+            "total": 98
+          },
+          "winner": "sensor_v1_deep"
+        }
+      }
+    },
+    "sensor_v1_standard_vs_cursor_bugbot": {
+      "arm_a": "sensor_v1_standard",
+      "arm_b": "cursor_bugbot",
+      "by_size_band": {
+        "gt_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.844,
+              "name": "sensor_v1_standard",
+              "posted": 45,
+              "precision": 0.844,
+              "recall": 0.844,
+              "tp": 38
+            },
+            "arm_b": {
+              "f1": 0.367,
+              "name": "cursor_bugbot",
+              "posted": 15,
+              "precision": 0.733,
+              "recall": 0.244,
+              "tp": 11
+            },
+            "delta_f1": 0.478,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 11,
+            "union_total": 45
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.84,
+              "name": "sensor_v1_standard",
+              "posted": 41,
+              "precision": 0.829,
+              "recall": 0.85,
+              "tp": 34
+            },
+            "arm_b": {
+              "f1": 0.385,
+              "name": "cursor_bugbot",
+              "posted": 12,
+              "precision": 0.833,
+              "recall": 0.25,
+              "tp": 10
+            },
+            "delta_f1": 0.455,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 11,
+            "union_total": 40
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.854,
+              "name": "sensor_v1_standard",
+              "posted": 45,
+              "precision": 0.844,
+              "recall": 0.864,
+              "tp": 38
+            },
+            "arm_b": {
+              "f1": 0.357,
+              "name": "cursor_bugbot",
+              "posted": 12,
+              "precision": 0.833,
+              "recall": 0.227,
+              "tp": 10
+            },
+            "delta_f1": 0.497,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 11,
+            "union_total": 44
+          }
+        },
+        "lte_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.739,
+              "name": "sensor_v1_standard",
+              "posted": 23,
+              "precision": 0.739,
+              "recall": 0.739,
+              "tp": 17
+            },
+            "arm_b": {
+              "f1": 0.722,
+              "name": "cursor_bugbot",
+              "posted": 13,
+              "precision": 1.0,
+              "recall": 0.565,
+              "tp": 13
+            },
+            "delta_f1": 0.017,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 19,
+            "union_total": 23
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.727,
+              "name": "sensor_v1_standard",
+              "posted": 22,
+              "precision": 0.727,
+              "recall": 0.727,
+              "tp": 16
+            },
+            "arm_b": {
+              "f1": 0.743,
+              "name": "cursor_bugbot",
+              "posted": 13,
+              "precision": 1.0,
+              "recall": 0.591,
+              "tp": 13
+            },
+            "delta_f1": -0.016,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 19,
+            "union_total": 22
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.756,
+              "name": "sensor_v1_standard",
+              "posted": 23,
+              "precision": 0.739,
+              "recall": 0.773,
+              "tp": 17
+            },
+            "arm_b": {
+              "f1": 0.706,
+              "name": "cursor_bugbot",
+              "posted": 12,
+              "precision": 1.0,
+              "recall": 0.545,
+              "tp": 12
+            },
+            "delta_f1": 0.05,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 19,
+            "union_total": 22
+          }
+        }
+      },
+      "by_stratum": {
+        "large": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.765,
+              "name": "sensor_v1_standard",
+              "posted": 16,
+              "precision": 0.812,
+              "recall": 0.722,
+              "tp": 13
+            },
+            "arm_b": {
+              "f1": 0.733,
+              "name": "cursor_bugbot",
+              "posted": 12,
+              "precision": 0.917,
+              "recall": 0.611,
+              "tp": 11
+            },
+            "delta_f1": 0.031,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 9,
+            "union_total": 18
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.765,
+              "name": "sensor_v1_standard",
+              "posted": 16,
+              "precision": 0.812,
+              "recall": 0.722,
+              "tp": 13
+            },
+            "arm_b": {
+              "f1": 0.759,
+              "name": "cursor_bugbot",
+              "posted": 11,
+              "precision": 1.0,
+              "recall": 0.611,
+              "tp": 11
+            },
+            "delta_f1": 0.006,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 9,
+            "union_total": 18
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.788,
+              "name": "sensor_v1_standard",
+              "posted": 16,
+              "precision": 0.812,
+              "recall": 0.765,
+              "tp": 13
+            },
+            "arm_b": {
+              "f1": 0.741,
+              "name": "cursor_bugbot",
+              "posted": 10,
+              "precision": 1.0,
+              "recall": 0.588,
+              "tp": 10
+            },
+            "delta_f1": 0.047,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 9,
+            "union_total": 17
+          }
+        },
+        "medium": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.8,
+              "name": "sensor_v1_standard",
+              "posted": 13,
+              "precision": 0.769,
+              "recall": 0.833,
+              "tp": 10
+            },
+            "arm_b": {
+              "f1": 0.588,
+              "name": "cursor_bugbot",
+              "posted": 5,
+              "precision": 1.0,
+              "recall": 0.417,
+              "tp": 5
+            },
+            "delta_f1": 0.212,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 9,
+            "union_total": 12
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.783,
+              "name": "sensor_v1_standard",
+              "posted": 12,
+              "precision": 0.75,
+              "recall": 0.818,
+              "tp": 9
+            },
+            "arm_b": {
+              "f1": 0.625,
+              "name": "cursor_bugbot",
+              "posted": 5,
+              "precision": 1.0,
+              "recall": 0.455,
+              "tp": 5
+            },
+            "delta_f1": 0.158,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 9,
+            "union_total": 11
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.8,
+              "name": "sensor_v1_standard",
+              "posted": 13,
+              "precision": 0.769,
+              "recall": 0.833,
+              "tp": 10
+            },
+            "arm_b": {
+              "f1": 0.588,
+              "name": "cursor_bugbot",
+              "posted": 5,
+              "precision": 1.0,
+              "recall": 0.417,
+              "tp": 5
+            },
+            "delta_f1": 0.212,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 9,
+            "union_total": 12
+          }
+        },
+        "small": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 1.0,
+              "name": "sensor_v1_standard",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 1.0,
+              "name": "cursor_bugbot",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 1
+            },
+            "delta_f1": 0.0,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 5,
+            "union_total": 1
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 1.0,
+              "name": "sensor_v1_standard",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 1.0,
+              "name": "cursor_bugbot",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 1
+            },
+            "delta_f1": 0.0,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 5,
+            "union_total": 1
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 1.0,
+              "name": "sensor_v1_standard",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 1
+            },
+            "arm_b": {
+              "f1": 1.0,
+              "name": "cursor_bugbot",
+              "posted": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 1
+            },
+            "delta_f1": 0.0,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 5,
+            "union_total": 1
+          }
+        },
+        "xl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.844,
+              "name": "sensor_v1_standard",
+              "posted": 31,
+              "precision": 0.871,
+              "recall": 0.818,
+              "tp": 27
+            },
+            "arm_b": {
+              "f1": 0.333,
+              "name": "cursor_bugbot",
+              "posted": 9,
+              "precision": 0.778,
+              "recall": 0.212,
+              "tp": 7
+            },
+            "delta_f1": 0.51,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 5,
+            "union_total": 33
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.836,
+              "name": "sensor_v1_standard",
+              "posted": 27,
+              "precision": 0.852,
+              "recall": 0.821,
+              "tp": 23
+            },
+            "arm_b": {
+              "f1": 0.343,
+              "name": "cursor_bugbot",
+              "posted": 7,
+              "precision": 0.857,
+              "recall": 0.214,
+              "tp": 6
+            },
+            "delta_f1": 0.494,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 5,
+            "union_total": 28
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.857,
+              "name": "sensor_v1_standard",
+              "posted": 31,
+              "precision": 0.871,
+              "recall": 0.844,
+              "tp": 27
+            },
+            "arm_b": {
+              "f1": 0.308,
+              "name": "cursor_bugbot",
+              "posted": 7,
+              "precision": 0.857,
+              "recall": 0.188,
+              "tp": 6
+            },
+            "delta_f1": 0.549,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 5,
+            "union_total": 32
+          }
+        },
+        "xxl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.727,
+              "name": "sensor_v1_standard",
+              "posted": 7,
+              "precision": 0.571,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "arm_b": {
+              "f1": 0.0,
+              "name": "cursor_bugbot",
+              "posted": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "delta_f1": 0.727,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 2,
+            "union_total": 4
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.727,
+              "name": "sensor_v1_standard",
+              "posted": 7,
+              "precision": 0.571,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "arm_b": {
+              "f1": 0.0,
+              "name": "cursor_bugbot",
+              "posted": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "delta_f1": 0.727,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 2,
+            "union_total": 4
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.727,
+              "name": "sensor_v1_standard",
+              "posted": 7,
+              "precision": 0.571,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "arm_b": {
+              "f1": 0.0,
+              "name": "cursor_bugbot",
+              "posted": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "delta_f1": 0.727,
+            "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+            "pr_count": 2,
+            "union_total": 4
+          }
+        }
+      },
+      "cohort": {
+        "arm_a_finding_judge_errors": 0,
+        "arm_a_latency": {
+          "count": 30,
+          "mean_s": 152.6,
+          "median_s": 121.8
+        },
+        "arm_a_status": {
+          "complete": 29,
+          "failed": 0,
+          "partial": 1
+        },
+        "arm_b_finding_judge_errors": 0,
+        "arm_b_latency": null,
+        "arm_b_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "excluded_prs": [],
+        "judged_prs": 30,
+        "manifest_prs": 30
+      },
+      "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+      "views": {
+        "all_posted": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.809,
+            "f1_boot_95": [
+              0.713,
+              0.884
+            ],
+            "fp": 13,
+            "name": "sensor_v1_standard",
+            "posted": 68,
+            "precision": 0.809,
+            "precision_boot_95": [
+              0.703,
+              0.905
+            ],
+            "precision_wilson_95": [
+              0.7,
+              0.885
+            ],
+            "recall": 0.809,
+            "recall_boot_95": [
+              0.686,
+              0.905
+            ],
+            "recall_wilson_95": [
+              0.7,
+              0.885
+            ],
+            "tp": 55
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.5,
+            "f1_boot_95": [
+              0.364,
+              0.667
+            ],
+            "fp": 4,
+            "name": "cursor_bugbot",
+            "posted": 28,
+            "precision": 0.857,
+            "precision_boot_95": [
+              0.722,
+              1.0
+            ],
+            "precision_wilson_95": [
+              0.685,
+              0.943
+            ],
+            "recall": 0.353,
+            "recall_boot_95": [
+              0.234,
+              0.518
+            ],
+            "recall_wilson_95": [
+              0.25,
+              0.472
+            ],
+            "tp": 24
+          },
+          "delta_f1": 0.309,
+          "delta_f1_ci_95": [
+            0.077,
+            0.486
+          ],
+          "delta_precision": -0.048,
+          "delta_precision_ci_95": [
+            -0.224,
+            0.115
+          ],
+          "delta_recall": 0.456,
+          "delta_recall_ci_95": [
+            0.196,
+            0.651
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.698,
+              0.906
+            ],
+            "arm_b_precision_boot_95": [
+              0.722,
+              1.0
+            ],
+            "delta_f1_ci_95": [
+              0.083,
+              0.492
+            ],
+            "delta_precision_ci_95": [
+              -0.225,
+              0.115
+            ],
+            "delta_recall_ci_95": [
+              0.2,
+              0.657
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "paired_support_prs": 23,
+          "pareto": {
+            "loss": 7,
+            "sign_p": 0.8036,
+            "tie": 14,
+            "tie_equal": 11,
+            "tie_tradeoff": 3,
+            "win": 9
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.6,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 1.0,
+            "arm_b_quiet": 10,
+            "mutual_zero_bug_prs": 10
+          },
+          "recall_p": 0.0076,
+          "recall_p_method": "exact",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.679,
+              0.902
+            ],
+            "arm_b_precision_boot_95": [
+              0.75,
+              1.0
+            ],
+            "clusters": 21,
+            "delta_f1_ci_95": [
+              0.077,
+              0.465
+            ],
+            "delta_precision_ci_95": [
+              -0.249,
+              0.09
+            ],
+            "delta_recall_ci_95": [
+              0.211,
+              0.635
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "tp_ratio": 2.29,
+          "union": {
+            "arm_a_only": 44,
+            "arm_b_only": 13,
+            "shared": 11,
+            "total": 68
+          },
+          "winner": "sensor_v1_standard"
+        },
+        "judge_severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.8,
+            "f1_boot_95": [
+              0.714,
+              0.876
+            ],
+            "fp": 13,
+            "name": "sensor_v1_standard",
+            "posted": 63,
+            "precision": 0.794,
+            "precision_boot_95": [
+              0.686,
+              0.9
+            ],
+            "precision_wilson_95": [
+              0.678,
+              0.875
+            ],
+            "recall": 0.806,
+            "recall_boot_95": [
+              0.697,
+              0.9
+            ],
+            "recall_wilson_95": [
+              0.691,
+              0.886
+            ],
+            "tp": 50
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.529,
+            "f1_boot_95": [
+              0.397,
+              0.677
+            ],
+            "fp": 2,
+            "name": "cursor_bugbot",
+            "posted": 25,
+            "precision": 0.92,
+            "precision_boot_95": [
+              0.808,
+              1.0
+            ],
+            "precision_wilson_95": [
+              0.75,
+              0.978
+            ],
+            "recall": 0.371,
+            "recall_boot_95": [
+              0.257,
+              0.522
+            ],
+            "recall_wilson_95": [
+              0.262,
+              0.495
+            ],
+            "tp": 23
+          },
+          "delta_f1": 0.271,
+          "delta_f1_ci_95": [
+            0.064,
+            0.44
+          ],
+          "delta_precision": -0.126,
+          "delta_precision_ci_95": [
+            -0.257,
+            0.006
+          ],
+          "delta_recall": 0.435,
+          "delta_recall_ci_95": [
+            0.203,
+            0.622
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.681,
+              0.9
+            ],
+            "arm_b_precision_boot_95": [
+              0.8,
+              1.0
+            ],
+            "delta_f1_ci_95": [
+              0.064,
+              0.442
+            ],
+            "delta_precision_ci_95": [
+              -0.26,
+              0.003
+            ],
+            "delta_recall_ci_95": [
+              0.2,
+              0.625
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "paired_support_prs": 23,
+          "pareto": {
+            "loss": 7,
+            "sign_p": 0.8036,
+            "tie": 14,
+            "tie_equal": 11,
+            "tie_tradeoff": 3,
+            "win": 9
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.545,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 1.0,
+            "arm_b_quiet": 11,
+            "mutual_zero_bug_prs": 11
+          },
+          "recall_p": 0.0076,
+          "recall_p_method": "exact",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.667,
+              0.892
+            ],
+            "arm_b_precision_boot_95": [
+              0.811,
+              1.0
+            ],
+            "clusters": 21,
+            "delta_f1_ci_95": [
+              0.059,
+              0.418
+            ],
+            "delta_precision_ci_95": [
+              -0.271,
+              -0.009
+            ],
+            "delta_recall_ci_95": [
+              0.208,
+              0.609
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "tp_ratio": 2.17,
+          "union": {
+            "arm_a_only": 39,
+            "arm_b_only": 12,
+            "shared": 11,
+            "total": 62
+          },
+          "winner": "sensor_v1_standard"
+        },
+        "severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 0,
+            "f1": 0.821,
+            "f1_boot_95": [
+              0.732,
+              0.889
+            ],
+            "fp": 13,
+            "name": "sensor_v1_standard",
+            "posted": 68,
+            "precision": 0.809,
+            "precision_boot_95": [
+              0.703,
+              0.905
+            ],
+            "precision_wilson_95": [
+              0.7,
+              0.885
+            ],
+            "recall": 0.833,
+            "recall_boot_95": [
+              0.723,
+              0.919
+            ],
+            "recall_wilson_95": [
+              0.726,
+              0.904
+            ],
+            "tp": 55
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.489,
+            "f1_boot_95": [
+              0.349,
+              0.655
+            ],
+            "fp": 2,
+            "name": "cursor_bugbot",
+            "posted": 24,
+            "precision": 0.917,
+            "precision_boot_95": [
+              0.8,
+              1.0
+            ],
+            "precision_wilson_95": [
+              0.742,
+              0.977
+            ],
+            "recall": 0.333,
+            "recall_boot_95": [
+              0.218,
+              0.491
+            ],
+            "recall_wilson_95": [
+              0.232,
+              0.453
+            ],
+            "tp": 22
+          },
+          "delta_f1": 0.332,
+          "delta_f1_ci_95": [
+            0.112,
+            0.503
+          ],
+          "delta_precision": -0.108,
+          "delta_precision_ci_95": [
+            -0.236,
+            0.018
+          ],
+          "delta_recall": 0.5,
+          "delta_recall_ci_95": [
+            0.254,
+            0.68
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+cursor_bugbot",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.698,
+              0.906
+            ],
+            "arm_b_precision_boot_95": [
+              0.8,
+              1.0
+            ],
+            "delta_f1_ci_95": [
+              0.11,
+              0.506
+            ],
+            "delta_precision_ci_95": [
+              -0.24,
+              0.017
+            ],
+            "delta_recall_ci_95": [
+              0.255,
+              0.684
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "paired_support_prs": 23,
+          "pareto": {
+            "loss": 5,
+            "sign_p": 0.424,
+            "tie": 16,
+            "tie_equal": 11,
+            "tie_tradeoff": 5,
+            "win": 9
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.6,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 1.0,
+            "arm_b_quiet": 10,
+            "mutual_zero_bug_prs": 10
+          },
+          "recall_p": 0.0034,
+          "recall_p_method": "exact",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.679,
+              0.902
+            ],
+            "arm_b_precision_boot_95": [
+              0.8,
+              1.0
+            ],
+            "clusters": 21,
+            "delta_f1_ci_95": [
+              0.117,
+              0.476
+            ],
+            "delta_precision_ci_95": [
+              -0.25,
+              0.001
+            ],
+            "delta_recall_ci_95": [
+              0.263,
+              0.667
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_standard"
+          },
+          "tp_ratio": 2.5,
+          "union": {
+            "arm_a_only": 44,
+            "arm_b_only": 11,
+            "shared": 11,
+            "total": 66
+          },
+          "winner": "sensor_v1_standard"
+        }
+      }
+    }
+  },
+  "dataset_id": "cursor-bugbot",
+  "display_name": "Cursor Bugbot",
+  "labels_sha256": "a3a51393415f3d159f38d85471fce767403181f258e66fee46690be632b7bfa5",
+  "manifest_sha256": "4794efc1b92ad69bbe023ecc846d7da10aa2668e68819f3eb5e29a2841fcf94d",
+  "schema_version": "sensor_comparisons_results_v1",
+  "scoring_config": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 42,
+    "cluster_namespace": "pairwise",
+    "high_precision_bootstrap_replicates": 10000,
+    "high_precision_bootstrap_seed": 20261215,
+    "min_paired_support": 5,
+    "permutation_replicates": 10000,
+    "permutation_seed_offset": 1009
+  },
+  "sensor_engine_version": "sensor-v1@d2abb0a"
+}

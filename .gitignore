@@ -1,0 +1,32 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+uv.lock
+
+# Local hydration & diff artifacts (never commit third-party source code or diffs)
+hydrated/
+repos/
+cache/
+*.diff
+*.patch
+
+# Local secrets & environment files
+.env
+.env.*
+keys/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

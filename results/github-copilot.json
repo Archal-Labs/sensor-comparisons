@@ -1,0 +1,1976 @@
+{
+  "comparisons": {
+    "sensor_v1_deep_vs_github_copilot": {
+      "arm_a": "sensor_v1_deep",
+      "arm_b": "github_copilot",
+      "by_size_band": {
+        "gt_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.836,
+              "name": "sensor_v1_deep",
+              "posted": 74,
+              "precision": 0.932,
+              "recall": 0.758,
+              "tp": 69
+            },
+            "arm_b": {
+              "f1": 0.457,
+              "name": "github_copilot",
+              "posted": 36,
+              "precision": 0.806,
+              "recall": 0.319,
+              "tp": 29
+            },
+            "delta_f1": 0.38,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 14,
+            "union_total": 91
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.829,
+              "name": "sensor_v1_deep",
+              "posted": 68,
+              "precision": 0.926,
+              "recall": 0.75,
+              "tp": 63
+            },
+            "arm_b": {
+              "f1": 0.479,
+              "name": "github_copilot",
+              "posted": 33,
+              "precision": 0.848,
+              "recall": 0.333,
+              "tp": 28
+            },
+            "delta_f1": 0.35,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 14,
+            "union_total": 84
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.841,
+              "name": "sensor_v1_deep",
+              "posted": 74,
+              "precision": 0.932,
+              "recall": 0.767,
+              "tp": 69
+            },
+            "arm_b": {
+              "f1": 0.455,
+              "name": "github_copilot",
+              "posted": 33,
+              "precision": 0.848,
+              "recall": 0.311,
+              "tp": 28
+            },
+            "delta_f1": 0.386,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 14,
+            "union_total": 90
+          }
+        },
+        "lte_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.72,
+              "name": "sensor_v1_deep",
+              "posted": 19,
+              "precision": 0.947,
+              "recall": 0.581,
+              "tp": 18
+            },
+            "arm_b": {
+              "f1": 0.667,
+              "name": "github_copilot",
+              "posted": 29,
+              "precision": 0.69,
+              "recall": 0.645,
+              "tp": 20
+            },
+            "delta_f1": 0.053,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 16,
+            "union_total": 31
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.681,
+              "name": "sensor_v1_deep",
+              "posted": 17,
+              "precision": 0.941,
+              "recall": 0.533,
+              "tp": 16
+            },
+            "arm_b": {
+              "f1": 0.667,
+              "name": "github_copilot",
+              "posted": 27,
+              "precision": 0.704,
+              "recall": 0.633,
+              "tp": 19
+            },
+            "delta_f1": 0.014,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 16,
+            "union_total": 30
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.72,
+              "name": "sensor_v1_deep",
+              "posted": 19,
+              "precision": 0.947,
+              "recall": 0.581,
+              "tp": 18
+            },
+            "arm_b": {
+              "f1": 0.678,
+              "name": "github_copilot",
+              "posted": 28,
+              "precision": 0.714,
+              "recall": 0.645,
+              "tp": 20
+            },
+            "delta_f1": 0.042,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 16,
+            "union_total": 31
+          }
+        }
+      },
+      "by_stratum": {
+        "large": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.816,
+              "name": "sensor_v1_deep",
+              "posted": 21,
+              "precision": 0.952,
+              "recall": 0.714,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.5,
+              "name": "github_copilot",
+              "posted": 16,
+              "precision": 0.688,
+              "recall": 0.393,
+              "tp": 11
+            },
+            "delta_f1": 0.316,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 9,
+            "union_total": 28
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.809,
+              "name": "sensor_v1_deep",
+              "posted": 20,
+              "precision": 0.95,
+              "recall": 0.704,
+              "tp": 19
+            },
+            "arm_b": {
+              "f1": 0.512,
+              "name": "github_copilot",
+              "posted": 16,
+              "precision": 0.688,
+              "recall": 0.407,
+              "tp": 11
+            },
+            "delta_f1": 0.297,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 9,
+            "union_total": 27
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.816,
+              "name": "sensor_v1_deep",
+              "posted": 21,
+              "precision": 0.952,
+              "recall": 0.714,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.5,
+              "name": "github_copilot",
+              "posted": 16,
+              "precision": 0.688,
+              "recall": 0.393,
+              "tp": 11
+            },
+            "delta_f1": 0.316,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 9,
+            "union_total": 28
+          }
+        },
+        "medium": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.692,
+              "name": "sensor_v1_deep",
+              "posted": 10,
+              "precision": 0.9,
+              "recall": 0.562,
+              "tp": 9
+            },
+            "arm_b": {
+              "f1": 0.727,
+              "name": "github_copilot",
+              "posted": 17,
+              "precision": 0.706,
+              "recall": 0.75,
+              "tp": 12
+            },
+            "delta_f1": -0.035,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 9,
+            "union_total": 16
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.609,
+              "name": "sensor_v1_deep",
+              "posted": 8,
+              "precision": 0.875,
+              "recall": 0.467,
+              "tp": 7
+            },
+            "arm_b": {
+              "f1": 0.733,
+              "name": "github_copilot",
+              "posted": 15,
+              "precision": 0.733,
+              "recall": 0.733,
+              "tp": 11
+            },
+            "delta_f1": -0.125,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 9,
+            "union_total": 15
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.692,
+              "name": "sensor_v1_deep",
+              "posted": 10,
+              "precision": 0.9,
+              "recall": 0.562,
+              "tp": 9
+            },
+            "arm_b": {
+              "f1": 0.75,
+              "name": "github_copilot",
+              "posted": 16,
+              "precision": 0.75,
+              "recall": 0.75,
+              "tp": 12
+            },
+            "delta_f1": -0.058,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 9,
+            "union_total": 16
+          }
+        },
+        "small": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.769,
+              "name": "sensor_v1_deep",
+              "posted": 5,
+              "precision": 1.0,
+              "recall": 0.625,
+              "tp": 5
+            },
+            "arm_b": {
+              "f1": 0.714,
+              "name": "github_copilot",
+              "posted": 6,
+              "precision": 0.833,
+              "recall": 0.625,
+              "tp": 5
+            },
+            "delta_f1": 0.055,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 5,
+            "union_total": 8
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.769,
+              "name": "sensor_v1_deep",
+              "posted": 5,
+              "precision": 1.0,
+              "recall": 0.625,
+              "tp": 5
+            },
+            "arm_b": {
+              "f1": 0.714,
+              "name": "github_copilot",
+              "posted": 6,
+              "precision": 0.833,
+              "recall": 0.625,
+              "tp": 5
+            },
+            "delta_f1": 0.055,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 5,
+            "union_total": 8
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.769,
+              "name": "sensor_v1_deep",
+              "posted": 5,
+              "precision": 1.0,
+              "recall": 0.625,
+              "tp": 5
+            },
+            "arm_b": {
+              "f1": 0.714,
+              "name": "github_copilot",
+              "posted": 6,
+              "precision": 0.833,
+              "recall": 0.625,
+              "tp": 5
+            },
+            "delta_f1": 0.055,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 5,
+            "union_total": 8
+          }
+        },
+        "xl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.84,
+              "name": "sensor_v1_deep",
+              "posted": 22,
+              "precision": 0.955,
+              "recall": 0.75,
+              "tp": 21
+            },
+            "arm_b": {
+              "f1": 0.439,
+              "name": "github_copilot",
+              "posted": 13,
+              "precision": 0.692,
+              "recall": 0.321,
+              "tp": 9
+            },
+            "delta_f1": 0.401,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 5,
+            "union_total": 28
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.833,
+              "name": "sensor_v1_deep",
+              "posted": 21,
+              "precision": 0.952,
+              "recall": 0.741,
+              "tp": 20
+            },
+            "arm_b": {
+              "f1": 0.474,
+              "name": "github_copilot",
+              "posted": 11,
+              "precision": 0.818,
+              "recall": 0.333,
+              "tp": 9
+            },
+            "delta_f1": 0.36,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 5,
+            "union_total": 27
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.857,
+              "name": "sensor_v1_deep",
+              "posted": 22,
+              "precision": 0.955,
+              "recall": 0.778,
+              "tp": 21
+            },
+            "arm_b": {
+              "f1": 0.432,
+              "name": "github_copilot",
+              "posted": 10,
+              "precision": 0.8,
+              "recall": 0.296,
+              "tp": 8
+            },
+            "delta_f1": 0.425,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 5,
+            "union_total": 27
+          }
+        },
+        "xxl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.831,
+              "name": "sensor_v1_deep",
+              "posted": 35,
+              "precision": 0.914,
+              "recall": 0.762,
+              "tp": 32
+            },
+            "arm_b": {
+              "f1": 0.436,
+              "name": "github_copilot",
+              "posted": 13,
+              "precision": 0.923,
+              "recall": 0.286,
+              "tp": 12
+            },
+            "delta_f1": 0.395,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 2,
+            "union_total": 42
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.824,
+              "name": "sensor_v1_deep",
+              "posted": 31,
+              "precision": 0.903,
+              "recall": 0.757,
+              "tp": 28
+            },
+            "arm_b": {
+              "f1": 0.449,
+              "name": "github_copilot",
+              "posted": 12,
+              "precision": 0.917,
+              "recall": 0.297,
+              "tp": 11
+            },
+            "delta_f1": 0.375,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 2,
+            "union_total": 37
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.831,
+              "name": "sensor_v1_deep",
+              "posted": 35,
+              "precision": 0.914,
+              "recall": 0.762,
+              "tp": 32
+            },
+            "arm_b": {
+              "f1": 0.436,
+              "name": "github_copilot",
+              "posted": 13,
+              "precision": 0.923,
+              "recall": 0.286,
+              "tp": 12
+            },
+            "delta_f1": 0.395,
+            "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+            "pr_count": 2,
+            "union_total": 42
+          }
+        }
+      },
+      "cohort": {
+        "arm_a_finding_judge_errors": 0,
+        "arm_a_latency": {
+          "count": 30,
+          "mean_s": 407.4,
+          "median_s": 220.1
+        },
+        "arm_a_status": {
+          "complete": 27,
+          "failed": 0,
+          "partial": 3
+        },
+        "arm_b_finding_judge_errors": 0,
+        "arm_b_latency": null,
+        "arm_b_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "excluded_prs": [],
+        "judged_prs": 30,
+        "manifest_prs": 30
+      },
+      "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+      "views": {
+        "all_posted": {
+          "arm_a": {
+            "dup_tp": 1,
+            "f1": 0.809,
+            "f1_boot_95": [
+              0.733,
+              0.857
+            ],
+            "fp": 5,
+            "name": "sensor_v1_deep",
+            "posted": 93,
+            "precision": 0.935,
+            "precision_boot_95": [
+              0.871,
+              0.978
+            ],
+            "precision_wilson_95": [
+              0.866,
+              0.97
+            ],
+            "recall": 0.713,
+            "recall_boot_95": [
+              0.623,
+              0.776
+            ],
+            "recall_wilson_95": [
+              0.627,
+              0.786
+            ],
+            "tp": 87
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.524,
+            "f1_boot_95": [
+              0.454,
+              0.614
+            ],
+            "fp": 16,
+            "name": "github_copilot",
+            "posted": 65,
+            "precision": 0.754,
+            "precision_boot_95": [
+              0.639,
+              0.846
+            ],
+            "precision_wilson_95": [
+              0.637,
+              0.842
+            ],
+            "recall": 0.402,
+            "recall_boot_95": [
+              0.329,
+              0.524
+            ],
+            "recall_wilson_95": [
+              0.319,
+              0.49
+            ],
+            "tp": 49
+          },
+          "delta_f1": 0.285,
+          "delta_f1_ci_95": [
+            0.137,
+            0.395
+          ],
+          "delta_precision": 0.182,
+          "delta_precision_ci_95": [
+            0.078,
+            0.304
+          ],
+          "delta_recall": 0.311,
+          "delta_recall_ci_95": [
+            0.112,
+            0.436
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.872,
+              0.98
+            ],
+            "arm_b_precision_boot_95": [
+              0.638,
+              0.852
+            ],
+            "delta_f1_ci_95": [
+              0.14,
+              0.396
+            ],
+            "delta_precision_ci_95": [
+              0.076,
+              0.309
+            ],
+            "delta_recall_ci_95": [
+              0.119,
+              0.444
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 28,
+          "pareto": {
+            "loss": 4,
+            "sign_p": 0.0192,
+            "tie": 11,
+            "tie_equal": 5,
+            "tie_tradeoff": 6,
+            "win": 15
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 1.0,
+            "arm_a_quiet": 4,
+            "arm_b_pct": 0.5,
+            "arm_b_quiet": 2,
+            "mutual_zero_bug_prs": 4
+          },
+          "recall_p": 0.0118,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.872,
+              0.98
+            ],
+            "arm_b_precision_boot_95": [
+              0.638,
+              0.852
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              0.14,
+              0.396
+            ],
+            "delta_precision_ci_95": [
+              0.076,
+              0.309
+            ],
+            "delta_recall_ci_95": [
+              0.119,
+              0.444
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 1.78,
+          "union": {
+            "arm_a_only": 73,
+            "arm_b_only": 35,
+            "shared": 14,
+            "total": 122
+          },
+          "winner": "sensor_v1_deep"
+        },
+        "judge_severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 1,
+            "f1": 0.794,
+            "f1_boot_95": [
+              0.715,
+              0.844
+            ],
+            "fp": 5,
+            "name": "sensor_v1_deep",
+            "posted": 85,
+            "precision": 0.929,
+            "precision_boot_95": [
+              0.859,
+              0.976
+            ],
+            "precision_wilson_95": [
+              0.854,
+              0.967
+            ],
+            "recall": 0.693,
+            "recall_boot_95": [
+              0.597,
+              0.758
+            ],
+            "recall_wilson_95": [
+              0.603,
+              0.77
+            ],
+            "tp": 79
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.54,
+            "f1_boot_95": [
+              0.476,
+              0.626
+            ],
+            "fp": 13,
+            "name": "github_copilot",
+            "posted": 60,
+            "precision": 0.783,
+            "precision_boot_95": [
+              0.673,
+              0.877
+            ],
+            "precision_wilson_95": [
+              0.664,
+              0.869
+            ],
+            "recall": 0.412,
+            "recall_boot_95": [
+              0.345,
+              0.528
+            ],
+            "recall_wilson_95": [
+              0.326,
+              0.504
+            ],
+            "tp": 47
+          },
+          "delta_f1": 0.254,
+          "delta_f1_ci_95": [
+            0.102,
+            0.359
+          ],
+          "delta_precision": 0.146,
+          "delta_precision_ci_95": [
+            0.047,
+            0.263
+          ],
+          "delta_recall": 0.281,
+          "delta_recall_ci_95": [
+            0.082,
+            0.406
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.859,
+              0.978
+            ],
+            "arm_b_precision_boot_95": [
+              0.673,
+              0.879
+            ],
+            "delta_f1_ci_95": [
+              0.105,
+              0.359
+            ],
+            "delta_precision_ci_95": [
+              0.047,
+              0.263
+            ],
+            "delta_recall_ci_95": [
+              0.079,
+              0.414
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 28,
+          "pareto": {
+            "loss": 5,
+            "sign_p": 0.0414,
+            "tie": 10,
+            "tie_equal": 5,
+            "tie_tradeoff": 5,
+            "win": 15
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.833,
+            "arm_a_quiet": 5,
+            "arm_b_pct": 0.5,
+            "arm_b_quiet": 3,
+            "mutual_zero_bug_prs": 6
+          },
+          "recall_p": 0.0261,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.859,
+              0.978
+            ],
+            "arm_b_precision_boot_95": [
+              0.673,
+              0.879
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              0.105,
+              0.359
+            ],
+            "delta_precision_ci_95": [
+              0.047,
+              0.263
+            ],
+            "delta_recall_ci_95": [
+              0.079,
+              0.414
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 1.68,
+          "union": {
+            "arm_a_only": 67,
+            "arm_b_only": 35,
+            "shared": 12,
+            "total": 114
+          },
+          "winner": "sensor_v1_deep"
+        },
+        "severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 1,
+            "f1": 0.813,
+            "f1_boot_95": [
+              0.738,
+              0.862
+            ],
+            "fp": 5,
+            "name": "sensor_v1_deep",
+            "posted": 93,
+            "precision": 0.935,
+            "precision_boot_95": [
+              0.871,
+              0.978
+            ],
+            "precision_wilson_95": [
+              0.866,
+              0.97
+            ],
+            "recall": 0.719,
+            "recall_boot_95": [
+              0.627,
+              0.783
+            ],
+            "recall_wilson_95": [
+              0.633,
+              0.791
+            ],
+            "tp": 87
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.527,
+            "f1_boot_95": [
+              0.456,
+              0.622
+            ],
+            "fp": 13,
+            "name": "github_copilot",
+            "posted": 61,
+            "precision": 0.787,
+            "precision_boot_95": [
+              0.677,
+              0.88
+            ],
+            "precision_wilson_95": [
+              0.669,
+              0.871
+            ],
+            "recall": 0.397,
+            "recall_boot_95": [
+              0.325,
+              0.521
+            ],
+            "recall_wilson_95": [
+              0.314,
+              0.486
+            ],
+            "tp": 48
+          },
+          "delta_f1": 0.286,
+          "delta_f1_ci_95": [
+            0.135,
+            0.394
+          ],
+          "delta_precision": 0.149,
+          "delta_precision_ci_95": [
+            0.048,
+            0.266
+          ],
+          "delta_recall": 0.322,
+          "delta_recall_ci_95": [
+            0.119,
+            0.449
+          ],
+          "denominator_scope": "pairwise:sensor_v1_deep+github_copilot",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.872,
+              0.98
+            ],
+            "arm_b_precision_boot_95": [
+              0.679,
+              0.881
+            ],
+            "delta_f1_ci_95": [
+              0.136,
+              0.394
+            ],
+            "delta_precision_ci_95": [
+              0.05,
+              0.266
+            ],
+            "delta_recall_ci_95": [
+              0.125,
+              0.453
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "paired_support_prs": 28,
+          "pareto": {
+            "loss": 5,
+            "sign_p": 0.0414,
+            "tie": 10,
+            "tie_equal": 5,
+            "tie_tradeoff": 5,
+            "win": 15
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 1.0,
+            "arm_a_quiet": 4,
+            "arm_b_pct": 0.5,
+            "arm_b_quiet": 2,
+            "mutual_zero_bug_prs": 4
+          },
+          "recall_p": 0.0114,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.872,
+              0.98
+            ],
+            "arm_b_precision_boot_95": [
+              0.679,
+              0.881
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              0.136,
+              0.394
+            ],
+            "delta_precision_ci_95": [
+              0.05,
+              0.266
+            ],
+            "delta_recall_ci_95": [
+              0.125,
+              0.453
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "sensor_v1_deep"
+          },
+          "tp_ratio": 1.81,
+          "union": {
+            "arm_a_only": 73,
+            "arm_b_only": 34,
+            "shared": 14,
+            "total": 121
+          },
+          "winner": "sensor_v1_deep"
+        }
+      }
+    },
+    "sensor_v1_standard_vs_github_copilot": {
+      "arm_a": "sensor_v1_standard",
+      "arm_b": "github_copilot",
+      "by_size_band": {
+        "gt_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.748,
+              "name": "sensor_v1_standard",
+              "posted": 45,
+              "precision": 0.889,
+              "recall": 0.645,
+              "tp": 40
+            },
+            "arm_b": {
+              "f1": 0.592,
+              "name": "github_copilot",
+              "posted": 36,
+              "precision": 0.806,
+              "recall": 0.468,
+              "tp": 29
+            },
+            "delta_f1": 0.156,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 14,
+            "union_total": 62
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.74,
+              "name": "sensor_v1_standard",
+              "posted": 42,
+              "precision": 0.881,
+              "recall": 0.638,
+              "tp": 37
+            },
+            "arm_b": {
+              "f1": 0.615,
+              "name": "github_copilot",
+              "posted": 33,
+              "precision": 0.848,
+              "recall": 0.483,
+              "tp": 28
+            },
+            "delta_f1": 0.125,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 14,
+            "union_total": 58
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.755,
+              "name": "sensor_v1_standard",
+              "posted": 45,
+              "precision": 0.889,
+              "recall": 0.656,
+              "tp": 40
+            },
+            "arm_b": {
+              "f1": 0.596,
+              "name": "github_copilot",
+              "posted": 33,
+              "precision": 0.848,
+              "recall": 0.459,
+              "tp": 28
+            },
+            "delta_f1": 0.159,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 14,
+            "union_total": 61
+          }
+        },
+        "lte_900_loc": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.595,
+              "name": "sensor_v1_standard",
+              "posted": 12,
+              "precision": 0.917,
+              "recall": 0.44,
+              "tp": 11
+            },
+            "arm_b": {
+              "f1": 0.741,
+              "name": "github_copilot",
+              "posted": 29,
+              "precision": 0.69,
+              "recall": 0.8,
+              "tp": 20
+            },
+            "delta_f1": -0.146,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 16,
+            "union_total": 25
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.571,
+              "name": "sensor_v1_standard",
+              "posted": 11,
+              "precision": 0.909,
+              "recall": 0.417,
+              "tp": 10
+            },
+            "arm_b": {
+              "f1": 0.745,
+              "name": "github_copilot",
+              "posted": 27,
+              "precision": 0.704,
+              "recall": 0.792,
+              "tp": 19
+            },
+            "delta_f1": -0.174,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 16,
+            "union_total": 24
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.595,
+              "name": "sensor_v1_standard",
+              "posted": 12,
+              "precision": 0.917,
+              "recall": 0.44,
+              "tp": 11
+            },
+            "arm_b": {
+              "f1": 0.755,
+              "name": "github_copilot",
+              "posted": 28,
+              "precision": 0.714,
+              "recall": 0.8,
+              "tp": 20
+            },
+            "delta_f1": -0.16,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 16,
+            "union_total": 25
+          }
+        }
+      },
+      "by_stratum": {
+        "large": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.765,
+              "name": "sensor_v1_standard",
+              "posted": 14,
+              "precision": 0.929,
+              "recall": 0.65,
+              "tp": 13
+            },
+            "arm_b": {
+              "f1": 0.611,
+              "name": "github_copilot",
+              "posted": 16,
+              "precision": 0.688,
+              "recall": 0.55,
+              "tp": 11
+            },
+            "delta_f1": 0.154,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 9,
+            "union_total": 20
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.75,
+              "name": "sensor_v1_standard",
+              "posted": 13,
+              "precision": 0.923,
+              "recall": 0.632,
+              "tp": 12
+            },
+            "arm_b": {
+              "f1": 0.629,
+              "name": "github_copilot",
+              "posted": 16,
+              "precision": 0.688,
+              "recall": 0.579,
+              "tp": 11
+            },
+            "delta_f1": 0.121,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 9,
+            "union_total": 19
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.765,
+              "name": "sensor_v1_standard",
+              "posted": 14,
+              "precision": 0.929,
+              "recall": 0.65,
+              "tp": 13
+            },
+            "arm_b": {
+              "f1": 0.611,
+              "name": "github_copilot",
+              "posted": 16,
+              "precision": 0.688,
+              "recall": 0.55,
+              "tp": 11
+            },
+            "delta_f1": 0.154,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 9,
+            "union_total": 20
+          }
+        },
+        "medium": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.526,
+              "name": "sensor_v1_standard",
+              "posted": 5,
+              "precision": 1.0,
+              "recall": 0.357,
+              "tp": 5
+            },
+            "arm_b": {
+              "f1": 0.774,
+              "name": "github_copilot",
+              "posted": 17,
+              "precision": 0.706,
+              "recall": 0.857,
+              "tp": 12
+            },
+            "delta_f1": -0.248,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 9,
+            "union_total": 14
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.471,
+              "name": "sensor_v1_standard",
+              "posted": 4,
+              "precision": 1.0,
+              "recall": 0.308,
+              "tp": 4
+            },
+            "arm_b": {
+              "f1": 0.786,
+              "name": "github_copilot",
+              "posted": 15,
+              "precision": 0.733,
+              "recall": 0.846,
+              "tp": 11
+            },
+            "delta_f1": -0.315,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 9,
+            "union_total": 13
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.526,
+              "name": "sensor_v1_standard",
+              "posted": 5,
+              "precision": 1.0,
+              "recall": 0.357,
+              "tp": 5
+            },
+            "arm_b": {
+              "f1": 0.8,
+              "name": "github_copilot",
+              "posted": 16,
+              "precision": 0.75,
+              "recall": 0.857,
+              "tp": 12
+            },
+            "delta_f1": -0.274,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 9,
+            "union_total": 14
+          }
+        },
+        "small": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.6,
+              "name": "sensor_v1_standard",
+              "posted": 4,
+              "precision": 0.75,
+              "recall": 0.5,
+              "tp": 3
+            },
+            "arm_b": {
+              "f1": 0.833,
+              "name": "github_copilot",
+              "posted": 6,
+              "precision": 0.833,
+              "recall": 0.833,
+              "tp": 5
+            },
+            "delta_f1": -0.233,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 5,
+            "union_total": 6
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.6,
+              "name": "sensor_v1_standard",
+              "posted": 4,
+              "precision": 0.75,
+              "recall": 0.5,
+              "tp": 3
+            },
+            "arm_b": {
+              "f1": 0.833,
+              "name": "github_copilot",
+              "posted": 6,
+              "precision": 0.833,
+              "recall": 0.833,
+              "tp": 5
+            },
+            "delta_f1": -0.233,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 5,
+            "union_total": 6
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.6,
+              "name": "sensor_v1_standard",
+              "posted": 4,
+              "precision": 0.75,
+              "recall": 0.5,
+              "tp": 3
+            },
+            "arm_b": {
+              "f1": 0.833,
+              "name": "github_copilot",
+              "posted": 6,
+              "precision": 0.833,
+              "recall": 0.833,
+              "tp": 5
+            },
+            "delta_f1": -0.233,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 5,
+            "union_total": 6
+          }
+        },
+        "xl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.743,
+              "name": "sensor_v1_standard",
+              "posted": 15,
+              "precision": 0.867,
+              "recall": 0.65,
+              "tp": 13
+            },
+            "arm_b": {
+              "f1": 0.545,
+              "name": "github_copilot",
+              "posted": 13,
+              "precision": 0.692,
+              "recall": 0.45,
+              "tp": 9
+            },
+            "delta_f1": 0.197,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 5,
+            "union_total": 20
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.71,
+              "name": "sensor_v1_standard",
+              "posted": 13,
+              "precision": 0.846,
+              "recall": 0.611,
+              "tp": 11
+            },
+            "arm_b": {
+              "f1": 0.621,
+              "name": "github_copilot",
+              "posted": 11,
+              "precision": 0.818,
+              "recall": 0.5,
+              "tp": 9
+            },
+            "delta_f1": 0.089,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 5,
+            "union_total": 18
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.765,
+              "name": "sensor_v1_standard",
+              "posted": 15,
+              "precision": 0.867,
+              "recall": 0.684,
+              "tp": 13
+            },
+            "arm_b": {
+              "f1": 0.552,
+              "name": "github_copilot",
+              "posted": 10,
+              "precision": 0.8,
+              "recall": 0.421,
+              "tp": 8
+            },
+            "delta_f1": 0.213,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 5,
+            "union_total": 19
+          }
+        },
+        "xxl": {
+          "all_posted": {
+            "arm_a": {
+              "f1": 0.739,
+              "name": "sensor_v1_standard",
+              "posted": 19,
+              "precision": 0.895,
+              "recall": 0.63,
+              "tp": 17
+            },
+            "arm_b": {
+              "f1": 0.6,
+              "name": "github_copilot",
+              "posted": 13,
+              "precision": 0.923,
+              "recall": 0.444,
+              "tp": 12
+            },
+            "delta_f1": 0.139,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 2,
+            "union_total": 27
+          },
+          "judge_severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.756,
+              "name": "sensor_v1_standard",
+              "posted": 19,
+              "precision": 0.895,
+              "recall": 0.654,
+              "tp": 17
+            },
+            "arm_b": {
+              "f1": 0.579,
+              "name": "github_copilot",
+              "posted": 12,
+              "precision": 0.917,
+              "recall": 0.423,
+              "tp": 11
+            },
+            "delta_f1": 0.177,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 2,
+            "union_total": 26
+          },
+          "severity_ge_medium": {
+            "arm_a": {
+              "f1": 0.739,
+              "name": "sensor_v1_standard",
+              "posted": 19,
+              "precision": 0.895,
+              "recall": 0.63,
+              "tp": 17
+            },
+            "arm_b": {
+              "f1": 0.6,
+              "name": "github_copilot",
+              "posted": 13,
+              "precision": 0.923,
+              "recall": 0.444,
+              "tp": 12
+            },
+            "delta_f1": 0.139,
+            "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+            "pr_count": 2,
+            "union_total": 27
+          }
+        }
+      },
+      "cohort": {
+        "arm_a_finding_judge_errors": 0,
+        "arm_a_latency": {
+          "count": 30,
+          "mean_s": 197.4,
+          "median_s": 112.8
+        },
+        "arm_a_status": {
+          "complete": 29,
+          "failed": 0,
+          "partial": 1
+        },
+        "arm_b_finding_judge_errors": 0,
+        "arm_b_latency": null,
+        "arm_b_status": {
+          "complete": 30,
+          "failed": 0,
+          "partial": 0
+        },
+        "excluded_prs": [],
+        "judged_prs": 30,
+        "manifest_prs": 30
+      },
+      "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+      "views": {
+        "all_posted": {
+          "arm_a": {
+            "dup_tp": 1,
+            "f1": 0.708,
+            "f1_boot_95": [
+              0.624,
+              0.764
+            ],
+            "fp": 5,
+            "name": "sensor_v1_standard",
+            "posted": 57,
+            "precision": 0.895,
+            "precision_boot_95": [
+              0.818,
+              0.953
+            ],
+            "precision_wilson_95": [
+              0.789,
+              0.951
+            ],
+            "recall": 0.586,
+            "recall_boot_95": [
+              0.492,
+              0.649
+            ],
+            "recall_wilson_95": [
+              0.481,
+              0.684
+            ],
+            "tp": 51
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.645,
+            "f1_boot_95": [
+              0.585,
+              0.709
+            ],
+            "fp": 16,
+            "name": "github_copilot",
+            "posted": 65,
+            "precision": 0.754,
+            "precision_boot_95": [
+              0.639,
+              0.846
+            ],
+            "precision_wilson_95": [
+              0.637,
+              0.842
+            ],
+            "recall": 0.563,
+            "recall_boot_95": [
+              0.495,
+              0.672
+            ],
+            "recall_wilson_95": [
+              0.459,
+              0.663
+            ],
+            "tp": 49
+          },
+          "delta_f1": 0.064,
+          "delta_f1_ci_95": [
+            -0.06,
+            0.156
+          ],
+          "delta_precision": 0.141,
+          "delta_precision_ci_95": [
+            0.033,
+            0.273
+          ],
+          "delta_recall": 0.023,
+          "delta_recall_ci_95": [
+            -0.161,
+            0.137
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.818,
+              0.953
+            ],
+            "arm_b_precision_boot_95": [
+              0.638,
+              0.852
+            ],
+            "delta_f1_ci_95": [
+              -0.065,
+              0.156
+            ],
+            "delta_precision_ci_95": [
+              0.032,
+              0.274
+            ],
+            "delta_recall_ci_95": [
+              -0.164,
+              0.14
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "paired_support_prs": 27,
+          "pareto": {
+            "loss": 6,
+            "sign_p": 0.1153,
+            "tie": 10,
+            "tie_equal": 6,
+            "tie_tradeoff": 4,
+            "win": 14
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.857,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 0.571,
+            "arm_b_quiet": 4,
+            "mutual_zero_bug_prs": 7
+          },
+          "recall_p": 0.8917,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.818,
+              0.953
+            ],
+            "arm_b_precision_boot_95": [
+              0.638,
+              0.852
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              -0.065,
+              0.156
+            ],
+            "delta_precision_ci_95": [
+              0.032,
+              0.274
+            ],
+            "delta_recall_ci_95": [
+              -0.164,
+              0.14
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "tp_ratio": 1.04,
+          "union": {
+            "arm_a_only": 38,
+            "arm_b_only": 36,
+            "shared": 13,
+            "total": 87
+          },
+          "winner": "tie/inconclusive"
+        },
+        "judge_severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 1,
+            "f1": 0.696,
+            "f1_boot_95": [
+              0.593,
+              0.76
+            ],
+            "fp": 5,
+            "name": "sensor_v1_standard",
+            "posted": 53,
+            "precision": 0.887,
+            "precision_boot_95": [
+              0.8,
+              0.949
+            ],
+            "precision_wilson_95": [
+              0.774,
+              0.947
+            ],
+            "recall": 0.573,
+            "recall_boot_95": [
+              0.457,
+              0.648
+            ],
+            "recall_wilson_95": [
+              0.465,
+              0.675
+            ],
+            "tp": 47
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.662,
+            "f1_boot_95": [
+              0.596,
+              0.738
+            ],
+            "fp": 13,
+            "name": "github_copilot",
+            "posted": 60,
+            "precision": 0.783,
+            "precision_boot_95": [
+              0.673,
+              0.877
+            ],
+            "precision_wilson_95": [
+              0.664,
+              0.869
+            ],
+            "recall": 0.573,
+            "recall_boot_95": [
+              0.493,
+              0.695
+            ],
+            "recall_wilson_95": [
+              0.465,
+              0.675
+            ],
+            "tp": 47
+          },
+          "delta_f1": 0.034,
+          "delta_f1_ci_95": [
+            -0.123,
+            0.144
+          ],
+          "delta_precision": 0.103,
+          "delta_precision_ci_95": [
+            -0.005,
+            0.229
+          ],
+          "delta_recall": 0.0,
+          "delta_recall_ci_95": [
+            -0.224,
+            0.142
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.8,
+              0.95
+            ],
+            "arm_b_precision_boot_95": [
+              0.673,
+              0.879
+            ],
+            "delta_f1_ci_95": [
+              -0.129,
+              0.142
+            ],
+            "delta_precision_ci_95": [
+              -0.008,
+              0.228
+            ],
+            "delta_recall_ci_95": [
+              -0.226,
+              0.143
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "paired_support_prs": 26,
+          "pareto": {
+            "loss": 8,
+            "sign_p": 0.3833,
+            "tie": 9,
+            "tie_equal": 6,
+            "tie_tradeoff": 3,
+            "win": 13
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.875,
+            "arm_a_quiet": 7,
+            "arm_b_pct": 0.625,
+            "arm_b_quiet": 5,
+            "mutual_zero_bug_prs": 8
+          },
+          "recall_p": 1.0,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.8,
+              0.95
+            ],
+            "arm_b_precision_boot_95": [
+              0.673,
+              0.879
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              -0.129,
+              0.142
+            ],
+            "delta_precision_ci_95": [
+              -0.008,
+              0.228
+            ],
+            "delta_recall_ci_95": [
+              -0.226,
+              0.143
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "tp_ratio": 1.0,
+          "union": {
+            "arm_a_only": 35,
+            "arm_b_only": 35,
+            "shared": 12,
+            "total": 82
+          },
+          "winner": "tie/inconclusive"
+        },
+        "severity_ge_medium": {
+          "arm_a": {
+            "dup_tp": 1,
+            "f1": 0.713,
+            "f1_boot_95": [
+              0.627,
+              0.769
+            ],
+            "fp": 5,
+            "name": "sensor_v1_standard",
+            "posted": 57,
+            "precision": 0.895,
+            "precision_boot_95": [
+              0.818,
+              0.953
+            ],
+            "precision_wilson_95": [
+              0.789,
+              0.951
+            ],
+            "recall": 0.593,
+            "recall_boot_95": [
+              0.5,
+              0.661
+            ],
+            "recall_wilson_95": [
+              0.487,
+              0.691
+            ],
+            "tp": 51
+          },
+          "arm_b": {
+            "dup_tp": 0,
+            "f1": 0.653,
+            "f1_boot_95": [
+              0.591,
+              0.725
+            ],
+            "fp": 13,
+            "name": "github_copilot",
+            "posted": 61,
+            "precision": 0.787,
+            "precision_boot_95": [
+              0.677,
+              0.88
+            ],
+            "precision_wilson_95": [
+              0.669,
+              0.871
+            ],
+            "recall": 0.558,
+            "recall_boot_95": [
+              0.485,
+              0.672
+            ],
+            "recall_wilson_95": [
+              0.453,
+              0.658
+            ],
+            "tp": 48
+          },
+          "delta_f1": 0.06,
+          "delta_f1_ci_95": [
+            -0.069,
+            0.158
+          ],
+          "delta_precision": 0.108,
+          "delta_precision_ci_95": [
+            0.003,
+            0.232
+          ],
+          "delta_recall": 0.035,
+          "delta_recall_ci_95": [
+            -0.159,
+            0.162
+          ],
+          "denominator_scope": "pairwise:sensor_v1_standard+github_copilot",
+          "high_precision_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.818,
+              0.953
+            ],
+            "arm_b_precision_boot_95": [
+              0.679,
+              0.881
+            ],
+            "delta_f1_ci_95": [
+              -0.075,
+              0.156
+            ],
+            "delta_precision_ci_95": [
+              0.002,
+              0.228
+            ],
+            "delta_recall_ci_95": [
+              -0.159,
+              0.161
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "paired_support_prs": 27,
+          "pareto": {
+            "loss": 7,
+            "sign_p": 0.1892,
+            "tie": 9,
+            "tie_equal": 6,
+            "tie_tradeoff": 3,
+            "win": 14
+          },
+          "pr_count": 30,
+          "quietness": {
+            "arm_a_pct": 0.857,
+            "arm_a_quiet": 6,
+            "arm_b_pct": 0.571,
+            "arm_b_quiet": 4,
+            "mutual_zero_bug_prs": 7
+          },
+          "recall_p": 0.7893,
+          "recall_p_method": "monte_carlo",
+          "repo_clustered_bootstrap": {
+            "arm_a_precision_boot_95": [
+              0.818,
+              0.953
+            ],
+            "arm_b_precision_boot_95": [
+              0.679,
+              0.881
+            ],
+            "clusters": 30,
+            "delta_f1_ci_95": [
+              -0.075,
+              0.156
+            ],
+            "delta_precision_ci_95": [
+              0.002,
+              0.228
+            ],
+            "delta_recall_ci_95": [
+              -0.159,
+              0.161
+            ],
+            "replicates": 10000,
+            "seed": 20261215,
+            "winner": "tie/inconclusive"
+          },
+          "tp_ratio": 1.06,
+          "union": {
+            "arm_a_only": 38,
+            "arm_b_only": 35,
+            "shared": 13,
+            "total": 86
+          },
+          "winner": "tie/inconclusive"
+        }
+      }
+    }
+  },
+  "dataset_id": "github-copilot",
+  "display_name": "GitHub Copilot",
+  "labels_sha256": "e65245f435a01591e47de776c861c17b532b8dc6f46861034b1f03ff99d67c68",
+  "manifest_sha256": "c166930b7349cb613371a10e3a591a55fc29e2ecb23d81a363515597b18afefc",
+  "schema_version": "sensor_comparisons_results_v1",
+  "scoring_config": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 42,
+    "cluster_namespace": "pairwise",
+    "high_precision_bootstrap_replicates": 10000,
+    "high_precision_bootstrap_seed": 20261215,
+    "min_paired_support": 5,
+    "permutation_replicates": 10000,
+    "permutation_seed_offset": 1009
+  },
+  "sensor_engine_version": "sensor-v1@d2abb0a"
+}
